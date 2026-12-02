@@ -1,0 +1,3226 @@
+{
+  "\n仙人掌 猫尾草 地刺 尖刺纹章": {
+    "en": "\nCactus, Cattail, Spikeweed, Spike Emblem",
+    "vi": "\nXương Rồng, Cỏ Đuôi Mèo, Cỏ Gai, Ấn Gai Nhọn"
+  },
+  "\n卷心菜投手 玉米投手 西瓜投手 寒冰西瓜投手 投手纹章": {
+    "en": "\nCabbage-pult, Kernel-pult, Melon-pult, Winter Melon, Lobber Emblem",
+    "vi": "\nBắp Cải Phóng, Ngô Phóng, Dưa Hấu Phóng, Dưa Hấu Băng, Ấn Pháo Thủ"
+  },
+  "\n坚果 地刺 大蒜 火炬树桩 肉盾纹章": {
+    "en": "\nWall-nut, Spikeweed, Garlic, Torchwood, Tank Emblem",
+    "vi": "\nÓc Chó, Cỏ Gai, Tỏi, Gốc Cây Lửa, Ấn Đỡ Đòn"
+  },
+  "\n坚果 火炬树桩 路灯花 韧皮纹章": {
+    "en": "\nWall-nut, Torchwood, Plantern, Bark Emblem",
+    "vi": "\nÓc Chó, Gốc Cây Lửa, Hoa Đèn Lồng, Ấn Vỏ Cứng"
+  },
+  "\n大蒜 萝卜伞": {
+    "en": "\nGarlic, Umbrella Leaf",
+    "vi": "\nTỏi, Lá Dù"
+  },
+  "\n寒冰射手 寒冰西瓜投手": {
+    "en": "\nSnow Pea, Winter Melon",
+    "vi": "\nĐậu Băng, Dưa Hấu Băng"
+  },
+  "\n小喷菇 大嘴花 地刺 忧郁菇 格斗纹章": {
+    "en": "\nPuff-shroom, Chomper, Spikeweed, Gloom-shroom, Brawler Emblem",
+    "vi": "\nNấm Phun Nhỏ, Hoa Ăn Thịt, Cỏ Gai, Nấm U Sầu, Ấn Đấu Sĩ"
+  },
+  "\n小喷菇 阳光菇 胆小菇 大喷菇 磁力菇 忧郁菇 菌王纹章": {
+    "en": "\nPuff-shroom, Sun-shroom, Scaredy-shroom, Fume-shroom, Magnet-shroom, Gloom-shroom, Shroom Emblem",
+    "vi": "\nNấm Phun Nhỏ, Nấm Mặt Trời, Nấm Nhát Gan, Nấm Phun Khói, Nấm Nam Châm, Nấm U Sầu, Ấn Vua Nấm"
+  },
+  "\n猫尾草 玉米加农炮 追踪纹章": {
+    "en": "\nCattail, Cob Cannon, Homing Emblem",
+    "vi": "\nCỏ Đuôi Mèo, Đại Bác Ngô, Ấn Truy Đuổi"
+  },
+  "\n玉米投手 玉米加农炮": {
+    "en": "\nKernel-pult, Cob Cannon",
+    "vi": "\nNgô Phóng, Đại Bác Ngô"
+  },
+  "\n西瓜投手 冰瓜 大喷菇 忧郁菇 ": {
+    "en": "\nMelon-pult, Winter Melon, Fume-shroom, Gloom-shroom",
+    "vi": "\nDưa Hấu Phóng, Dưa Hấu Băng, Nấm Phun Khói, Nấm U Sầu"
+  },
+  "\n豌豆射手 卷心菜投手 仙人掌 三叶草  西瓜投手 萝卜伞 绿叶纹章": {
+    "en": "\nPeashooter, Cabbage-pult, Cactus, Blover, Melon-pult, Umbrella Leaf, Leaf Emblem",
+    "vi": "\nĐậu Bắn Tỉa, Bắp Cải Phóng, Xương Rồng, Cỏ Ba Lá, Dưa Hấu Phóng, Lá Dù, Ấn Lá Xanh"
+  },
+  "\n豌豆射手 胆小菇 寒冰射手 仙人掌 杨桃 猫尾草 射手纹章": {
+    "en": "\nPeashooter, Scaredy-shroom, Snow Pea, Cactus, Starfruit, Cattail, Marksman Emblem",
+    "vi": "\nĐậu Bắn Tỉa, Nấm Nhát Gan, Đậu Băng, Xương Rồng, Khế Sao, Cỏ Đuôi Mèo, Ấn Xạ Thủ"
+  },
+  "\n路灯花 三叶草 火炬树桩 磁力菇 金盏花 共生纹章": {
+    "en": "\nPlantern, Blover, Torchwood, Magnet-shroom, Marigold, Symbiosis Emblem",
+    "vi": "\nHoa Đèn Lồng, Cỏ Ba Lá, Gốc Cây Lửa, Nấm Nam Châm, Hoa Cúc Vàng, Ấn Cộng Sinh"
+  },
+  "\n阳光菇 玉米投手 路灯花 杨桃 金盏花 金光纹章": {
+    "en": "\nSun-shroom, Kernel-pult, Plantern, Starfruit, Marigold, Golden Emblem",
+    "vi": "\nNấm Mặt Trời, Ngô Phóng, Hoa Đèn Lồng, Khế Sao, Hoa Cúc Vàng, Ấn Ánh Kim"
+  },
+  " 装备到没有菌王羁绊的植物上": {
+    "en": " Equip on a plant without the Shroom Synergy.",
+    "vi": " Trang bị cho cây chưa có Tộc Hệ Vua Nấm."
+  },
+  "1费": {
+    "en": "1-Cost",
+    "vi": "Giá 1"
+  },
+  "2费": {
+    "en": "2-Cost",
+    "vi": "Giá 2"
+  },
+  "3费": {
+    "en": "3-Cost",
+    "vi": "Giá 3"
+  },
+  "4费": {
+    "en": "4-Cost",
+    "vi": "Giá 4"
+  },
+  "5-1时获得第四轮强化": {
+    "en": "Get a fourth Augment at stage 5-1.",
+    "vi": "Nhận Lõi Công Nghệ thứ tư ở vòng 5-1."
+  },
+  "5费": {
+    "en": "5-Cost",
+    "vi": "Giá 5"
+  },
+  "8波后获得一件戴夫神器。": {
+    "en": "Get one of Dave's Artifacts after 8 waves.",
+    "vi": "Nhận một Tạo Tác Của Dave sau 8 đợt."
+  },
+  "<color=red>也许另有他用</color>": {
+    "en": "<color=red>Might have another use</color>",
+    "vi": "<color=red>Có lẽ còn công dụng khác</color>"
+  },
+  "<color=red>你通关的证明</color>": {
+    "en": "<color=red>Proof you beat the game</color>",
+    "vi": "<color=red>Bằng chứng đã phá đảo</color>"
+  },
+  "<color=red>数值！！！</color>": {
+    "en": "<color=red>Stats!!!</color>",
+    "vi": "<color=red>Chỉ số!!!</color>"
+  },
+  "<color=red>金克拉,一袋能顶两袋撒!!!</color>": {
+    "en": "<color=red>Jin Kela! One bag does the work of two!</color>",
+    "vi": "<color=red>Jin Kela! Một bao bằng hai bao!!!</color>"
+  },
+  "<size=25>伟大的古见带领粉丝们创造的羁绊之力\n路灯花:小墨的救赎之光，为全体植物增加200生命。\n三叶草:小叶的无尽之速，为全体植物增加20%攻速。\n火炬树桩:小奥的核爆艺术，为全体植物增加10攻击。\n磁力菇:小逆的精准之力，为全体植物增加10%暴击率。\n金盏花:小放的纵心所欲，为全体植物增加2每秒回蓝。\n纹章:古见与粉丝的力量，为全体植物增加8%吸血。\nlv1：1倍 / lv2：1.5倍 / lv3：2倍\nlv4：2.5倍 / lv5：3倍 / v6：4倍</size>": {
+    "en": "<size=25>The great Gujian and his fans created this Synergy.\nPlantern: Xiaomo's Light of Redemption gives all plants +200 Health.\nBlover: Xiaoye's Endless Speed gives all plants +20% Attack Speed.\nTorchwood: Xiao'ao's Art of the Nuke gives all plants +10 Attack.\nMagnet-shroom: Xiaoni's Precision gives all plants +10% Crit Chance.\nMarigold: Xiaofang's Free Spirit gives all plants +2 Mana Regen (Mana/s).\nEmblem: Gujian and his fans give all plants +8% Lifesteal.\nLv. 1: 1× / Lv. 2: 1.5× / Lv. 3: 2×\nLv. 4: 2.5× / Lv. 5: 3× / Lv. 6: 4×</size>",
+    "vi": "<size=25>Gujian vĩ đại cùng người hâm mộ đã tạo ra sức mạnh Tộc Hệ này.\nHoa Đèn Lồng: Ánh Sáng Cứu Rỗi của Xiaomo tăng 200 Máu cho mọi cây.\nCỏ Ba Lá: Tốc Độ Vô Tận của Xiaoye tăng 20% Tốc Độ Đánh cho mọi cây.\nGốc Cây Lửa: Nghệ Thuật Hạt Nhân của Xiao'ao tăng 10 Sát Thương cho mọi cây.\nNấm Nam Châm: Sức Mạnh Chuẩn Xác của Xiaoni tăng 10% Tỉ Lệ Chí Mạng cho mọi cây.\nHoa Cúc Vàng: Tự Do Tự Tại của Xiaofang tăng Hồi Năng Lượng thêm 2 Năng Lượng/giây cho mọi cây.\nẤn: Sức mạnh của Gujian và người hâm mộ tăng 8% Hút Máu cho mọi cây.\nCấp 1: 1× / Cấp 2: 1,5× / Cấp 3: 2×\nCấp 4: 2,5× / Cấp 5: 3× / Cấp 6: 4×</size>"
+  },
+  "D个痛快": {
+    "en": "Reroll Spree",
+    "vi": "Đổi Cửa Hàng Thả Ga"
+  },
+  "D牌有20%的概率获得1次免费刷新。": {
+    "en": "Each Reroll has a 20% chance to grant 1 free Reroll.",
+    "vi": "Mỗi lần Đổi Cửa Hàng có 20% khả năng nhận 1 lượt đổi miễn phí."
+  },
+  "D牌有35%的概率获得1次免费刷新。": {
+    "en": "Each Reroll has a 35% chance to grant 1 free Reroll.",
+    "vi": "Mỗi lần Đổi Cửa Hàng có 35% khả năng nhận 1 lượt đổi miễn phí."
+  },
+  "D牌有50%的概率获得1次免费刷新。": {
+    "en": "Each Reroll has a 50% chance to grant 1 free Reroll.",
+    "vi": "Mỗi lần Đổi Cửa Hàng có 50% khả năng nhận 1 lượt đổi miễn phí."
+  },
+  "QQ群\n": {
+    "en": "QQ Group\n",
+    "vi": "Nhóm QQ\n"
+  },
+  "bug反馈": {
+    "en": "Report a Bug",
+    "vi": "Báo Lỗi"
+  },
+  "lv1：每吞掉一个僵尸增加50点最大生命(此加成所有大嘴花共享)": {
+    "en": "Lv. 1: Gain 50 max Health per zombie swallowed. All Chomper units share this bonus.",
+    "vi": "Cấp 1: Tăng 50 Máu tối đa mỗi khi nuốt một zombie. Tất cả Hoa Ăn Thịt cùng hưởng hiệu ứng này."
+  },
+  "lv1：金盏花每波结束就会铲出银币、金币、钻石；分别价值100$、500$、1000$,每当金钱达到888$时，就会产出惊异的礼品！": {
+    "en": "Lv. 1: At the end of each wave, Marigold digs up silver coins, gold coins, and diamonds worth $100, $500, and $1,000, respectively. Every $888 earned yields a surprise gift!",
+    "vi": "Cấp 1: Cuối mỗi đợt, Hoa Cúc Vàng đào được xu bạc, xu vàng và kim cương, lần lượt trị giá $100, $500 và $1.000. Cứ kiếm được $888 là nhận một món quà bất ngờ!"
+  },
+  "lv2：受到的伤害减少20点": {
+    "en": "Lv. 2: Take 20 less damage.",
+    "vi": "Cấp 2: Giảm 20 sát thương nhận vào."
+  },
+  "lv2：有概率发射冰冻敌人的子弹冻结敌人": {
+    "en": "Lv. 2: Has a chance to fire a shot that freezes enemies.",
+    "vi": "Cấp 2: Có xác suất bắn đạn đóng băng kẻ địch."
+  },
+  "“冰”瓜对僵尸造成100%攻击力的伤害再对3*3的僵尸造成一半伤害并减速\n羁绊：冰霜，群攻，投手\n寒冰西瓜投手：“冰”瓜试着让自己紧绷的神经冷静下来，他听到僵尸的步步逼近。它真能做到么？有人能做到么？": {
+    "en": "Winter Melon deals 100% of its Attack as damage to its target and half that damage to zombies in a 3×3 area, slowing them.\nSynergy: Frost, AoE, Lobber\nWinter Melon: He tries to chill out as he hears the zombies shuffling closer. Can he really keep his cool? Could anyone?",
+    "vi": "Dưa Hấu Băng gây sát thương bằng 100% Sát Thương lên mục tiêu, đồng thời gây một nửa lượng đó lên zombie trong vùng 3×3 và làm chậm chúng.\nTộc Hệ: Băng Giá, Diện Rộng, Pháo Thủ\nDưa Hấu Băng: Cậu cố giữ cái đầu lạnh khi nghe tiếng zombie lê bước ngày một gần. Liệu cậu có giữ nổi bình tĩnh? Có ai làm được không?"
+  },
+  "✔ 已解锁": {
+    "en": "✔ Unlocked",
+    "vi": "✔ Đã mở khóa"
+  },
+  "三个随机散件": {
+    "en": "3 Random Components",
+    "vi": "3 Mảnh Trang Bị Ngẫu Nhiên"
+  },
+  "三冠聚鼎": {
+    "en": "Three Crowns Unite",
+    "vi": "Hội Tụ Ba Vương Miện"
+  },
+  "三叶草": {
+    "en": "Blover",
+    "vi": "Cỏ Ba Lá"
+  },
+  "下一波": {
+    "en": "Next Wave",
+    "vi": "Đợt Tiếp Theo"
+  },
+  "不可降解垃圾": {
+    "en": "Non-Biodegradable Waste",
+    "vi": "Rác Không Phân Hủy Sinh Học"
+  },
+  "两个生命之源": {
+    "en": "Two Sources of Life",
+    "vi": "Hai Nguồn Sống"
+  },
+  "主动：生产1阳光，上限1+(攻击力/20+攻击速度)": {
+    "en": "Active: Produces 1 Sun. Cap: 1 + (Attack / 20 + Attack Speed).",
+    "vi": "Kích hoạt: Tạo 1 Mặt Trời. Tối đa 1 + (Sát Thương / 20 + Tốc Độ Đánh)."
+  },
+  "主动：生产1阳光，上限1+(攻击力/20+攻击速度))": {
+    "en": "Active: Produces 1 Sun. Cap: 1 + (Attack / 20 + Attack Speed).",
+    "vi": "Kích hoạt: Tạo 1 Mặt Trời. Tối đa 1 + (Sát Thương / 20 + Tốc Độ Đánh)."
+  },
+  "主菜单": {
+    "en": "Main Menu",
+    "vi": "Menu Chính"
+  },
+  "主菜单\n": {
+    "en": "Main Menu\n",
+    "vi": "Menu Chính\n"
+  },
+  "主角": {
+    "en": "Protagonist",
+    "vi": "Nhân Vật Chính"
+  },
+  "主角选择器": {
+    "en": "Select Character",
+    "vi": "Chọn Nhân Vật"
+  },
+  "二爷的眼镜": {
+    "en": "Master Er's Glasses",
+    "vi": "Kính Nhị Gia"
+  },
+  "人数优势": {
+    "en": "Strength in Numbers",
+    "vi": "Lợi Thế Quân Số"
+  },
+  "介绍:大嘴花可以一口吞掉一整只僵尸，但是他们消化僵尸的时候很脆弱。\n羁绊：吞噬，肉盾，格斗\n大嘴话:大嘴花几乎可以到“恐怖小店”表演它的绝技了，不过它的经济人榨取了它太多的钱，所以他没去成。尽管如此，大嘴花没有怨言，只说了句这只是交易的一部分。": {
+    "en": "Ability: Chomper can swallow a zombie whole, but is vulnerable while digesting it.\nSynergy: Devour, Tank, Brawler\nChomper: Chomper nearly took his act to “Little Shop of Horrors,” but his agent took such a big cut that the gig fell through. Chomper didn't hold a grudge. “It's just part of the deal,” he said.",
+    "vi": "Kỹ năng: Hoa Ăn Thịt có thể nuốt chửng cả con zombie, nhưng rất dễ bị tấn công khi đang tiêu hóa.\nTộc Hệ: Nuốt Chửng, Đỡ Đòn, Đấu Sĩ\nHoa Ăn Thịt: Cậu suýt được mang tuyệt chiêu của mình lên sân khấu “Cửa Tiệm Kinh Hoàng”, nhưng người quản lý đòi chia quá nhiều tiền nên vụ diễn đổ bể. Cậu chẳng oán trách gì, chỉ nói: “Chuyện làm ăn là thế mà.”"
+  },
+  "介绍：仙人掌发射的穿刺弹可以用来打击地面和空中目标。\n羁绊：绿叶，尖刺，射手\n仙人掌:确实，仙人掌非常“刺儿”，但是她的刺下，隐藏藏着颗温柔的心，充满着爱和善良。她只是想拥抱别人，和被别人拥抱。大多数人都做不到这点，但是仙人掌她并不介意。她注视着一只铠甲鼠良久，这次好像真的可以抱抱了。": {
+    "en": "Ability: Cactus fires piercing shots that hit ground and airborne targets.\nSynergy: Leaf, Spike, Marksman\nCactus: Sure, she's a little prickly, but beneath all those spines is a kind and loving heart. She just wants to hug someone and get a hug back. Most folks can't manage it, and that's okay with her. She's been eyeing an armored mouse for a while. This time she might actually get that hug.",
+    "vi": "Kỹ năng: Xương Rồng bắn đạn xuyên qua mục tiêu dưới đất lẫn trên không.\nTộc Hệ: Lá Xanh, Gai Nhọn, Xạ Thủ\nXương Rồng: Trông cô gai góc thật đấy, nhưng ẩn dưới lớp gai ấy là một trái tim dịu dàng, đầy yêu thương. Cô chỉ muốn ôm ai đó và được ôm lại. Hầu hết mọi người đều chịu thua, nhưng cô chẳng để bụng. Cô đã ngắm chú chuột mặc giáp từ nãy đến giờ. Lần này có khi ôm được thật."
+  },
+  "介绍：击退前方所有僵尸。\n羁绊：绿叶，辅助\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>0</color>\n攻击间隔:8s\n三叶草:当三叶草五岁生日的时候，他得到了一个闪亮的生日蛋糕。他许好愿，然后深吸一口气却只吹灭了60%的蜡烛。然而他没有放弃，小时候的那次失败促使他更加努力直到现在。": {
+    "en": "Ability: Knocks back all zombies in front of it.\nSynergy: Leaf, Support\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>0</color>\nAttack interval: 8 s\nBlover: On his fifth birthday, Blover got a dazzling cake. He made a wish, took a deep breath, and blew out just 60% of the candles. He didn't give up. That childhood setback has kept him practicing ever since.",
+    "vi": "Kỹ năng: Đẩy lùi mọi zombie phía trước.\nTộc Hệ: Lá Xanh, Hỗ Trợ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>0</color>\nChu kỳ tấn công: 8 giây\nCỏ Ba Lá: Sinh nhật lên năm, cậu được tặng một chiếc bánh kem lấp lánh. Cậu ước một điều, hít thật sâu rồi thổi tắt được đúng 60% số nến. Cậu vẫn kiên trì. Lần hụt hơi hồi nhỏ ấy khiến cậu luyện tập chăm chỉ đến tận bây giờ."
+  },
+  "介绍：卷心菜投手可以投掷卷心菜。\n羁绊：绿叶，投手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>40/80/160</color>\n攻击间隔:每3s投掷<color=red>1</color>颗包菜\n卷心菜:卷心菜投手用卷心菜砸僵尸干得很好，它以此赚钱，毕竟，它擅长这个。只是首先他不明白僵尸们是怎么爬上屋顶的。": {
+    "en": "Ability: Lobs cabbages.\nSynergy: Leaf, Lobber\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>40/80/160</color>\nAttack interval: Lobs <color=red>1</color> cabbage every 3 s.\nCabbage-pult: He makes a living beaning zombies with cabbages. He's good at it, after all. He just can't figure out how the zombies got onto the roof in the first place.",
+    "vi": "Kỹ năng: Ném bắp cải.\nTộc Hệ: Lá Xanh, Pháo Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>40/80/160</color>\nChu kỳ tấn công: Ném <color=red>1</color> cây bắp cải mỗi 3 giây.\nBắp Cải Phóng: Cậu kiếm sống bằng nghề ném bắp cải vào đầu zombie. Dù sao đó cũng là sở trường của cậu. Cậu chỉ thắc mắc không biết lũ zombie leo lên mái nhà bằng cách nào."
+  },
+  "介绍：发射寒冰豌豆和冰锥(<color=red>15%/25%/50%</color>)\n羁绊：冰霜，射手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>20</color>\n攻击间隔:每1.5s发射<color=red>1/2/4</color>颗\n寒冰射手:“我不能因为畏惧火焰就不靠近它。”，寒冰射手如是说道，于是它便往脑袋上面装了一坨火焰": {
+    "en": "Ability: Fires frozen peas and has a <color=red>15%/25%/50%</color> chance to fire icicles.\nSynergy: Frost, Marksman\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>20</color>\nAttack interval: Fires <color=red>1/2/4</color> shots every 1.5 s.\nSnow Pea: “I can't let my fear of fire keep me away from it,” he said, and promptly stuck a flame on top of his head.",
+    "vi": "Kỹ năng: Bắn đậu băng và có <color=red>15%/25%/50%</color> cơ hội bắn mũi băng.\nTộc Hệ: Băng Giá, Xạ Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>20</color>\nChu kỳ tấn công: Bắn <color=red>1/2/4</color> viên mỗi 1,5 giây.\nĐậu Băng: “Mình không thể vì sợ lửa mà cứ tránh xa nó được.” Nói xong, cậu gắn ngay một ngọn lửa lên đầu."
+  },
+  "介绍：叶子保护伞保护着邻近的植物不被蹦极僵尸和投石车僵尸所伤害。并反弹僵尸的子弹\n羁绊：绿叶，护卫\n生命值：<color=red>300/600/1200</color>\n叶子保护伞:“砰！你喜欢这样不，我还可以做给你瞧。砰！哇！我快速向上张开我的叶子，来保护我的邻居。耶！就是这样。没错，就是这样，相信我。": {
+    "en": "Ability: Protects nearby plants from Bungee Zombies and Catapult Zombies. Also reflects enemy projectiles.\nSynergy: Leaf, Guard\nHealth: <color=red>300/600/1200</color>\nUmbrella Leaf: “Pow! Like that? I can do it again. Pow! Wow! I snap my leaves up to protect my neighbors. Yeah! Just like that. Trust me, that's how it works.”",
+    "vi": "Kỹ năng: Bảo vệ cây lân cận khỏi Zombie Bungee và Zombie Xe Bắn Đá, đồng thời phản lại đạn của zombie.\nTộc Hệ: Lá Xanh, Hộ Vệ\nMáu: <color=red>300/600/1200</color>\nLá Dù: “Bộp! Thích không? Xem tớ làm lại nhé. Bộp! Oa! Tớ bật lá lên thật nhanh để che cho hàng xóm. Tuyệt! Đúng thế đấy. Tin tớ đi.”"
+  },
+  "介绍：吸附铁制品，然后每0.5s消耗铁制品200%攻击力的韧性。\n羁绊：菌王，辅助\n磁力菇：磁力是一种强大的力量；非常强大，强大到有时都吓到磁力菇自己了。能力越大，责任越大，他不知道自己能否肩负得起这重担。": {
+    "en": "Ability: Pulls in iron objects and reduces their durability by 200% of its Attack every 0.5 s.\nSynergy: Shroom, Support\nMagnet-shroom: Magnetism is a powerful force. So powerful it scares him sometimes. With great power comes great responsibility, and he's still wondering whether he's up to it.",
+    "vi": "Kỹ năng: Hút vật bằng sắt. Cứ 0,5 giây, độ bền của chúng giảm một lượng bằng 200% Sát Thương.\nTộc Hệ: Vua Nấm, Hỗ Trợ\nNấm Nam Châm: Từ lực rất mạnh. Mạnh đến mức đôi khi chính cậu cũng thấy sợ. Sức mạnh càng lớn, trách nhiệm càng cao. Cậu vẫn tự hỏi mình có gánh nổi không."
+  },
+  "介绍：在3*3范围内生成火环点燃经过的投掷物\n羁绊：金光，辅助\n路灯花:路灯花抵触科学，它只会埋头蛮干。其他植物吃的是光，挤出的是氧气。路灯花吃的是黑暗，挤出的却是光。对于它如何能产生光这件事，路灯花持谨慎态度。“我不会说这是“巫术”，我也不会使用“黑暗力量”，我只是……我想我说得够多的了。”": {
+    "en": "Ability: Creates a ring of fire in a 3×3 area that ignites lobbed projectiles passing through it.\nSynergy: Golden, Support\nPlantern: He isn't much for science. He just puts his head down and gets on with it. Other plants take in light and give off oxygen. He takes in darkness and gives off light. He's cagey about how that works. “I wouldn't call it witchcraft. I don't use dark powers. I just… I think I've said enough.”",
+    "vi": "Kỹ năng: Tạo vòng lửa trong vùng 3×3, đốt cháy mọi vật ném bay qua.\nTộc Hệ: Ánh Kim, Hỗ Trợ\nHoa Đèn Lồng: Cậu chẳng mặn mà với khoa học, cứ cắm đầu làm thôi. Cây khác hấp thụ ánh sáng rồi nhả oxy. Riêng cậu hấp thụ bóng tối rồi tỏa sáng. Cậu khá kín tiếng về cách mình làm được điều đó. “Tôi đâu gọi đó là phép thuật. Tôi cũng đâu dùng sức mạnh hắc ám. Tôi chỉ… Chắc tôi nói đủ rồi.”"
+  },
+  "介绍：地刺可以扎破轮胎，并对踩到他的僵尸造成伤害\n羁绊：尖刺，肉盾，格斗\n生命值：<color=red>300/900/2700</color>\n攻击力：<color=red>10/30/60</color>\n攻击间隔:1s\n地刺:地刺痴迷冰球，它买了包厢的季票。他一直关注着它喜欢的球员，它也始终如一的在赛后清理冰球场。但只有一个问题：它害怕冰球。": {
+    "en": "Ability: Punctures tires and damages zombies that step on it.\nSynergy: Spike, Tank, Brawler\nHealth: <color=red>300/900/2700</color>\nAttack: <color=red>10/30/60</color>\nAttack interval: 1 s\nSpikeweed: He's obsessed with ice hockey. He has season tickets in a private box, follows his favorite players, and helps clean the rink after every game. There's just one problem: he's afraid of the puck.",
+    "vi": "Kỹ năng: Chọc thủng lốp xe và gây sát thương cho zombie giẫm lên mình.\nTộc Hệ: Gai Nhọn, Đỡ Đòn, Đấu Sĩ\nMáu: <color=red>300/900/2700</color>\nSát Thương: <color=red>10/30/60</color>\nChu kỳ tấn công: 1 giây\nCỏ Gai: Cậu mê khúc côn cầu trên băng. Cậu mua vé cả mùa ở khoang riêng, theo dõi các cầu thủ yêu thích và trận nào cũng phụ dọn sân. Chỉ có một vấn đề: cậu sợ đĩa khúc côn cầu."
+  },
+  "介绍：坚果墙拥有足以保护其他植物的坚硬外壳。\n羁绊：韧皮，肉盾\n生命值：<color=red>4000/8000/12000</color>\n坚果墙：“人们常知道，被僵尸啃是一种很放松的运动，让人…很舒": {
+    "en": "Ability: Its hard shell shields other plants.\nSynergy: Bark, Tank\nHealth: <color=red>4000/8000/12000</color>\nWall-nut: “Everyone knows getting chewed on by zombies is a relaxing pastime. It's… quite comf…”",
+    "vi": "Kỹ năng: Lớp vỏ cứng che chắn cho các cây khác.\nTộc Hệ: Vỏ Cứng, Đỡ Đòn\nMáu: <color=red>4000/8000/12000</color>\nÓc Chó: “Ai cũng biết được zombie gặm là một thú tiêu khiển thư giãn. Cảm giác… dễ ch…”"
+  },
+  "介绍：大蒜可以让僵尸改变前进的路线。\n羁绊：肉盾，护卫\n大蒜:路线转向；这不仅仅是大蒜的专业，更是它的热情所在。他在布鲁塞尔大学里，获得了转向学的博士学位。它能把路线向量和反击阵列，扯上一整天。它甚至会把家里的东西，搬到大街上去。不知道为什么，它老婆还可以忍受这些？": {
+    "en": "Ability: Makes zombies switch lanes.\nSynergy: Tank, Guard\nGarlic: Rerouting is his specialty and his passion. He earned a doctorate in rerouting from the University of Brussels. He could talk all day about route vectors and counterattack formations. He even rearranges the furniture right out into the street. How does his wife put up with it?",
+    "vi": "Kỹ năng: Buộc zombie đổi hàng.\nTộc Hệ: Đỡ Đòn, Hộ Vệ\nTỏi: Đổi hướng vừa là nghề vừa là đam mê của cậu. Cậu lấy bằng tiến sĩ ngành đổi hướng ở Đại học Brussels. Cậu có thể thao thao cả ngày về vectơ đường đi và đội hình phản công. Cậu còn bê cả đồ đạc trong nhà ra đường. Không hiểu sao vợ cậu vẫn chịu nổi nhỉ?"
+  },
+  "介绍：射程很近。\n羁绊：菌王，格斗\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>20/40/80</color>\n攻击间隔:每1.5s发射<color=red>1</color>颗孢子\n小喷菇：“我也是最近才知道僵尸的存在，和很多蘑菇一样，我只是把他们想象成童话和电影里的怪物。不过这次的经历已经让我大开眼界了。": {
+    "en": "Ability: Has very short range.\nSynergy: Shroom, Brawler\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>20/40/80</color>\nAttack interval: Fires <color=red>1</color> spore every 1.5 s.\nPuff-shroom: “I only recently found out zombies were real. Like most mushrooms, I thought they were monsters from fairy tales and movies. This whole experience has really opened my eyes.”",
+    "vi": "Kỹ năng: Tầm đánh rất ngắn.\nTộc Hệ: Vua Nấm, Đấu Sĩ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>20/40/80</color>\nChu kỳ tấn công: Bắn <color=red>1</color> bào tử mỗi 1,5 giây.\nNấm Phun Nhỏ: “Tớ mới biết zombie có thật gần đây thôi. Như bao cây nấm khác, tớ cứ tưởng chúng là quái vật trong truyện cổ tích và phim ảnh. Phen này đúng là mở mang tầm mắt.”"
+  },
+  "介绍：忧郁蘑菇围绕自身释放大量烟雾\n羁绊：菌王，群攻，格斗\n忧郁蘑菇:“我一直喜欢释放大量氤氲”忧郁蘑菇说。“我知道很多人受不了这样，它们说这样：“很低俗很恶臭”。我只能说，你们更想被僵尸啃掉脑壳么？”": {
+    "en": "Ability: Releases clouds of fumes all around itself.\nSynergy: Shroom, AoE, Brawler\nGloom-shroom: “I've always liked putting out a good cloud of fumes. I know some people can't stand it. They call it gross and smelly. All I've got to say is, would you rather have zombies chew your head off?”",
+    "vi": "Kỹ năng: Phun khói dày đặc ra xung quanh.\nTộc Hệ: Vua Nấm, Diện Rộng, Đấu Sĩ\nNấm U Sầu: “Tôi vẫn thích phun ra cả đám khói mù mịt. Tôi biết nhiều người chịu không nổi, cứ chê tôi thô lỗ với bốc mùi. Tôi chỉ hỏi một câu thôi: mấy người thích bị zombie gặm bay đầu hơn à?”"
+  },
+  "介绍：攻击任何线上的僵尸以及气球僵尸\n羁绊：追踪，尖刺，射手\n香蒲：“嗷！”香蒲说：“嗷！嗷！嗷！这让你困惑么？你不会就因为我名字里有猫，还有我看着像只猫就期待我喵喵喵的叫？这里可不是这样的，我可不想被随便归类的那一种。”": {
+    "en": "Ability: Attacks zombies in any lane, including Balloon Zombies.\nSynergy: Homing, Spike, Marksman\nCattail: “Woof! Woof, woof, woof! Confused? Did you expect me to meow just because I've got ‘cat’ in my name and look like one? That's not how I do things. I don't like being put in a box.”",
+    "vi": "Kỹ năng: Tấn công zombie ở mọi hàng, kể cả zombie bóng bay.\nTộc Hệ: Truy Đuổi, Gai Nhọn, Xạ Thủ\nCỏ Đuôi Mèo: “Gâu! Gâu, gâu, gâu! Ngạc nhiên à? Chỉ vì tên tôi có chữ ‘mèo’ và tôi trông giống mèo mà bạn tưởng tôi sẽ kêu meo meo sao? Còn lâu nhé. Tôi chẳng thích bị gán mác đâu.”"
+  },
+  "介绍：攻击前方5格的所有僵尸。\n羁绊：菌王，群攻\n大喷菇:“我以前那份没前途的工作，是为一个面包房生产酵母孢，”大喷菇说。“然后小喷菇，上帝保佑它，告诉了我这个喷杀僵尸的机会。现在我真觉得自己完全不同了": {
+    "en": "Ability: Hits all zombies up to 5 tiles ahead.\nSynergy: Shroom, AoE\nFume-shroom: “I used to have a dead-end job making yeast spores for a bakery. Then Puff-shroom, bless him, told me about this zombie-fumigating gig. I feel like a whole new mushroom now.”",
+    "vi": "Kỹ năng: Tấn công mọi zombie trong 5 ô phía trước.\nTộc Hệ: Vua Nấm, Diện Rộng\nNấm Phun Khói: “Hồi trước tôi làm bào tử nấm men cho một tiệm bánh, công việc chẳng có tương lai gì. May mà Nấm Phun Nhỏ tốt bụng mách tôi vụ phun khói diệt zombie này. Giờ tôi thấy mình như một cây nấm hoàn toàn khác.”"
+  },
+  "介绍：杨桃可以向五个方向发射小杨桃。\n羁绊：金光，射手\n杨桃:“嘿，哥们，有一天我去看牙医，他说我有四个牙洞。我一数，我就只有一颗牙齿！一颗牙齿长了四个牙洞？怎么会这样啊？”": {
+    "en": "Ability: Fires small starfruit in five directions.\nSynergy: Golden, Marksman\nStarfruit: “Hey, buddy, I went to the dentist the other day and he said I had four cavities. I counted my teeth. I've only got one! Four cavities in one tooth? How does that even happen?”",
+    "vi": "Kỹ năng: Bắn khế nhỏ theo năm hướng.\nTộc Hệ: Ánh Kim, Xạ Thủ\nKhế Sao: “Này anh bạn, hôm nọ tôi đi nha sĩ, ông ấy bảo tôi có bốn lỗ sâu răng. Tôi đếm lại thì chỉ có đúng một cái răng! Một cái răng mà sâu bốn lỗ? Sao lại thế được nhỉ?”"
+  },
+  "介绍：概率将子弹转换为阳光\n羁绊：菌王，金光\n生命值：<color=red>300/400/500</color>\n转换概率:<color=red>3%/5%/8%</color>\n上限：<color=red>1/2/4</color>\n阳光菇: 阳光菇讨厌阳光。恨到当它内部产生点阳光时，就尽可能快的吐出来。它就是不能忍受这个。对它来说，阳光令人厌恶。": {
+    "en": "Ability: Has a chance to turn projectiles into Sun.\nSynergy: Shroom, Golden\nHealth: <color=red>300/400/500</color>\nConversion chance: <color=red>3%/5%/8%</color>\nCap: <color=red>1/2/4</color>\nSun-shroom: He hates sunlight. As soon as any builds up inside him, he spits it out as fast as he can. He just can't stand it. Sunlight makes him sick.",
+    "vi": "Kỹ năng: Có cơ hội biến đạn thành Mặt Trời.\nTộc Hệ: Vua Nấm, Ánh Kim\nMáu: <color=red>300/400/500</color>\nTỉ lệ chuyển hóa: <color=red>3%/5%/8%</color>\nGiới hạn: <color=red>1/2/4</color>\nNấm Mặt Trời: Cậu ghét ánh nắng đến mức hễ trong người vừa tạo ra chút ánh nắng nào là nhổ ra ngay. Cậu chẳng chịu nổi thứ ấy. Cứ nghĩ đến ánh nắng là cậu đã thấy phát ói."
+  },
+  "介绍：燃烧大部分的子弹（冰豌豆则变为熟豌豆）每1点攻击力提升2.5%的伤害。子弹销毁时对一格内的敌人造成一半的伤害。\n羁绊：辅助，肉盾，韧皮\n火炬树桩:每个人都喜欢和拥戴火炬树桩，他们喜欢他的诚实和坚贞的友谊，以及增强豌豆伤害的能力。但它也有“不能说的秘密”：它不识字！": {
+    "en": "Ability: Ignites most projectiles and cooks frozen peas instead. Each point of Attack boosts their damage by 2.5%. When a projectile is destroyed, it deals half its damage to enemies within 1 tile.\nSynergy: Support, Tank, Bark\nTorchwood: Everyone loves and respects him for his honesty, his loyalty, and his knack for making peas hit harder. But he's got a secret he won't tell anyone: he can't read!",
+    "vi": "Kỹ năng: Đốt cháy hầu hết các loại đạn, riêng đậu băng thì bị nấu chín. Mỗi điểm Sát Thương tăng sát thương của đạn thêm 2,5%. Khi đạn bị phá hủy, nó gây một nửa sát thương lên kẻ địch trong phạm vi 1 ô.\nTộc Hệ: Hỗ Trợ, Đỡ Đòn, Vỏ Cứng\nGốc Cây Lửa: Ai cũng yêu quý và nể trọng cậu vì tính thật thà, tình bạn son sắt và tài làm đậu bắn đau hơn. Nhưng cậu có một bí mật chẳng dám kể ai: cậu không biết chữ!"
+  },
+  "介绍：玉米投手，可以投掷玉米粒和黄油(<color=red>25%</color>)。\n羁绊：玉米，金光，投手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>40/80/160</color>\n攻击间隔:每3s投掷<color=red>1</color>颗玉米粒<color=red>50%</color>攻击力/黄油\n玉米投手:玉米投手是投手兄弟中的老大；他们三兄弟当中，只有玉米记得其它人的生日，只不过它记得不太准而已。": {
+    "en": "Ability: Lobs corn kernels or butter (<color=red>25%</color> chance for butter).\nSynergy: Corn, Golden, Lobber\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>40/80/160</color>\nAttack interval: Every 3 s, lobs <color=red>1</color> kernel for <color=red>50%</color> of Attack, or a pat of butter.\nKernel-pult: He's the eldest of the three catapult brothers and the only one who remembers the others' birthdays. He just doesn't always get the dates right.",
+    "vi": "Kỹ năng: Ném hạt ngô hoặc bơ (<color=red>25%</color> cơ hội ném bơ).\nTộc Hệ: Ngô, Ánh Kim, Pháo Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>40/80/160</color>\nChu kỳ tấn công: Mỗi 3 giây, ném <color=red>1</color> hạt ngô gây sát thương bằng <color=red>50%</color> Sát Thương, hoặc ném một miếng bơ.\nNgô Phóng: Cậu là anh cả trong ba anh em chuyên ném. Chỉ mình cậu nhớ sinh nhật hai đứa em, có điều ngày thì nhớ lúc đúng lúc sai."
+  },
+  "介绍：胆小菇是一种远程射手，敌人接近后会躲起来每0.2s造成0.25攻击力的伤害。\n羁绊：菌王，射手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>20/40/80</color>\n攻击间隔:每1.5s发射<color=red>1</color>颗孢子\n胆小菇:“谁在那？”胆小菇低声说，声音细微难辨。“走开！我不想见任何人。除非……除非你是马戏团的人。”": {
+    "en": "Ability: Attacks from range. When an enemy gets close, hides and deals 25% of its Attack as damage every 0.2 s.\nSynergy: Shroom, Marksman\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>20/40/80</color>\nAttack interval: Fires <color=red>1</color> spore every 1.5 s.\nScaredy-shroom: “Who's there?” he whispers, barely loud enough to hear. “Go away! I don't want to see anyone. Unless… unless you're with the circus.”",
+    "vi": "Kỹ năng: Tấn công từ xa. Khi kẻ địch đến gần, nấm núp xuống và gây sát thương bằng 25% Sát Thương mỗi 0,2 giây.\nTộc Hệ: Vua Nấm, Xạ Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>20/40/80</color>\nChu kỳ tấn công: Bắn <color=red>1</color> bào tử mỗi 1,5 giây.\nNấm Nhát Gan: “Ai đấy?” cậu thì thầm, nhỏ đến mức gần như chẳng nghe thấy. “Đi đi! Tôi không muốn gặp ai cả. Trừ phi… trừ phi bạn ở đoàn xiếc.”"
+  },
+  "介绍：西瓜投手对僵尸造成100%攻击力的伤害再对3*3的僵尸造成一半伤害。\n羁绊：绿叶，群攻，投手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>52/104/208</color>\n攻击间隔:每3s投掷<color=red>1</color>颗\n西瓜投手:低调从来不是西瓜投手的风格，“太阳——赐予我——力量，我可是草地上最能打的人”，他说“我不是吹牛，瞅瞅那些统计数据，你就会明白了。”": {
+    "en": "Ability: Deals 100% of its Attack as damage to its target and half that damage to zombies in a 3×3 area.\nSynergy: Leaf, AoE, Lobber\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>52/104/208</color>\nAttack interval: Lobs <color=red>1</color> melon every 3 s.\nMelon-pult: He's never been the modest type. “Sun, grant me strength! I'm the toughest plant on the lawn,” he says. “I'm not bragging. Just look at the numbers.”",
+    "vi": "Kỹ năng: Gây sát thương bằng 100% Sát Thương lên mục tiêu và một nửa lượng đó lên zombie trong vùng 3×3.\nTộc Hệ: Lá Xanh, Diện Rộng, Pháo Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>52/104/208</color>\nChu kỳ tấn công: Ném <color=red>1</color> quả dưa mỗi 3 giây.\nDưa Hấu Phóng: Khiêm tốn xưa nay chẳng phải sở trường của cậu. “Mặt Trời ơi, hãy ban sức mạnh cho ta! Tôi là cây đánh đấm giỏi nhất bãi cỏ này,” cậu nói. “Tôi đâu có khoác lác. Cứ nhìn chỉ số là biết.”"
+  },
+  "介绍：豌豆射手，你的第一道防线。它们通过发射豌豆来攻击僵尸。\n羁绊：绿叶，射手\n生命值：<color=red>300/400/500</color>\n攻击力：<color=red>20</color>\n攻击间隔:1.5s发射<color=red>1/2/4</color>颗豌豆\n一棵植物，怎么能如此快地生长，并发射如此多的豌豆呢？豌豆射手：“努力工作，奉献自己，再加上一份阳光，高纤维和氧化碳均衡搭配，这种健康早餐让一切成为可能。”": {
+    "en": "Ability: Peashooter is your first line of defense. It fires peas at zombies.\nSynergy: Leaf, Marksman\nHealth: <color=red>300/400/500</color>\nAttack: <color=red>20</color>\nAttack interval: Fires <color=red>1/2/4</color> peas every 1.5 s.\nHow can one plant grow so fast and shoot so many peas? Peashooter says, “Hard work, dedication, and a serving of Sun. A balanced breakfast of fiber and carbon dioxide makes anything possible.”",
+    "vi": "Kỹ năng: Đậu Bắn Tỉa là tuyến phòng thủ đầu tiên của bạn. Cậu bắn đậu vào zombie.\nTộc Hệ: Lá Xanh, Xạ Thủ\nMáu: <color=red>300/400/500</color>\nSát Thương: <color=red>20</color>\nChu kỳ tấn công: Bắn <color=red>1/2/4</color> hạt đậu mỗi 1,5 giây.\nSao một cây có thể lớn nhanh và bắn nhiều đậu đến thế? Đậu Bắn Tỉa đáp: “Chăm chỉ, tận tụy và thêm một phần Mặt Trời. Bữa sáng cân bằng chất xơ và khí CO₂ thì làm gì cũng được.”"
+  },
+  "介绍：金盏花每回合提供金币，银币和钻石。\n羁绊：金钱，金光，辅助\n金盏花:金盏花耗费了许多时间；来考虑是吐出一枚金币，还是吐出一枚银币。她权衡着各个角度，不停地思索着。她做了坚实的研究，并且，继续出版她当前的研究成果。这就是成功者们，总是最先进的原因。": {
+    "en": "Ability: Produces gold coins, silver coins, and diamonds each round.\nSynergy: Gold, Golden, Support\nMarigold: She spends a lot of time deciding whether to spit out a gold coin or a silver one. She weighs the question from every angle, thinks it over, does her research, and keeps publishing her findings. That's how the best stay ahead.",
+    "vi": "Kỹ năng: Tạo xu vàng, xu bạc và kim cương mỗi vòng.\nTộc Hệ: Tiền Tài, Ánh Kim, Hỗ Trợ\nHoa Cúc Vàng: Cô mất rất nhiều thời gian để quyết định nên nhả ra xu vàng hay xu bạc. Cô cân nhắc đủ đường, suy đi tính lại, nghiên cứu kỹ lưỡng rồi đều đặn công bố kết quả. Người thành công luôn dẫn đầu là nhờ vậy."
+  },
+  "仙人掌": {
+    "en": "Cactus",
+    "vi": "Xương Rồng"
+  },
+  "仙桃之助": {
+    "en": "Peach Blessing",
+    "vi": "Phúc Đào Tiên"
+  },
+  "休眠锻炉\n": {
+    "en": "Dormant Forge\n",
+    "vi": "Lò Rèn Ngủ Yên\n"
+  },
+  "伤害:": {
+    "en": "Damage:",
+    "vi": "Sát thương:"
+  },
+  "伤害: {0}": {
+    "en": "Damage: {0}",
+    "vi": "Sát thương: {0}"
+  },
+  "伤害显示": {
+    "en": "Show Damage",
+    "vi": "Hiện Sát Thương"
+  },
+  "低费小组": {
+    "en": "Low-Cost Crew",
+    "vi": "Đội Giá Thấp"
+  },
+  "你失败了": {
+    "en": "Defeat",
+    "vi": "Thất Bại"
+  },
+  "你想返回主菜单吗？": {
+    "en": "Return to the main menu?",
+    "vi": "Bạn muốn về menu chính chứ?"
+  },
+  "你成功了!!! 你是园艺大师!!!": {
+    "en": "You did it! You're a master gardener!",
+    "vi": "Bạn thắng rồi! Bạn đúng là bậc thầy làm vườn!"
+  },
+  "你确定要退出游戏吗？": {
+    "en": "Quit the game?",
+    "vi": "Bạn muốn thoát game chứ?"
+  },
+  "你确定要重新开始游戏吗？": {
+    "en": "Restart the game?",
+    "vi": "Bạn muốn chơi lại từ đầu chứ?"
+  },
+  "你装备栏的装备每波会随机变化，获得1个随机光明装备": {
+    "en": "Your equipped items are randomized each wave. Gain 1 random Radiant item.",
+    "vi": "Trang bị đang mang đổi ngẫu nhiên mỗi đợt. Nhận 1 trang bị Ánh Sáng ngẫu nhiên."
+  },
+  "你装备栏的装备每波会随机变化，获得2个随机装备": {
+    "en": "Your equipped items are randomized each wave. Gain 2 random items.",
+    "vi": "Trang bị đang mang đổi ngẫu nhiên mỗi đợt. Nhận 2 trang bị ngẫu nhiên."
+  },
+  "你装备栏的装备每波会随机变化，获得一个随机装备": {
+    "en": "Your equipped items are randomized each wave. Gain 1 random item.",
+    "vi": "Trang bị đang mang đổi ngẫu nhiên mỗi đợt. Nhận 1 trang bị ngẫu nhiên."
+  },
+  "你需要为手套提供至少三个装备栏位": {
+    "en": "The gloves need at least 3 item slots.",
+    "vi": "Găng tay cần ít nhất 3 ô trang bị."
+  },
+  "值得等待": {
+    "en": "Worth the Wait",
+    "vi": "Đáng Chờ Đợi"
+  },
+  "值得等待II": {
+    "en": "Worth the Wait II",
+    "vi": "Đáng Chờ Đợi II"
+  },
+  "僵尸数量已设置为: {0}": {
+    "en": "Zombie count set to: {0}",
+    "vi": "Số zombie đã đặt: {0}"
+  },
+  "光和吸血鬼共存吗？？": {
+    "en": "Can vampires and light coexist?!",
+    "vi": "Ma cà rồng sống chung với ánh sáng được sao?!"
+  },
+  "光明二爷的眼镜": {
+    "en": "Radiant Master Er's Glasses",
+    "vi": "Kính Nhị Gia Ánh Sáng"
+  },
+  "光明仙桃之助": {
+    "en": "Radiant Peach Blessing",
+    "vi": "Phúc Đào Tiên Ánh Sáng"
+  },
+  "光明升级": {
+    "en": "Radiant Upgrade",
+    "vi": "Nâng Cấp Ánh Sáng"
+  },
+  "光明压电陶瓷": {
+    "en": "Radiant Piezoelectric Ceramic",
+    "vi": "Gốm Áp Điện Ánh Sáng"
+  },
+  "光明吸血鬼的牙": {
+    "en": "Radiant Vampire Fang",
+    "vi": "Nanh Ma Cà Rồng Ánh Sáng"
+  },
+  "光明唱片机": {
+    "en": "Radiant Record Player",
+    "vi": "Máy Hát Đĩa Ánh Sáng"
+  },
+  "光明巧克力": {
+    "en": "Radiant Chocolate",
+    "vi": "Sô Cô La Ánh Sáng"
+  },
+  "光明巧克力蛋": {
+    "en": "Radiant Chocolate Egg",
+    "vi": "Trứng Sô Cô La Ánh Sáng"
+  },
+  "光明手套": {
+    "en": "Radiant Gloves",
+    "vi": "Găng Tay Ánh Sáng"
+  },
+  "光明月光石": {
+    "en": "Radiant Moonstone",
+    "vi": "Đá Mặt Trăng Ánh Sáng"
+  },
+  "光明植物营养液": {
+    "en": "Radiant Plant Nutrient Solution",
+    "vi": "Dung Dịch Dưỡng Cây Ánh Sáng"
+  },
+  "光明水壶": {
+    "en": "Radiant Watering Can",
+    "vi": "Bình Tưới Ánh Sáng"
+  },
+  "光明泉源": {
+    "en": "Radiant Spring",
+    "vi": "Suối Nguồn Ánh Sáng"
+  },
+  "光明热可可": {
+    "en": "Radiant Hot Cocoa",
+    "vi": "Ca Cao Nóng Ánh Sáng"
+  },
+  "光明瓷蛋": {
+    "en": "Radiant Porcelain Egg",
+    "vi": "Trứng Sứ Ánh Sáng"
+  },
+  "光明瓷质小刀": {
+    "en": "Radiant Ceramic Knife",
+    "vi": "Dao Sứ Ánh Sáng"
+  },
+  "光明石英十字架": {
+    "en": "Radiant Quartz Cross",
+    "vi": "Thánh Giá Thạch Anh Ánh Sáng"
+  },
+  "光明破片塑料蛋": {
+    "en": "Radiant Plastic Shard Egg",
+    "vi": "Trứng Mảnh Nhựa Ánh Sáng"
+  },
+  "光明纤维蛋": {
+    "en": "Radiant Fiber Egg",
+    "vi": "Trứng Sợi Ánh Sáng"
+  },
+  "光明纯黑巧": {
+    "en": "Radiant Pure Dark Chocolate",
+    "vi": "Sô Cô La Đen Nguyên Chất Ánh Sáng"
+  },
+  "光明肥料": {
+    "en": "Radiant Fertilizer",
+    "vi": "Phân Bón Ánh Sáng"
+  },
+  "光明蓝石项链": {
+    "en": "Radiant Bluestone Necklace",
+    "vi": "Vòng Đá Xanh Ánh Sáng"
+  },
+  "光明装\n": {
+    "en": "Radiant Gear\n",
+    "vi": "Đồ Ánh Sáng\n"
+  },
+  "光明装备库": {
+    "en": "Radiant Item Pool",
+    "vi": "Kho Đồ Ánh Sáng"
+  },
+  "光明闪电芦苇": {
+    "en": "Radiant Lightning Reed",
+    "vi": "Sậy Sét Ánh Sáng"
+  },
+  "光明除虫剂": {
+    "en": "Radiant Bug Spray",
+    "vi": "Thuốc Trừ Sâu Ánh Sáng"
+  },
+  "全屏": {
+    "en": "Fullscreen",
+    "vi": "Toàn Màn Hình"
+  },
+  "全屏\n": {
+    "en": "Fullscreen\n",
+    "vi": "Toàn Màn Hình\n"
+  },
+  "全部收下": {
+    "en": "Take All",
+    "vi": "Nhận Tất Cả"
+  },
+  "公告": {
+    "en": "Announcements",
+    "vi": "Thông Báo"
+  },
+  "共生": {
+    "en": "Symbiosis",
+    "vi": "Cộng Sinh"
+  },
+  "共生纹章": {
+    "en": "Symbiosis Emblem",
+    "vi": "Ấn Cộng Sinh"
+  },
+  "共生羁绊达到等级6": {
+    "en": "Reach Level 6 in the Symbiosis Synergy",
+    "vi": "Đạt cấp 6 Tộc Hệ Cộng Sinh"
+  },
+  "关闭": {
+    "en": "Close",
+    "vi": "Đóng"
+  },
+  "养成游戏": {
+    "en": "Raising Sim",
+    "vi": "Game Nuôi Dưỡng"
+  },
+  "冰瓜": {
+    "en": "Winter Melon",
+    "vi": "Dưa Hấu Băng"
+  },
+  "冰霜": {
+    "en": "Frost",
+    "vi": "Băng Giá"
+  },
+  "凹透镜": {
+    "en": "Concave Lens",
+    "vi": "Thấu Kính Lõm"
+  },
+  "出售": {
+    "en": "Sell",
+    "vi": "Bán"
+  },
+  "分": {
+    "en": "Points",
+    "vi": "Điểm"
+  },
+  "分数为0，无法刷新！": {
+    "en": "Can't refresh with 0 points!",
+    "vi": "Có 0 điểm nên không thể làm mới!"
+  },
+  "分辨率": {
+    "en": "Resolution",
+    "vi": "Độ Phân Giải"
+  },
+  "刚地刺": {
+    "en": "Spikerock",
+    "vi": "Gai Thép"
+  },
+  "利息": {
+    "en": "Interest",
+    "vi": "Lợi Tức"
+  },
+  "利息!?": {
+    "en": "Interest?!",
+    "vi": "Lợi Tức?!"
+  },
+  "别再错过": {
+    "en": "Don't Miss Out Again",
+    "vi": "Đừng Bỏ Lỡ Nữa"
+  },
+  "制作者名单": {
+    "en": "Credits",
+    "vi": "Đội Ngũ Thực Hiện"
+  },
+  "制造美味": {
+    "en": "Make a Tasty Treat",
+    "vi": "Làm Món Ngon"
+  },
+  "刷新": {
+    "en": "Reroll",
+    "vi": "Đổi Cửa Hàng"
+  },
+  "刷新\n1阳光": {
+    "en": "Reroll\n1 Sun",
+    "vi": "Đổi Cửa Hàng\n1 Mặt Trời"
+  },
+  "刷新种子包18次后获得一个金铲铲冠冕。": {
+    "en": "Reroll the Seed Pack 18 times to get a Golden Spatula Crown.",
+    "vi": "Đổi Gói Hạt Giống 18 lần để nhận Vương Miện Xẻng Vàng."
+  },
+  "削皮刀": {
+    "en": "Paring Knife",
+    "vi": "Dao Gọt"
+  },
+  "功能：\n": {
+    "en": "Effect:\n",
+    "vi": "Công dụng:\n"
+  },
+  "加入光明的进化吧": {
+    "en": "Join the Radiant Evolution!",
+    "vi": "Hãy tham gia Tiến Hóa Ánh Sáng!"
+  },
+  "劣质木锤，用完就坏": {
+    "en": "A flimsy wooden mallet that breaks after one use.",
+    "vi": "Búa gỗ ọp ẹp, dùng một lần là hỏng."
+  },
+  "动画 '": {
+    "en": "Animation '",
+    "vi": "Hoạt ảnh '"
+  },
+  "化学材料": {
+    "en": "Chemical Reagent",
+    "vi": "Hóa Chất"
+  },
+  "升级喽": {
+    "en": "Level Up!",
+    "vi": "Lên Cấp Rồi!"
+  },
+  "卷心菜": {
+    "en": "Cabbage",
+    "vi": "Bắp Cải"
+  },
+  "卷心菜投手": {
+    "en": "Cabbage-pult",
+    "vi": "Bắp Cải Phóng"
+  },
+  "卸下装备": {
+    "en": "Unequip",
+    "vi": "Tháo Trang Bị"
+  },
+  "压电陶瓷": {
+    "en": "Piezoelectric Ceramic",
+    "vi": "Gốm Áp Điện"
+  },
+  "双发射手": {
+    "en": "Repeater",
+    "vi": "Đậu Bắn Đôi"
+  },
+  "反弹敌方的子弹": {
+    "en": "Reflects enemy projectiles",
+    "vi": "Phản đạn địch"
+  },
+  "取消": {
+    "en": "Cancel",
+    "vi": "Hủy"
+  },
+  "取消订阅 OnWaveStart 事件.": {
+    "en": "Unsubscribed from the OnWaveStart event.",
+    "vi": "Đã hủy đăng ký sự kiện OnWaveStart."
+  },
+  "变身！！！！": {
+    "en": "Transform!!!!",
+    "vi": "Biến Hình!!!!"
+  },
+  "古见xzz": {
+    "en": "Gujian xzz",
+    "vi": "Gujian xzz"
+  },
+  "只能给菌王植物": {
+    "en": "Shroom plants only",
+    "vi": "Chỉ dành cho cây Vua Nấm"
+  },
+  "可可": {
+    "en": "Cocoa",
+    "vi": "Ca Cao"
+  },
+  "叶子保护伞": {
+    "en": "Umbrella Leaf",
+    "vi": "Lá Dù"
+  },
+  "合成": {
+    "en": "Combine",
+    "vi": "Ghép"
+  },
+  "合成三星大嘴花": {
+    "en": "Make a 3-star Chomper",
+    "vi": "Ghép Hoa Ăn Thịt 3 sao"
+  },
+  "合成三星忧郁菇": {
+    "en": "Make a 3-star Gloom-shroom",
+    "vi": "Ghép Nấm U Sầu 3 sao"
+  },
+  "合成三星猫尾草": {
+    "en": "Make a 3-star Cattail",
+    "vi": "Ghép Cỏ Đuôi Mèo 3 sao"
+  },
+  "合成三星玉米加农炮": {
+    "en": "Make a 3-star Cob Cannon",
+    "vi": "Ghép Đại Bác Ngô 3 sao"
+  },
+  "合成三星金盏花": {
+    "en": "Make a 3-star Marigold",
+    "vi": "Ghép Hoa Cúc Vàng 3 sao"
+  },
+  "合成成功！生成新物品：": {
+    "en": "Combined successfully! New item:",
+    "vi": "Ghép thành công! Vật phẩm mới:"
+  },
+  "合成表": {
+    "en": "Recipes",
+    "vi": "Công Thức Ghép"
+  },
+  "名称": {
+    "en": "Name",
+    "vi": "Tên"
+  },
+  "吞噬": {
+    "en": "Devour",
+    "vi": "Nuốt Chửng"
+  },
+  "启动资金": {
+    "en": "Seed Money",
+    "vi": "Vốn Khởi Đầu"
+  },
+  "吸血": {
+    "en": "Lifesteal",
+    "vi": "Hút Máu"
+  },
+  "吸血鬼的牙": {
+    "en": "Vampire Fang",
+    "vi": "Nanh Ma Cà Rồng"
+  },
+  "吹风机": {
+    "en": "Blow Dryer",
+    "vi": "Máy Sấy Tóc"
+  },
+  "和成装融合成对应光明装备": {
+    "en": "Combine with a completed item to create its Radiant version.",
+    "vi": "Ghép với trang bị hoàn chỉnh để tạo phiên bản Ánh Sáng tương ứng."
+  },
+  "和成装融合成对应光明装备\n加入光明的进化吧": {
+    "en": "Combine with a completed item to create its Radiant version.\nJoin the Radiant Evolution!",
+    "vi": "Ghép với trang bị hoàn chỉnh để tạo phiên bản Ánh Sáng tương ứng.\nHãy tham gia Tiến Hóa Ánh Sáng!"
+  },
+  "唯快不破": {
+    "en": "Speed Is King",
+    "vi": "Tốc Độ Vô Địch"
+  },
+  "唱片机": {
+    "en": "Record Player",
+    "vi": "Máy Hát Đĩa"
+  },
+  "啃咬他的僵尸会换行行走": {
+    "en": "Zombies that bite this plant switch lanes.",
+    "vi": "Zombie cắn cây này sẽ đổi hàng."
+  },
+  "四个生命之源": {
+    "en": "Four Sources of Life",
+    "vi": "Bốn Nguồn Sống"
+  },
+  "团队建设I": {
+    "en": "Team Building I",
+    "vi": "Xây Dựng Đội Hình I"
+  },
+  "团队建设II": {
+    "en": "Team Building II",
+    "vi": "Xây Dựng Đội Hình II"
+  },
+  "固有能力:子弹追踪\n增加暴击率和暴击效果\nlv2:分别为15%和20%\nlv3:分别为25%和30%\nlv4:分别为40%和50%": {
+    "en": "Innate: Projectiles home in on enemies.\nIncreases Crit Chance and Crit Damage.\nLv. 2: +15% and +20%, respectively.\nLv. 3: +25% and +30%, respectively.\nLv. 4: +40% and +50%, respectively.",
+    "vi": "Nội tại: Đạn tự tìm mục tiêu.\nTăng Tỉ Lệ Chí Mạng và Sát Thương Chí Mạng.\nCấp 2: Tăng lần lượt 15% và 20%.\nCấp 3: Tăng lần lượt 25% và 30%.\nCấp 4: Tăng lần lượt 40% và 50%."
+  },
+  "图鉴—— ——植物": {
+    "en": "Almanac — Plants",
+    "vi": "Cẩm Nang — Cây"
+  },
+  "图鉴—— ——索引": {
+    "en": "Almanac — Index",
+    "vi": "Cẩm Nang — Mục Lục"
+  },
+  "图鉴—— ——装备": {
+    "en": "Almanac — Items",
+    "vi": "Cẩm Nang — Trang Bị"
+  },
+  "在3*3的范围内形成磁网，经过的投掷物会附带闪电。每1点攻击提升2.5%的伤害，子弹销毁时对至多2+(攻速整数部分)名僵尸造成1/4的伤害。且每磁化8枚子弹视为一次普通攻击。": {
+    "en": "Creates a 3×3 magnetic grid that charges lobbed projectiles passing through it with lightning. Each point of Attack increases their damage by 2.5%. When a projectile is destroyed, it deals a quarter of its damage to up to (2 + the whole-number part of Attack Speed) zombies. Every 8 projectiles magnetized count as one basic attack.",
+    "vi": "Tạo lưới từ 3×3, truyền sét vào đạn ném bay qua. Mỗi điểm Sát Thương tăng sát thương của đạn thêm 2,5%. Khi bị phá hủy, viên đạn gây một phần tư sát thương lên tối đa (2 + phần nguyên của Tốc Độ Đánh) zombie. Cứ từ hóa 8 viên đạn thì tính là một đòn đánh thường."
+  },
+  "在一局游戏中最大阳光数量达到1000.": {
+    "en": "Reach 1,000 Sun in a single game.",
+    "vi": "Đạt 1.000 Mặt Trời trong một ván."
+  },
+  "在位置 {0} 生成了僵尸。": {
+    "en": "Spawned a zombie at position {0}.",
+    "vi": "Đã tạo một zombie tại vị trí {0}."
+  },
+  "在商店购买植物后，会在花盆备战位置生成，备战位置不足无法购买植物。拖动植物上场，每种植物最多上场5只，等级会限制你上场的植物种类。购买经验提升等级，上场更多的植物。\n你的阳光每有10点就会生成一个向日葵，她会给你额外的阳光。\n你会获得肥料喷壶等装备，长按可查看他们的属性。\n植物都有羁绊，有着相同羁绊的不同植物同时上场时会增加羁绊的等级，点击左侧羁绊的图标可查看羁绊信息。\n在每个大阶段开始时你可以选择强化，每个都可以刷新一次。每个4小阶段会有玉米卷，点击他戴夫会给你好东西。": {
+    "en": "Plants you buy in the shop appear in pots on your bench. If the bench is full, you can't buy more plants. Drag plants onto the lawn to field them. You can field up to 5 of each plant, and your level limits how many different types you can field. Buy XP to level up and field more plants.\nFor every 10 Sun you have, a Sunflower appears and gives you extra Sun.\nYou'll get items such as Fertilizer and Watering Cans. Press and hold an item to see its stats.\nEach plant has Synergies. Field different plants that share a Synergy to raise its level. Tap a Synergy icon on the left for details.\nAt the start of each stage, you can choose an Augment. You can reroll each option once. A corn taco appears in the fourth round of each stage. Tap it to get a reward from Dave.",
+    "vi": "Cây mua trong cửa hàng sẽ xuất hiện trong chậu ở hàng dự bị. Khi hết chỗ dự bị, bạn không thể mua thêm cây. Kéo cây ra bãi cỏ để xếp vào đội hình. Bạn có thể dùng tối đa 5 cây mỗi loại, còn cấp độ quyết định số loại cây có thể ra sân. Mua kinh nghiệm để lên cấp và xếp thêm cây.\nCứ có 10 Mặt Trời, một Hoa Hướng Dương sẽ xuất hiện và cho bạn thêm Mặt Trời.\nBạn sẽ nhận được trang bị như Phân Bón và Bình Tưới. Nhấn giữ trang bị để xem chỉ số.\nMỗi cây đều có Tộc Hệ. Xếp các loại cây khác nhau có chung Tộc Hệ để nâng cấp Tộc Hệ đó. Chạm vào biểu tượng Tộc Hệ bên trái để xem chi tiết.\nĐầu mỗi giai đoạn, bạn có thể chọn một Lõi Công Nghệ. Bạn có thể đổi mỗi lựa chọn một lần. Taco ngô xuất hiện ở vòng thứ tư của mỗi giai đoạn. Chạm vào bánh để nhận quà từ Dave."
+  },
+  "在无尽下继续": {
+    "en": "Continue in Endless Mode",
+    "vi": "Chơi Tiếp Chế Độ Vô Tận"
+  },
+  "在路径 ": {
+    "en": "At path ",
+    "vi": "Tại đường dẫn "
+  },
+  "地刺": {
+    "en": "Spikeweed",
+    "vi": "Cỏ Gai"
+  },
+  "坚果墙": {
+    "en": "Wall-nut",
+    "vi": "Óc Chó"
+  },
+  "塑料片": {
+    "en": "Plastic Sheet",
+    "vi": "Miếng Nhựa"
+  },
+  "增加8%每格增伤": {
+    "en": "Deal 8% more damage per tile",
+    "vi": "Tăng 8% sát thương mỗi ô"
+  },
+  "增加<color=red>10%</color>吸血": {
+    "en": "+<color=red>10%</color> Lifesteal",
+    "vi": "+<color=red>10%</color> Hút Máu"
+  },
+  "增加<color=red>10%</color>吸血\n装备植物加入韧皮阵营": {
+    "en": "+<color=red>10%</color> Lifesteal\nGrants the Bark Synergy to the wearer.",
+    "vi": "+<color=red>10%</color> Hút Máu\nCây mang trang bị nhận Tộc Hệ Vỏ Cứng."
+  },
+  "增加<color=red>10%</color>攻击速度": {
+    "en": "+<color=red>10%</color> Attack Speed",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>10%</color>攻击速度\n制造美味": {
+    "en": "+<color=red>10%</color> Attack Speed\nMake a Tasty Treat",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh\nLàm Món Ngon"
+  },
+  "增加<color=red>10%</color>攻击速度\n增加<color=red>10</color>攻击力": {
+    "en": "+<color=red>10%</color> Attack Speed\n+<color=red>10</color> Attack",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương"
+  },
+  "增加<color=red>10%</color>攻击速度\n增加<color=red>10</color>攻击力,携带者每次攻击增加1攻击力，每波重置\n<color=red>二爷的红温之力越打越生气</color>": {
+    "en": "+<color=red>10%</color> Attack Speed\n+<color=red>10</color> Attack. Gain 1 Attack with each attack. Resets each wave.\n<color=red>Master Er’s rage grows with every hit!</color>",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương. Mỗi đòn đánh tăng 1 Sát Thương. Đặt lại mỗi đợt.\n<color=red>Nhị Gia càng đánh càng nổi nóng!</color>"
+  },
+  "增加<color=red>10%</color>攻击速度\n装备植物加入绿叶阵营": {
+    "en": "+<color=red>10%</color> Attack Speed\nGrants the Leaf Synergy to the wearer.",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh\nCây mang trang bị nhận Tộc Hệ Lá Xanh."
+  },
+  "增加<color=red>10%</color>攻速\n装备植物加入菌王阵营": {
+    "en": "+<color=red>10%</color> Attack Speed\nGrants the Shroom Synergy to the wearer.",
+    "vi": "+<color=red>10%</color> Tốc Độ Đánh\nCây mang trang bị nhận Tộc Hệ Vua Nấm."
+  },
+  "增加<color=red>10%</color>暴击率": {
+    "en": "+<color=red>10%</color> Crit Chance",
+    "vi": "+<color=red>10%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>10%</color>暴击率\n化学材料": {
+    "en": "+<color=red>10%</color> Crit Chance\nChemical Reagent",
+    "vi": "+<color=red>10%</color> Tỉ Lệ Chí Mạng\nHóa Chất"
+  },
+  "增加<color=red>10%</color>的吸血": {
+    "en": "+<color=red>10%</color> Lifesteal",
+    "vi": "+<color=red>10%</color> Hút Máu"
+  },
+  "增加<color=red>10%</color>的吸血\n白色平滑石头": {
+    "en": "+<color=red>10%</color> Lifesteal\nSmooth White Stone",
+    "vi": "+<color=red>10%</color> Hút Máu\nĐá Trắng Nhẵn"
+  },
+  "增加<color=red>10%</color>的暴击率": {
+    "en": "+<color=red>10%</color> Crit Chance",
+    "vi": "+<color=red>10%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>10%</color>的暴击率\n增加<color=red>10%</color>的暴击效果\n装备植物加入追踪阵营": {
+    "en": "+<color=red>10%</color> Crit Chance\n+<color=red>10%</color> Crit Damage\nGrants the Homing Synergy to the wearer.",
+    "vi": "+<color=red>10%</color> Tỉ Lệ Chí Mạng\n+<color=red>10%</color> Sát Thương Chí Mạng\nCây mang trang bị nhận Tộc Hệ Truy Đuổi."
+  },
+  "增加<color=red>10%</color>，携带者每次攻击为菌王提供能量": {
+    "en": "Gain <color=red>10%</color>. Each attack by the wearer gives energy to Shroom plants.",
+    "vi": "Tăng <color=red>10%</color>. Mỗi đòn đánh của cây mang trang bị tiếp năng lượng cho cây Vua Nấm."
+  },
+  "增加<color=red>10%</color>，携带者每次攻击为菌王提供能量\n只能给菌王植物": {
+    "en": "Gain <color=red>10%</color>. Each attack by the wearer gives energy to Shroom plants.\nShroom plants only",
+    "vi": "Tăng <color=red>10%</color>. Mỗi đòn đánh của cây mang trang bị tiếp năng lượng cho cây Vua Nấm.\nChỉ dành cho cây Vua Nấm"
+  },
+  "增加<color=red>100%</color>攻击速度": {
+    "en": "+<color=red>100%</color> Attack Speed",
+    "vi": "+<color=red>100%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>100%</color>攻击速度\n携带者攻击子弹伤害降低50%，变得异常渺小，但是攻击间隔减少100%": {
+    "en": "+<color=red>100%</color> Attack Speed\nThe wearer's projectiles become tiny and deal 50% less damage. Its attack interval is reduced by 100%.",
+    "vi": "+<color=red>100%</color> Tốc Độ Đánh\nĐạn của cây mang trang bị trở nên tí hon và gây ít hơn 50% sát thương. Chu kỳ tấn công giảm 100%."
+  },
+  "增加<color=red>1000</color>生命\n增加<color=red>10</color>攻击力": {
+    "en": "+<color=red>1000</color> Health\n+<color=red>10</color> Attack",
+    "vi": "+<color=red>1000</color> Máu\n+<color=red>10</color> Sát Thương"
+  },
+  "增加<color=red>1000</color>生命\n增加<color=red>15%</color>暴击率": {
+    "en": "+<color=red>1000</color> Health\n+<color=red>15%</color> Crit Chance",
+    "vi": "+<color=red>1000</color> Máu\n+<color=red>15%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>1000</color>生命\n增加<color=red>15%</color>暴击率\n携带者生命低于50%时会在3秒内持续恢复36%生命值": {
+    "en": "+<color=red>1000</color> Health\n+<color=red>15%</color> Crit Chance\nWhen the wearer falls below 50% Health, it restores 36% of its Health over 3 seconds.",
+    "vi": "+<color=red>1000</color> Máu\n+<color=red>15%</color> Tỉ Lệ Chí Mạng\nKhi Máu của cây mang trang bị tụt dưới 50%, cây hồi 36% Máu trong 3 giây."
+  },
+  "增加<color=red>1000</color>生命\n增加<color=red>1</color>每秒回蓝": {
+    "en": "+<color=red>1000</color> Health\n+<color=red>1</color> Mana Regen per second",
+    "vi": "+<color=red>1000</color> Máu\n+<color=red>1</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>1000</color>生命, 携带者受到伤害对周围造成20+1%携带者最大生命点伤害冷却2s": {
+    "en": "+<color=red>1000</color> Health. When the wearer takes damage, it deals damage equal to 20 + 1% of its max Health to nearby enemies. 2-second cooldown.",
+    "vi": "+<color=red>1000</color> Máu. Khi chịu sát thương, cây mang trang bị gây sát thương lên địch xung quanh bằng 20 + 1% Máu tối đa của mình. Hồi chiêu 2 giây."
+  },
+  "增加<color=red>1000</color>生命, 携带者每2s恢复5%的最大生命值": {
+    "en": "+<color=red>1000</color> Health. The wearer restores 5% of its max Health every 2 seconds.",
+    "vi": "+<color=red>1000</color> Máu. Cây mang trang bị hồi 5% Máu tối đa mỗi 2 giây."
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>15%</color>攻速": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>15%</color> Attack Speed",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>15%</color>攻速\n每次攻击额外提供5点蓝量": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>15%</color> Attack Speed\nEach attack grants 5 extra Mana.",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh\nMỗi đòn đánh cho thêm 5 Năng Lượng."
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>20%</color>吸血": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>20%</color> Lifesteal",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>20%</color> Hút Máu"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>30%</color>暴击率": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>30%</color> Crit Chance",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>30%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>30%</color>暴击率\n增加<color=red>20%</color>暴击效果": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>30%</color> Crit Chance\n+<color=red>20%</color> Crit Damage",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>30%</color> Tỉ Lệ Chí Mạng\n+<color=red>20%</color> Sát Thương Chí Mạng"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>40%</color>攻击速度": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>40%</color> Attack Speed",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>40%</color>攻击速度\n携带者将射出随机的子弹": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>40%</color> Attack Speed\nThe wearer fires random projectiles.",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh\nCây mang trang bị bắn đạn ngẫu nhiên."
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>5</color>每秒回蓝": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>5</color> Mana Regen per second",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>5</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>10</color>攻击力\n增加<color=red>5</color>每秒回蓝\n两个生命之源": {
+    "en": "+<color=red>10</color> Attack\n+<color=red>5</color> Mana Regen per second\nTwo Sources of Life",
+    "vi": "+<color=red>10</color> Sát Thương\n+<color=red>5</color> Hồi Năng Lượng mỗi giây\nHai Nguồn Sống"
+  },
+  "增加<color=red>10</color>攻击力\n装备植物加入群攻阵营": {
+    "en": "+<color=red>10</color> Attack\nGrants the AoE Synergy to the wearer.",
+    "vi": "+<color=red>10</color> Sát Thương\nCây mang trang bị nhận Tộc Hệ Diện Rộng."
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>10%</color>吸血": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>10%</color> Lifesteal",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>10%</color> Hút Máu"
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>10%</color>吸血\n增加<color=red>1</color>每秒回蓝": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>10%</color> Lifesteal\n+<color=red>1</color> Mana Regen per second",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>10%</color> Hút Máu\n+<color=red>1</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>10%</color>吸血\n增加<color=red>1</color>每秒回蓝\n携带者每秒获得5%攻击速度，每回合重置": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>10%</color> Lifesteal\n+<color=red>1</color> Mana Regen per second\nThe wearer gains 5% Attack Speed every second. Resets each round.",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>10%</color> Hút Máu\n+<color=red>1</color> Hồi Năng Lượng mỗi giây\nCây mang trang bị tăng 5% Tốc Độ Đánh mỗi giây. Đặt lại mỗi vòng."
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>15%</color>暴击率": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>15%</color> Crit Chance",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>15%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>1</color>每秒回蓝": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>1</color> Mana Regen per second",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>1</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>5</color>攻击力\n携带者攻击时会发射自动寻敌的水滴造成<color=red>50%</color>的伤害": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>5</color> Attack\nWhen the wearer attacks, it fires a droplet that seeks an enemy and deals <color=red>50%</color> damage.",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>5</color> Sát Thương\nKhi tấn công, cây mang trang bị bắn giọt nước tự tìm mục tiêu và gây <color=red>50%</color> sát thương."
+  },
+  "增加<color=red>15%</color>攻击速度\n增加<color=red>5</color>攻击力,携带者每攻击3次，发射闪电造成60点伤害，可连锁至多3个僵尸": {
+    "en": "+<color=red>15%</color> Attack Speed\n+<color=red>5</color> Attack. Every third attack fires lightning that deals 60 damage and can chain to up to 3 zombies.",
+    "vi": "+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>5</color> Sát Thương. Cứ đánh 3 lần, cây phóng tia sét gây 60 sát thương, có thể lan qua tối đa 3 zombie."
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>10%</color>吸血\n增加<color=red>20%</color>暴击率": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>10%</color> Lifesteal\n+<color=red>20%</color> Crit Chance",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>10%</color> Hút Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>10%</color>吸血\n增加<color=red>20%</color>暴击率\n携带者每造成2次伤害获得1攻击力，每波重置": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>10%</color> Lifesteal\n+<color=red>20%</color> Crit Chance\nThe wearer gains 1 Attack for every 2 instances of damage it deals. Resets each wave.",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>10%</color> Hút Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng\nCứ gây sát thương 2 lần, cây mang trang bị tăng 1 Sát Thương. Đặt lại mỗi đợt."
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>15%</color>攻击速度\n增加<color=red>1</color>每秒回蓝": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>15%</color> Attack Speed\n+<color=red>1</color> Mana Regen per second",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>1</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>15%</color>攻击速度\n增加<color=red>1</color>每秒回蓝\n携带者释放技能后5s内获得120蓝": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>15%</color> Attack Speed\n+<color=red>1</color> Mana Regen per second\nThe wearer gains 120 Mana within 5 seconds of casting its ability.",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>1</color> Hồi Năng Lượng mỗi giây\nCây mang trang bị nhận 120 Năng Lượng trong vòng 5 giây sau khi dùng kỹ năng."
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>15%</color>攻击速度\n增加<color=red>2</color>攻击距离": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>15%</color> Attack Speed\n+<color=red>2</color> Attack Range",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>2</color> Tầm Đánh"
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>15%</color>攻击速度\n增加<color=red>2</color>攻击距离\n增加8%每格增伤": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>15%</color> Attack Speed\n+<color=red>2</color> Attack Range\nDeal 8% more damage per tile",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>15%</color> Tốc Độ Đánh\n+<color=red>2</color> Tầm Đánh\nTăng 8% sát thương mỗi ô"
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>20%</color>吸血": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>20%</color> Lifesteal",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>20%</color> Hút Máu"
+  },
+  "增加<color=red>15</color>攻击力\n增加<color=red>20%</color>吸血\n携带者造成伤害会治疗生命值百分比最低的植物，治疗量为伤害的15%": {
+    "en": "+<color=red>15</color> Attack\n+<color=red>20%</color> Lifesteal\nWhen the wearer deals damage, it heals the plant with the lowest Health percentage for 15% of the damage dealt.",
+    "vi": "+<color=red>15</color> Sát Thương\n+<color=red>20%</color> Hút Máu\nKhi gây sát thương, cây mang trang bị hồi Máu cho cây có phần trăm Máu thấp nhất. Lượng hồi bằng 15% sát thương gây ra."
+  },
+  "增加<color=red>1600</color>生命\n增加<color=red>20%</color>吸血": {
+    "en": "+<color=red>1600</color> Health\n+<color=red>20%</color> Lifesteal",
+    "vi": "+<color=red>1600</color> Máu\n+<color=red>20%</color> Hút Máu"
+  },
+  "增加<color=red>1600</color>生命\n增加<color=red>20%</color>吸血\n携带者受到伤害会增加2点攻击力，最高20层。叠满后则转而恢复20点生命": {
+    "en": "+<color=red>1600</color> Health\n+<color=red>20%</color> Lifesteal\nTaking damage grants the wearer 2 Attack, up to 20 stacks. At full stacks, taking damage restores 20 Health instead.",
+    "vi": "+<color=red>1600</color> Máu\n+<color=red>20%</color> Hút Máu\nMỗi lần chịu sát thương, cây mang trang bị tăng 2 Sát Thương, tối đa 20 cộng dồn. Khi đủ cộng dồn, mỗi lần chịu sát thương sẽ hồi 20 Máu."
+  },
+  "增加<color=red>20%</color>攻击速度\n增加<color=red>15</color>攻击力": {
+    "en": "+<color=red>20%</color> Attack Speed\n+<color=red>15</color> Attack",
+    "vi": "+<color=red>20%</color> Tốc Độ Đánh\n+<color=red>15</color> Sát Thương"
+  },
+  "增加<color=red>20%</color>攻击速度\n增加<color=red>15</color>攻击力,携带者每次攻击增加2攻击力，每波重置\n<color=red>二爷的红温之力越打越生气</color>": {
+    "en": "+<color=red>20%</color> Attack Speed\n+<color=red>15</color> Attack. Gain 2 Attack with each attack. Resets each wave.\n<color=red>Master Er’s rage grows with every hit!</color>",
+    "vi": "+<color=red>20%</color> Tốc Độ Đánh\n+<color=red>15</color> Sát Thương. Mỗi đòn đánh tăng 2 Sát Thương. Đặt lại mỗi đợt.\n<color=red>Nhị Gia càng đánh càng nổi nóng!</color>"
+  },
+  "增加<color=red>20%</color>攻击速度\n每次攻击增加<color=red>3%</color>攻速，每回合重置": {
+    "en": "+<color=red>20%</color> Attack Speed\nEach attack grants <color=red>3%</color> Attack Speed. Resets each round.",
+    "vi": "+<color=red>20%</color> Tốc Độ Đánh\nMỗi đòn đánh tăng <color=red>3%</color> Tốc Độ Đánh. Đặt lại mỗi vòng."
+  },
+  "增加<color=red>20%</color>暴击效果": {
+    "en": "+<color=red>20%</color> Crit Damage",
+    "vi": "+<color=red>20%</color> Sát Thương Chí Mạng"
+  },
+  "增加<color=red>20%</color>暴击率\n增加<color=red>1</color>每秒回蓝\n获得15%吸血效果和15攻击力": {
+    "en": "+<color=red>20%</color> Crit Chance\n+<color=red>1</color> Mana Regen per second\nAlso grants 15% Lifesteal and 15 Attack.",
+    "vi": "+<color=red>20%</color> Tỉ Lệ Chí Mạng\n+<color=red>1</color> Hồi Năng Lượng mỗi giây\nTăng thêm 15% Hút Máu và 15 Sát Thương."
+  },
+  "增加<color=red>20%</color>暴击率\n增加<color=red>1</color>每秒回蓝\n获得15%吸血效果和15攻击力\n生命大于50%时提供的攻击力翻倍，生命小于50%时提供的吸血效果翻倍": {
+    "en": "+<color=red>20%</color> Crit Chance\n+<color=red>1</color> Mana Regen per second\nAlso grants 15% Lifesteal and 15 Attack.\nThe Attack bonus doubles above 50% Health. The Lifesteal bonus doubles below 50% Health.",
+    "vi": "+<color=red>20%</color> Tỉ Lệ Chí Mạng\n+<color=red>1</color> Hồi Năng Lượng mỗi giây\nTăng thêm 15% Hút Máu và 15 Sát Thương.\nTrên 50% Máu, Sát Thương cộng thêm tăng gấp đôi. Dưới 50% Máu, Hút Máu cộng thêm tăng gấp đôi."
+  },
+  "增加<color=red>2000</color>生命": {
+    "en": "+<color=red>2000</color> Health",
+    "vi": "+<color=red>2000</color> Máu"
+  },
+  "增加<color=red>2000</color>生命\n增加<color=red>20</color>攻击力": {
+    "en": "+<color=red>2000</color> Health\n+<color=red>20</color> Attack",
+    "vi": "+<color=red>2000</color> Máu\n+<color=red>20</color> Sát Thương"
+  },
+  "增加<color=red>2000</color>生命\n增加<color=red>2</color>每秒回蓝": {
+    "en": "+<color=red>2000</color> Health\n+<color=red>2</color> Mana Regen per second",
+    "vi": "+<color=red>2000</color> Máu\n+<color=red>2</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>2000</color>生命\n增加<color=red>30%</color>暴击率": {
+    "en": "+<color=red>2000</color> Health\n+<color=red>30%</color> Crit Chance",
+    "vi": "+<color=red>2000</color> Máu\n+<color=red>30%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>2000</color>生命\n增加<color=red>30%</color>暴击率\n携带者生命低于50%时会在3秒内持续恢复72%生命值": {
+    "en": "+<color=red>2000</color> Health\n+<color=red>30%</color> Crit Chance\nWhen the wearer falls below 50% Health, it restores 72% of its Health over 3 seconds.",
+    "vi": "+<color=red>2000</color> Máu\n+<color=red>30%</color> Tỉ Lệ Chí Mạng\nKhi Máu của cây mang trang bị tụt dưới 50%, cây hồi 72% Máu trong 3 giây."
+  },
+  "增加<color=red>2000</color>生命, 携带者受到伤害对周围造成20+1%携带者最大生命点伤害冷却1s": {
+    "en": "+<color=red>2000</color> Health. When the wearer takes damage, it deals damage equal to 20 + 1% of its max Health to nearby enemies. 1-second cooldown.",
+    "vi": "+<color=red>2000</color> Máu. Khi chịu sát thương, cây mang trang bị gây sát thương lên địch xung quanh bằng 20 + 1% Máu tối đa của mình. Hồi chiêu 1 giây."
+  },
+  "增加<color=red>2000</color>生命, 携带者每1s恢复5%的最大生命值": {
+    "en": "+<color=red>2000</color> Health. The wearer restores 5% of its max Health every second.",
+    "vi": "+<color=red>2000</color> Máu. Cây mang trang bị hồi 5% Máu tối đa mỗi giây."
+  },
+  "增加<color=red>20</color>攻击力": {
+    "en": "+<color=red>20</color> Attack",
+    "vi": "+<color=red>20</color> Sát Thương"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>10</color>每秒回蓝": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>10</color> Mana Regen per second",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>10</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>10</color>每秒回蓝\n四个生命之源": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>10</color> Mana Regen per second\nFour Sources of Life",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>10</color> Hồi Năng Lượng mỗi giây\nBốn Nguồn Sống"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>30%</color>攻速": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>30%</color> Attack Speed",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>30%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>30%</color>攻速\n每次攻击额外提供10点蓝量": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>30%</color> Attack Speed\nEach attack generates 10 extra Mana.",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>30%</color> Tốc Độ Đánh\nMỗi đòn đánh hồi thêm 10 Năng Lượng."
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>40%</color>吸血": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>40%</color> Lifesteal",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>40%</color> Hút Máu"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>50%</color>攻击速度\n增加<color=red>2</color>攻击距离": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>50%</color> Attack Speed\n+<color=red>2</color> Attack Range",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>50%</color> Tốc Độ Đánh\n<color=red>2</color> Tầm Đánh"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>50%</color>攻击速度\n增加<color=red>2</color>攻击距离\n携带者会对攻击范围内的随机敌人发起攻击": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>50%</color> Attack Speed\n+<color=red>2</color> Attack Range\nThe holder attacks a random enemy within range.",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>50%</color> Tốc Độ Đánh\n<color=red>2</color> Tầm Đánh\nCây mang trang bị tấn công một kẻ địch ngẫu nhiên trong tầm đánh."
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>60%</color>暴击率": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>60%</color> Crit Chance",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>60%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>20</color>攻击力\n增加<color=red>60%</color>暴击率\n增加<color=red>40%</color>暴击效果": {
+    "en": "+<color=red>20</color> Attack\n+<color=red>60%</color> Crit Chance\n+<color=red>40%</color> Crit Damage",
+    "vi": "+<color=red>20</color> Sát Thương\n+<color=red>60%</color> Tỉ Lệ Chí Mạng\n+<color=red>40%</color> Sát Thương Chí Mạng"
+  },
+  "增加<color=red>20</color>攻击力\n携带者的普通攻击子弹伤害翻倍，变得异常巨大并附带击退，但是你的攻速上限将固定在-0.2": {
+    "en": "+<color=red>20</color> Attack\nThe holder’s basic attack projectiles double in damage, become enormous, and knock enemies back. The Attack Speed cap is fixed at -0.2.",
+    "vi": "+<color=red>20</color> Sát Thương\nĐạn đánh thường của cây mang trang bị gây gấp đôi sát thương, trở nên khổng lồ và đẩy lùi kẻ địch. Giới hạn Tốc Độ Đánh cố định ở -0.2."
+  },
+  "增加<color=red>25</color>攻击力": {
+    "en": "+<color=red>25</color> Attack",
+    "vi": "+<color=red>25</color> Sát Thương"
+  },
+  "增加<color=red>2</color>每秒回蓝": {
+    "en": "+<color=red>2</color> Mana Regen per second",
+    "vi": "+<color=red>2</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>2</color>每秒回蓝\n装备植物加入共生阵营": {
+    "en": "+<color=red>2</color> Mana Regen per second\nThe equipped plant gains the Symbiosis Synergy.",
+    "vi": "+<color=red>2</color> Hồi Năng Lượng mỗi giây\nCây mang trang bị gia nhập Tộc Hệ Cộng Sinh."
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>10</color>攻击力\n携带者攻击时会发射自动寻敌的水滴造成<color=red>100%</color>的伤害": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>10</color> Attack\nOn attack, the holder fires homing droplets that deal <color=red>100%</color> damage.",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương\nKhi tấn công, cây mang trang bị bắn giọt nước tự tìm mục tiêu, gây <color=red>100%</color> sát thương."
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>10</color>攻击力,携带者每攻击3次，发射闪电造成120点伤害，可连锁至多3个僵尸": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>10</color> Attack. Every third attack, the holder fires lightning that deals 120 damage and can chain to up to 3 zombies.",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương. Cứ mỗi 3 đòn đánh, cây mang trang bị phóng tia sét gây 120 sát thương và có thể lan qua tối đa 3 zombie."
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>20%</color>吸血": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>20%</color> Lifesteal",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>20%</color> Hút Máu"
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>20%</color>吸血\n增加<color=red>2</color>每秒回蓝": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>20%</color> Lifesteal\n+<color=red>2</color> Mana Regen per second",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>20%</color> Hút Máu\n+<color=red>2</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>20%</color>吸血\n增加<color=red>2</color>每秒回蓝\n携带者每秒获得10%攻击速度，每波重置": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>20%</color> Lifesteal\n+<color=red>2</color> Mana Regen per second\nThe holder gains 10% Attack Speed per second. Resets each wave.",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>20%</color> Hút Máu\n+<color=red>2</color> Hồi Năng Lượng mỗi giây\nCây mang trang bị nhận 10% Tốc Độ Đánh mỗi giây. Đặt lại sau mỗi đợt."
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>2</color>每秒回蓝": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>2</color> Mana Regen per second",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>2</color> Hồi Năng Lượng mỗi giây"
+  },
+  "增加<color=red>30%</color>攻击速度\n增加<color=red>30%</color>暴击率": {
+    "en": "+<color=red>30%</color> Attack Speed\n+<color=red>30%</color> Crit Chance",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\n+<color=red>30%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>30%</color>攻速": {
+    "en": "+<color=red>30%</color> Attack Speed",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>30%</color>攻速\n每有<color=red>1</color>阳光增加<color=red>1%</color>攻速上限<color=red>30%</color>。每次攻击有<color=red>5%</color>几率铲出1阳光": {
+    "en": "+<color=red>30%</color> Attack Speed\nFor every <color=red>1</color> Sun, gain <color=red>1%</color> Attack Speed, up to <color=red>30%</color>. Each attack has a <color=red>5%</color> chance to dig up 1 Sun.",
+    "vi": "+<color=red>30%</color> Tốc Độ Đánh\nCứ có <color=red>1</color> Mặt Trời thì nhận <color=red>1%</color> Tốc Độ Đánh, tối đa <color=red>30%</color>. Mỗi đòn đánh có <color=red>5%</color> cơ hội đào được 1 Mặt Trời."
+  },
+  "增加<color=red>300</color>生命": {
+    "en": "+<color=red>300</color> Health",
+    "vi": "+<color=red>300</color> Máu"
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>20%</color>暴击率": {
+    "en": "+<color=red>300</color> Health\n+<color=red>20%</color> Crit Chance",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>20%</color>暴击率\n携带者每波会获得随机的两件临时光明装备，需要至少三个装备栏": {
+    "en": "+<color=red>300</color> Health\n+<color=red>20%</color> Crit Chance\nEach wave, the holder gains two random temporary Radiant items. Requires at least three item slots.",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng\nMỗi đợt, cây mang trang bị nhận hai trang bị Ánh Sáng tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>20%</color>暴击率\n携带者每波会获得随机的两件临时神器装备，需要至少三个装备栏": {
+    "en": "+<color=red>300</color> Health\n+<color=red>20%</color> Crit Chance\nEach wave, the holder gains two random temporary Artifact items. Requires at least three item slots.",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng\nMỗi đợt, cây mang trang bị nhận hai Tạo Tác tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>20%</color>暴击率\n携带者每波会获得随机的两件临时装备，需要至少三个装备栏": {
+    "en": "+<color=red>300</color> Health\n+<color=red>20%</color> Crit Chance\nEach wave, the holder gains two random temporary items. Requires at least three item slots.",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>20%</color> Tỉ Lệ Chí Mạng\nMỗi đợt, cây mang trang bị nhận hai trang bị tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>5</color>攻击力\n增加<color=red>20%</color>攻击速度": {
+    "en": "+<color=red>300</color> Health\n+<color=red>5</color> Attack\n+<color=red>20%</color> Attack Speed",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>5</color> Sát Thương\n+<color=red>20%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>300</color>生命\n增加<color=red>5</color>攻击力\n增加<color=red>20%</color>攻击速度\n释放技能后获得40%攻速持续5s": {
+    "en": "+<color=red>300</color> Health\n+<color=red>5</color> Attack\n+<color=red>20%</color> Attack Speed\nAfter casting, gain 40% Attack Speed for 5 seconds.",
+    "vi": "+<color=red>300</color> Máu\n+<color=red>5</color> Sát Thương\n+<color=red>20%</color> Tốc Độ Đánh\nSau khi dùng kỹ năng, nhận 40% Tốc Độ Đánh trong 5 giây."
+  },
+  "增加<color=red>300</color>生命\n小鸡不见了": {
+    "en": "+<color=red>300</color> Health\nThe chick is gone!",
+    "vi": "+<color=red>300</color> Máu\nGà con biến mất rồi!"
+  },
+  "增加<color=red>300</color>生命\n普攻召唤旋风击飞全场僵尸，冷却<color=red>8s</color>": {
+    "en": "+<color=red>300</color> Health\nBasic attacks summon a whirlwind that knocks all zombies on the board into the air. Cooldown <color=red>8s</color>.",
+    "vi": "+<color=red>300</color> Máu\nĐòn đánh thường gọi lốc xoáy hất tung toàn bộ zombie trên sân. Hồi chiêu <color=red>8s</color>."
+  },
+  "增加<color=red>300</color>生命\n装备植物加入肉盾阵营": {
+    "en": "+<color=red>300</color> Health\nThe equipped plant gains the Tank Synergy.",
+    "vi": "+<color=red>300</color> Máu\nCây mang trang bị gia nhập Tộc Hệ Đỡ Đòn."
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>20%</color>吸血\n增加<color=red>40%</color>暴击率": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>20%</color> Lifesteal\n+<color=red>40%</color> Crit Chance",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>20%</color> Hút Máu\n+<color=red>40%</color> Tỉ Lệ Chí Mạng"
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>20%</color>吸血\n增加<color=red>40%</color>暴击率\n携带者每造成2次伤害获得2攻击力，每波重置": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>20%</color> Lifesteal\n+<color=red>40%</color> Crit Chance\nThe holder gains 2 Attack for every two instances of damage it deals. Resets each wave.",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>20%</color> Hút Máu\n+<color=red>40%</color> Tỉ Lệ Chí Mạng\nCứ hai lần gây sát thương, cây mang trang bị nhận 2 Sát Thương. Đặt lại sau mỗi đợt."
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>40%</color>吸血": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>40%</color> Lifesteal",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>40%</color> Hút Máu"
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>40%</color>吸血\n携带者造成伤害会治疗生命值百分比最低的植物，治疗量为伤害的30%": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>40%</color> Lifesteal\nWhen the holder deals damage, it heals the plant with the lowest percentage of Health for 30% of the damage dealt.",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>40%</color> Hút Máu\nKhi gây sát thương, cây mang trang bị hồi Máu cho cây có phần trăm Máu thấp nhất, bằng 30% sát thương đã gây."
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>40%</color>攻击速度": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>40%</color> Attack Speed",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>30</color>攻击力\n增加<color=red>40%</color>攻击速度\n携带者无法恢复蓝量，但子弹将附带60%额外伤害": {
+    "en": "+<color=red>30</color> Attack\n+<color=red>40%</color> Attack Speed\nThe holder can’t restore Mana, but its projectiles deal 60% bonus damage.",
+    "vi": "+<color=red>30</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh\nCây mang trang bị không thể hồi Năng Lượng, nhưng đạn gây thêm 60% sát thương."
+  },
+  "增加<color=red>33</color>生命<color=red>3</color>攻击力<color=red>3%</color>攻击速度": {
+    "en": "+<color=red>33</color> Health, +<color=red>3</color> Attack, +<color=red>3%</color> Attack Speed",
+    "vi": "+<color=red>33</color> Máu, +<color=red>3</color> Sát Thương, +<color=red>3%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>33</color>生命<color=red>3</color>攻击力<color=red>3%</color>攻击速度\n最大种类<color=red>+1</color>": {
+    "en": "+<color=red>33</color> Health, +<color=red>3</color> Attack, +<color=red>3%</color> Attack Speed\n<color=red>+1</color> Max Plant Types",
+    "vi": "+<color=red>33</color> Máu, +<color=red>3</color> Sát Thương, +<color=red>3%</color> Tốc Độ Đánh\n<color=red>+1</color> Số Loại Cây Tối Đa"
+  },
+  "增加<color=red>40%</color>攻击速度": {
+    "en": "+<color=red>40%</color> Attack Speed",
+    "vi": "+<color=red>40%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>40%</color>攻击速度\n对僵尸施加中毒，每秒造成10+1%目标最大生命的伤害持续5s": {
+    "en": "+<color=red>40%</color> Attack Speed\nPoisons zombies for 5 seconds, dealing 10 + 1% of the target’s max Health as damage per second.",
+    "vi": "+<color=red>40%</color> Tốc Độ Đánh\nĐầu độc zombie trong 5 giây, mỗi giây gây sát thương bằng 10 + 1% Máu tối đa của mục tiêu."
+  },
+  "增加<color=red>40%</color>攻击速度\n每次攻击增加<color=red>6%</color>攻速，每回合重置": {
+    "en": "+<color=red>40%</color> Attack Speed\nGain <color=red>6%</color> Attack Speed per attack. Resets each round.",
+    "vi": "+<color=red>40%</color> Tốc Độ Đánh\nMỗi đòn đánh tăng <color=red>6%</color> Tốc Độ Đánh. Đặt lại sau mỗi vòng."
+  },
+  "增加<color=red>40%</color>暴击效果": {
+    "en": "+<color=red>40%</color> Crit Damage",
+    "vi": "+<color=red>40%</color> Sát Thương Chí Mạng"
+  },
+  "增加<color=red>40%</color>暴击率\n增加<color=red>2</color>每秒回蓝\n获得30%吸血效果和30攻击力": {
+    "en": "+<color=red>40%</color> Crit Chance\n+<color=red>2</color> Mana Regen per second\nGain 30% Lifesteal and 30 Attack.",
+    "vi": "+<color=red>40%</color> Tỉ Lệ Chí Mạng\n+<color=red>2</color> Hồi Năng Lượng mỗi giây\nNhận 30% Hút Máu và 30 Sát Thương."
+  },
+  "增加<color=red>40%</color>暴击率\n增加<color=red>2</color>每秒回蓝\n获得30%吸血效果和30攻击力\n生命大于50%时提供的攻击力翻倍，生命小于50%时提供的吸血效果翻倍": {
+    "en": "+<color=red>40%</color> Crit Chance\n+<color=red>2</color> Mana Regen per second\nGain 30% Lifesteal and 30 Attack.\nThe Attack bonus doubles above 50% Health. The Lifesteal bonus doubles below 50% Health.",
+    "vi": "+<color=red>40%</color> Tỉ Lệ Chí Mạng\n+<color=red>2</color> Hồi Năng Lượng mỗi giây\nNhận 30% Hút Máu và 30 Sát Thương.\nSát Thương cộng thêm tăng gấp đôi khi trên 50% Máu. Hút Máu cộng thêm tăng gấp đôi khi dưới 50% Máu."
+  },
+  "增加<color=red>4000</color>生命": {
+    "en": "+<color=red>4000</color> Health",
+    "vi": "+<color=red>4000</color> Máu"
+  },
+  "增加<color=red>40</color>攻击力": {
+    "en": "+<color=red>40</color> Attack",
+    "vi": "+<color=red>40</color> Sát Thương"
+  },
+  "增加<color=red>40</color>攻击力\n携带者击杀目标时，对周围三个最近的敌人发射毒弹，伤害为60+100%过量伤害。": {
+    "en": "+<color=red>40</color> Attack\nOn kill, the holder fires poison shots at the three nearest enemies, dealing 60 + 100% of the overkill damage.",
+    "vi": "+<color=red>40</color> Sát Thương\nKhi hạ mục tiêu, cây mang trang bị bắn đạn độc vào ba kẻ địch gần nhất, gây sát thương bằng 60 + 100% sát thương dư."
+  },
+  "增加<color=red>5%</color>吸血\n增加<color=red>5</color>攻击力\n增加<color=red>5%</color>攻击速度": {
+    "en": "+<color=red>5%</color> Lifesteal\n+<color=red>5</color> Attack\n+<color=red>5%</color> Attack Speed",
+    "vi": "+<color=red>5%</color> Hút Máu\n+<color=red>5</color> Sát Thương\n+<color=red>5%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>5%</color>吸血\n增加<color=red>5</color>攻击力\n增加<color=red>5%</color>攻击速度\n携带者可以多装备1件装备": {
+    "en": "+<color=red>5%</color> Lifesteal\n+<color=red>5</color> Attack\n+<color=red>5%</color> Attack Speed\nThe holder can equip one extra item.",
+    "vi": "+<color=red>5%</color> Hút Máu\n+<color=red>5</color> Sát Thương\n+<color=red>5%</color> Tốc Độ Đánh\nCây mang trang bị có thể gắn thêm 1 món."
+  },
+  "增加<color=red>500</color>生命\n增加<color=red>20%</color>攻击速度\n增加<color=red>10</color>攻击力": {
+    "en": "+<color=red>500</color> Health\n+<color=red>20%</color> Attack Speed\n+<color=red>10</color> Attack",
+    "vi": "+<color=red>500</color> Máu\n+<color=red>20%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương"
+  },
+  "增加<color=red>500</color>生命\n增加<color=red>20%</color>攻击速度\n增加<color=red>10</color>攻击力\n携带者攻击附带自身3%最大生命以及10%攻击力的伤害。": {
+    "en": "+<color=red>500</color> Health\n+<color=red>20%</color> Attack Speed\n+<color=red>10</color> Attack\nThe holder’s attacks deal bonus damage equal to 3% of its max Health plus 10% of its Attack.",
+    "vi": "+<color=red>500</color> Máu\n+<color=red>20%</color> Tốc Độ Đánh\n+<color=red>10</color> Sát Thương\nĐòn đánh của cây mang trang bị gây thêm sát thương bằng 3% Máu tối đa cộng 10% Sát Thương của cây đó."
+  },
+  "增加<color=red>50</color>攻击力": {
+    "en": "+<color=red>50</color> Attack",
+    "vi": "+<color=red>50</color> Sát Thương"
+  },
+  "增加<color=red>5</color>攻击力": {
+    "en": "+<color=red>5</color> Attack",
+    "vi": "+<color=red>5</color> Sát Thương"
+  },
+  "增加<color=red>5</color>攻击力\n不可降解垃圾": {
+    "en": "+<color=red>5</color> Attack\nNon-biodegradable waste",
+    "vi": "+<color=red>5</color> Sát Thương\nRác không phân hủy sinh học"
+  },
+  "增加<color=red>5</color>攻击力\n增加<color=red>5%</color>吸血效果,装备植物加入格斗阵营": {
+    "en": "+<color=red>5</color> Attack\n+<color=red>5%</color> Lifesteal. The equipped plant gains the Brawler Synergy.",
+    "vi": "+<color=red>5</color> Sát Thương\n+<color=red>5%</color> Hút Máu. Cây mang trang bị gia nhập Tộc Hệ Đấu Sĩ."
+  },
+  "增加<color=red>5</color>攻击力\n装备植物加入尖刺阵营": {
+    "en": "+<color=red>5</color> Attack\nThe equipped plant gains the Spike Synergy.",
+    "vi": "+<color=red>5</color> Sát Thương\nCây mang trang bị gia nhập Tộc Hệ Gai Nhọn."
+  },
+  "增加<color=red>5</color>攻击力\n装备植物加入投手阵营": {
+    "en": "+<color=red>5</color> Attack\nThe equipped plant gains the Lobber Synergy.",
+    "vi": "+<color=red>5</color> Sát Thương\nCây mang trang bị gia nhập Tộc Hệ Pháo Thủ."
+  },
+  "增加<color=red>5</color>攻击力\n装备植物加入金光阵营": {
+    "en": "+<color=red>5</color> Attack\nThe equipped plant gains the Golden Synergy.",
+    "vi": "+<color=red>5</color> Sát Thương\nCây mang trang bị gia nhập Tộc Hệ Ánh Kim."
+  },
+  "增加<color=red>600</color>生命\n增加<color=red>10</color>攻击力\n增加<color=red>40%</color>攻击速度": {
+    "en": "+<color=red>600</color> Health\n+<color=red>10</color> Attack\n+<color=red>40%</color> Attack Speed",
+    "vi": "+<color=red>600</color> Máu\n+<color=red>10</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>600</color>生命\n增加<color=red>10</color>攻击力\n增加<color=red>40%</color>攻击速度\n释放技能后获得80%攻速持续5s": {
+    "en": "+<color=red>600</color> Health\n+<color=red>10</color> Attack\n+<color=red>40%</color> Attack Speed\nAfter casting, gain 80% Attack Speed for 5 seconds.",
+    "vi": "+<color=red>600</color> Máu\n+<color=red>10</color> Sát Thương\n+<color=red>40%</color> Tốc Độ Đánh\nSau khi dùng kỹ năng, nhận 80% Tốc Độ Đánh trong 5 giây."
+  },
+  "增加<color=red>80%</color>攻击速度": {
+    "en": "+<color=red>80%</color> Attack Speed",
+    "vi": "+<color=red>80%</color> Tốc Độ Đánh"
+  },
+  "增加<color=red>80%</color>攻击速度\n对僵尸施加中毒，每秒造成10+1%目标最大生命的伤害持续5s": {
+    "en": "+<color=red>80%</color> Attack Speed\nPoisons zombies for 5 seconds, dealing 10 + 1% of the target’s max Health as damage per second.",
+    "vi": "+<color=red>80%</color> Tốc Độ Đánh\nĐầu độc zombie trong 5 giây, mỗi giây gây sát thương bằng 10 + 1% Máu tối đa của mục tiêu."
+  },
+  "增加<color=red>800</color>生命\n增加<color=red>10%</color>吸血": {
+    "en": "+<color=red>800</color> Health\n+<color=red>10%</color> Lifesteal",
+    "vi": "+<color=red>800</color> Máu\n+<color=red>10%</color> Hút Máu"
+  },
+  "增加<color=red>800</color>生命\n增加<color=red>10%</color>吸血\n携带者受到伤害会增加1点攻击力，最高20层。叠满后则转而恢复10点生命": {
+    "en": "+<color=red>800</color> Health\n+<color=red>10%</color> Lifesteal\nEach time the holder takes damage, it gains 1 Attack, up to 20 stacks. At max stacks, it heals for 10 Health instead.",
+    "vi": "+<color=red>800</color> Máu\n+<color=red>10%</color> Hút Máu\nMỗi khi chịu sát thương, cây mang trang bị nhận 1 Sát Thương, tối đa 20 cộng dồn. Khi đủ cộng dồn, cây sẽ hồi 10 Máu mỗi lần chịu sát thương."
+  },
+  "增加<color=red>9999</color>攻击力": {
+    "en": "+<color=red>9999</color> Attack",
+    "vi": "+<color=red>9999</color> Sát Thương"
+  },
+  "增加<color=red>9999</color>攻击力\n<color=red>你通关的证明</color>": {
+    "en": "+<color=red>9999</color> Attack\n<color=red>Proof that you cleared the game</color>",
+    "vi": "+<color=red>9999</color> Sát Thương\n<color=red>Minh chứng bạn đã phá đảo</color>"
+  },
+  "增加最大生命\nlv2:1000\nlv3:2000\nlv4:4000\nlv6:8000": {
+    "en": "Increases max Health\nLv. 2: 1000\nLv. 3: 2000\nLv. 4: 4000\nLv. 6: 8000",
+    "vi": "Tăng Máu tối đa\nCấp 2: 1000\nCấp 3: 2000\nCấp 4: 4000\nCấp 6: 8000"
+  },
+  "增加植物的攻击速度\nlv2:40%\nlv4:80%\nlv6:150%\nlv8:200%": {
+    "en": "Increases plants’ Attack Speed\nLv. 2: 40%\nLv. 4: 80%\nLv. 6: 150%\nLv. 8: 200%",
+    "vi": "Tăng Tốc Độ Đánh của cây\nCấp 2: 40%\nCấp 4: 80%\nCấp 6: 150%\nCấp 8: 200%"
+  },
+  "增加的生命：": {
+    "en": "Bonus Health:",
+    "vi": "Máu cộng thêm:"
+  },
+  "增加至<color=red>1</color>每秒回蓝": {
+    "en": "Sets Mana Regen to <color=red>1</color> per second",
+    "vi": "Đặt Hồi Năng Lượng ở mức <color=red>1</color> mỗi giây"
+  },
+  "增加至<color=red>1</color>每秒回蓝\n生命之源": {
+    "en": "Sets Mana Regen to <color=red>1</color> per second\nSource of Life",
+    "vi": "Đặt Hồi Năng Lượng ở mức <color=red>1</color> mỗi giây\nNguồn Sống"
+  },
+  "多多益善": {
+    "en": "The More, the Merrier",
+    "vi": "Càng Đông Càng Vui"
+  },
+  "大喷菇": {
+    "en": "Fume-shroom",
+    "vi": "Nấm Phun Khói"
+  },
+  "大嘴花": {
+    "en": "Chomper",
+    "vi": "Hoa Ăn Thịt"
+  },
+  "大蒜": {
+    "en": "Garlic",
+    "vi": "Tỏi"
+  },
+  "天降阳光": {
+    "en": "Sun Shower",
+    "vi": "Mưa Mặt Trời"
+  },
+  "子弹已达上限，无法生成新子弹": {
+    "en": "Projectile limit reached. No new projectiles can spawn.",
+    "vi": "Đã đạt giới hạn đạn. Không thể tạo thêm đạn."
+  },
+  "富可敌国": {
+    "en": "Richer Than a Kingdom",
+    "vi": "Giàu Nứt Đố Đổ Vách"
+  },
+  "寒冰射手": {
+    "en": "Snow Pea",
+    "vi": "Đậu Băng"
+  },
+  "寒冰西瓜投手": {
+    "en": "Winter Melon",
+    "vi": "Dưa Hấu Băng"
+  },
+  "对3*3的敌人造成1800伤害。": {
+    "en": "Deals 1800 damage to enemies in a 3×3 area.",
+    "vi": "Gây 1800 sát thương lên kẻ địch trong vùng 3×3."
+  },
+  "对不起贱笑了": {
+    "en": "Duibuqi Jianxiaole",
+    "vi": "Duibuqi Jianxiaole"
+  },
+  "对僵尸施加中毒，每秒造成10+1%目标最大生命的伤害持续5s": {
+    "en": "Poisons zombies for 5 seconds, dealing 10 + 1% of the target’s max Health as damage per second.",
+    "vi": "Đầu độc zombie trong 5 giây, mỗi giây gây sát thương bằng 10 + 1% Máu tối đa của mục tiêu."
+  },
+  "对冲基光": {
+    "en": "Hedge Fund",
+    "vi": "Quỹ Phòng Hộ"
+  },
+  "对无效僵尸造成伤害": {
+    "en": "Dealt damage to an invalid zombie.",
+    "vi": "Đã gây sát thương lên zombie không hợp lệ."
+  },
+  "对植物使用后在备战位置获得一个该植物的一星个体": {
+    "en": "Use on a plant to add a 1-star copy to your bench.",
+    "vi": "Dùng lên một cây để nhận bản sao 1 sao trên hàng chờ."
+  },
+  "对植物使用后在备战位置获得一个该植物的一星个体\n变身！！！！": {
+    "en": "Use on a plant to add a 1-star copy to your bench.\nTransform!!!!",
+    "vi": "Dùng lên một cây để nhận bản sao 1 sao trên hàng chờ.\nBiến hình!!!!"
+  },
+  "对目标造成100%攻击力的伤害，在对3*3范围造成一半的伤害，附带减速": {
+    "en": "Deals 100% of Attack as damage to the target and half that damage in a 3×3 area and slows enemies hit.",
+    "vi": "Gây sát thương bằng 100% Sát Thương lên mục tiêu và một nửa lượng sát thương đó trong vùng 3×3, đồng thời làm chậm kẻ địch trúng đòn."
+  },
+  "对目标造成300%攻击力的伤害，在对3*3范围造成1/3的伤害": {
+    "en": "Deals 300% of Attack as damage to the target and one third of that damage in a 3×3 area.",
+    "vi": "Gây sát thương bằng 300% Sát Thương lên mục tiêu và một phần ba lượng sát thương đó trong vùng 3×3."
+  },
+  "对目标造成300%攻击力的伤害，在对3*3范围造成1/3的伤害，附带减速": {
+    "en": "Deals 300% of Attack as damage to the target and one third of that damage in a 3×3 area and slows enemies hit.",
+    "vi": "Gây sát thương bằng 300% Sát Thương lên mục tiêu và một phần ba lượng sát thương đó trong vùng 3×3, đồng thời làm chậm kẻ địch trúng đòn."
+  },
+  "射手": {
+    "en": "Marksman",
+    "vi": "Xạ Thủ"
+  },
+  "射手之冕": {
+    "en": "Marksman Crown",
+    "vi": "Vương Miện Xạ Thủ"
+  },
+  "射手之徽": {
+    "en": "Marksman Crest",
+    "vi": "Huy Hiệu Xạ Thủ"
+  },
+  "射手纹章": {
+    "en": "Marksman Emblem",
+    "vi": "Ấn Xạ Thủ"
+  },
+  "射手羁绊达到等级8": {
+    "en": "Reach Marksman Synergy level 8",
+    "vi": "Đạt Tộc Hệ Xạ Thủ cấp 8"
+  },
+  "将三种冠冕装备到同一植物上": {
+    "en": "Equip three different Crowns on one plant",
+    "vi": "Gắn ba Vương Miện khác nhau lên cùng một cây"
+  },
+  "小喷菇": {
+    "en": "Puff-shroom",
+    "vi": "Nấm Phun Nhỏ"
+  },
+  "小鸡不见了": {
+    "en": "The chick is gone!",
+    "vi": "Gà con biến mất rồi!"
+  },
+  "尖刺": {
+    "en": "Spike",
+    "vi": "Gai Nhọn"
+  },
+  "尖刺之冕": {
+    "en": "Spike Crown",
+    "vi": "Vương Miện Gai Nhọn"
+  },
+  "尖刺之徽": {
+    "en": "Spike Crest",
+    "vi": "Huy Hiệu Gai Nhọn"
+  },
+  "尖刺纹章": {
+    "en": "Spike Emblem",
+    "vi": "Ấn Gai Nhọn"
+  },
+  "尖刺羁绊达到等级5": {
+    "en": "Reach Spike Synergy level 5",
+    "vi": "Đạt Tộc Hệ Gai Nhọn cấp 5"
+  },
+  "尚未选择有效位置！": {
+    "en": "Select a valid spot first!",
+    "vi": "Hãy chọn một ô hợp lệ trước!"
+  },
+  "尝试出售未选中的植物！": {
+    "en": "Attempted to sell a plant without selecting it!",
+    "vi": "Đã thử bán cây khi chưa chọn!"
+  },
+  "居然是玉米卷，我用这些东西跟你交换，但你可能需要消耗一些阳光作为汽车的动力。": {
+    "en": "A corn taco? I’ll trade you these goodies for it. You might need to spend some Sun to get the car running.",
+    "vi": "Taco ngô đấy à? Tớ đổi mấy món này lấy nó nhé. Có khi cậu phải tốn một ít Mặt Trời để xe chạy đấy."
+  },
+  "屹立不倒": {
+    "en": "Still Standing",
+    "vi": "Đứng Vững"
+  },
+  "巧克力": {
+    "en": "Chocolate",
+    "vi": "Sô Cô La"
+  },
+  "巧克力蛋": {
+    "en": "Chocolate Egg",
+    "vi": "Trứng Sô Cô La"
+  },
+  "已关闭（锁定）": {
+    "en": "Closed (Locked)",
+    "vi": "Đóng (Đã khóa)"
+  },
+  "已开启（未锁定）": {
+    "en": "Open (Unlocked)",
+    "vi": "Mở (Chưa khóa)"
+  },
+  "已获得奖励数：": {
+    "en": "Rewards Earned:",
+    "vi": "Phần thưởng đã nhận:"
+  },
+  "已获得将隶属：15": {
+    "en": "Synergies Earned: 15",
+    "vi": "Tộc Hệ đã nhận: 15"
+  },
+  "已装备ID为298、297、299的物品，自动生产协程启动！": {
+    "en": "Items 298, 297, and 299 equipped. Auto-production coroutine started!",
+    "vi": "Đã gắn vật phẩm 298, 297 và 299. Đã khởi chạy coroutine tự động sản xuất!"
+  },
+  "已记录通关，总次数: {0}": {
+    "en": "Clear recorded. Total clears: {0}",
+    "vi": "Đã ghi nhận lượt phá đảo. Tổng số lượt: {0}"
+  },
+  "干燥剂": {
+    "en": "Desiccant",
+    "vi": "Chất Hút Ẩm"
+  },
+  "开": {
+    "en": "On",
+    "vi": "Bật"
+  },
+  "开了？": {
+    "en": "Is It On?",
+    "vi": "Bật Rồi À?"
+  },
+  "当前没有等待升级的植物。": {
+    "en": "No plants are waiting to be upgraded.",
+    "vi": "Hiện không có cây nào chờ nâng cấp."
+  },
+  "忧郁菇": {
+    "en": "Gloom-shroom",
+    "vi": "Nấm U Sầu"
+  },
+  "忧郁蘑菇": {
+    "en": "Gloom-shroom",
+    "vi": "Nấm U Sầu"
+  },
+  "总伤害: {0:F0}": {
+    "en": "Total Damage: {0:F0}",
+    "vi": "Tổng sát thương: {0:F0}"
+  },
+  "成功在 ": {
+    "en": "Succeeded at ",
+    "vi": "Đã thành công tại "
+  },
+  "成就已解锁: ": {
+    "en": "Achievement Unlocked: ",
+    "vi": "Đã mở khóa thành tựu: "
+  },
+  "成装\n": {
+    "en": "Completed Items\n",
+    "vi": "Trang Bị Hoàn Chỉnh\n"
+  },
+  "我是主角": {
+    "en": "I’m the Main Character",
+    "vi": "Tôi Là Nhân Vật Chính"
+  },
+  "我是谁": {
+    "en": "Who Am I?",
+    "vi": "Tôi Là Ai?"
+  },
+  "戴夫华而不实的农具": {
+    "en": "Dave’s Flashy Farm Tool",
+    "vi": "Nông Cụ Màu Mè Của Dave"
+  },
+  "戴夫华而不实的农具\n<color=red>也许另有他用</color>": {
+    "en": "Dave’s Flashy Farm Tool\n<color=red>Maybe it has another use.</color>",
+    "vi": "Nông Cụ Màu Mè Của Dave\n<color=red>Có lẽ còn công dụng khác.</color>"
+  },
+  "戴夫华而不实的厨具": {
+    "en": "Dave’s Flashy Kitchenware",
+    "vi": "Dụng Cụ Bếp Màu Mè Của Dave"
+  },
+  "戴夫华而不实的厨具\n<color=red>也许另有他用</color>": {
+    "en": "Dave’s Flashy Kitchenware\n<color=red>Maybe it has another use.</color>",
+    "vi": "Dụng Cụ Bếp Màu Mè Của Dave\n<color=red>Có lẽ còn công dụng khác.</color>"
+  },
+  "所需植物: ": {
+    "en": "Required Plants: ",
+    "vi": "Cây cần có: "
+  },
+  "手套": {
+    "en": "Gloves",
+    "vi": "Găng Tay"
+  },
+  "找不到对应路径：{0}": {
+    "en": "Could not find path: {0}",
+    "vi": "Không tìm thấy đường dẫn: {0}"
+  },
+  "承伤:": {
+    "en": "Damage Taken:",
+    "vi": "Sát thương đã chịu:"
+  },
+  "技能处于冷却中，剩余时间：{0:F2} 秒": {
+    "en": "Skill on cooldown. {0:F2} seconds remaining.",
+    "vi": "Kỹ năng đang hồi chiêu. Còn {0:F2} giây."
+  },
+  "投手": {
+    "en": "Lobber",
+    "vi": "Pháo Thủ"
+  },
+  "投手之冕": {
+    "en": "Lobber Crown",
+    "vi": "Vương Miện Pháo Thủ"
+  },
+  "投手之徽": {
+    "en": "Lobber Crest",
+    "vi": "Huy Hiệu Pháo Thủ"
+  },
+  "投手纹章": {
+    "en": "Lobber Emblem",
+    "vi": "Ấn Pháo Thủ"
+  },
+  "投手羁绊达到等级6": {
+    "en": "Reach Lobber Synergy level 6",
+    "vi": "Đạt Tộc Hệ Pháo Thủ cấp 6"
+  },
+  "护卫": {
+    "en": "Guard",
+    "vi": "Hộ Vệ"
+  },
+  "拆卸并重铸植物携带的装备": {
+    "en": "Removes and reforges the plant’s equipped items.",
+    "vi": "Tháo và rèn lại trang bị cây đang mang."
+  },
+  "拆卸并重铸植物携带的装备\n劣质木锤，用完就坏": {
+    "en": "Removes and reforges the plant’s equipped items.\nA flimsy wooden hammer. Breaks after one use.",
+    "vi": "Tháo và rèn lại trang bị cây đang mang.\nBúa gỗ ọp ẹp, dùng một lần là hỏng."
+  },
+  "指令": {
+    "en": "Commands",
+    "vi": "Lệnh"
+  },
+  "掌控全局": {
+    "en": "In Command",
+    "vi": "Làm Chủ Thế Trận"
+  },
+  "接二连三": {
+    "en": "One After Another",
+    "vi": "Nối Đuôi Nhau"
+  },
+  "接连不断": {
+    "en": "Unbroken Streak",
+    "vi": "Chuỗi Bất Tận"
+  },
+  "携带者会对攻击范围内的随机敌人发起攻击": {
+    "en": "The holder attacks a random enemy within range.",
+    "vi": "Cây mang trang bị tấn công một kẻ địch ngẫu nhiên trong tầm đánh."
+  },
+  "携带者击杀目标时，对周围三个最近的敌人发射毒弹，伤害为60+100%过量伤害。": {
+    "en": "On kill, the holder fires poison shots at the three nearest enemies, dealing 60 + 100% of the overkill damage.",
+    "vi": "Khi hạ mục tiêu, cây mang trang bị bắn đạn độc vào ba kẻ địch gần nhất, gây sát thương bằng 60 + 100% sát thương dư."
+  },
+  "携带者受到伤害会增加1点攻击力，最高20层。叠满后则转而恢复10点生命": {
+    "en": "Each time the holder takes damage, it gains 1 Attack, up to 20 stacks. At max stacks, it heals for 10 Health instead.",
+    "vi": "Mỗi khi chịu sát thương, cây mang trang bị nhận 1 Sát Thương, tối đa 20 cộng dồn. Khi đủ cộng dồn, cây sẽ hồi 10 Máu mỗi lần chịu sát thương."
+  },
+  "携带者受到伤害会增加2点攻击力，最高20层。叠满后则转而恢复20点生命": {
+    "en": "Each time the holder takes damage, it gains 2 Attack, up to 20 stacks. At max stacks, it heals for 20 Health instead.",
+    "vi": "Mỗi khi chịu sát thương, cây mang trang bị nhận 2 Sát Thương, tối đa 20 cộng dồn. Khi đủ cộng dồn, cây sẽ hồi 20 Máu mỗi lần chịu sát thương."
+  },
+  "携带者受到伤害对周围造成20+1%携带者最大生命点伤害冷却1s": {
+    "en": "When hit, the holder deals 20 + 1% of its max Health as damage to nearby enemies. Cooldown 1s.",
+    "vi": "Khi chịu sát thương, cây mang trang bị gây sát thương lên kẻ địch xung quanh bằng 20 + 1% Máu tối đa của mình. Hồi chiêu 1 giây."
+  },
+  "携带者受到伤害对周围造成20+1%携带者最大生命点伤害冷却2s": {
+    "en": "When hit, the holder deals 20 + 1% of its max Health as damage to nearby enemies. Cooldown 2s.",
+    "vi": "Khi chịu sát thương, cây mang trang bị gây sát thương lên kẻ địch xung quanh bằng 20 + 1% Máu tối đa của mình. Hồi chiêu 2 giây."
+  },
+  "携带者可以多装备1件装备": {
+    "en": "The holder can equip one extra item.",
+    "vi": "Cây mang trang bị có thể gắn thêm 1 món."
+  },
+  "携带者将射出随机的子弹": {
+    "en": "The holder fires random projectiles.",
+    "vi": "Cây mang trang bị bắn các loại đạn ngẫu nhiên."
+  },
+  "携带者攻击子弹伤害降低50%，变得异常渺小，但是攻击间隔减少100%": {
+    "en": "The holder fires tiny projectiles that deal 50% less damage, with a 100% shorter attack interval.",
+    "vi": "Cây mang trang bị bắn đạn tí hon, gây ít hơn 50% sát thương và giảm 100% thời gian giữa các đòn đánh."
+  },
+  "携带者攻击时会发射自动寻敌的水滴造成<color=red>100%</color>的伤害": {
+    "en": "On attack, the holder fires homing droplets that deal <color=red>100%</color> damage.",
+    "vi": "Khi tấn công, cây mang trang bị bắn giọt nước tự tìm mục tiêu, gây <color=red>100%</color> sát thương."
+  },
+  "携带者攻击时会发射自动寻敌的水滴造成<color=red>50%</color>的伤害": {
+    "en": "On attack, the holder fires homing droplets that deal <color=red>50%</color> damage.",
+    "vi": "Khi tấn công, cây mang trang bị bắn giọt nước tự tìm mục tiêu, gây <color=red>50%</color> sát thương."
+  },
+  "携带者攻击附带自身3%最大生命以及10%攻击力的伤害。": {
+    "en": "The holder’s attacks deal bonus damage equal to 3% of its max Health plus 10% of its Attack.",
+    "vi": "Đòn đánh của cây mang trang bị gây thêm sát thương bằng 3% Máu tối đa cộng 10% Sát Thương của cây đó."
+  },
+  "携带者无法恢复蓝量，但子弹将附带60%额外伤害": {
+    "en": "The holder can’t restore Mana, but its projectiles deal 60% bonus damage.",
+    "vi": "Cây mang trang bị không thể hồi Năng Lượng, nhưng đạn gây thêm 60% sát thương."
+  },
+  "携带者每1s恢复5%的最大生命值": {
+    "en": "The holder restores 5% of its max Health every second.",
+    "vi": "Cây mang trang bị hồi 5% Máu tối đa mỗi giây."
+  },
+  "携带者每2s恢复5%的最大生命值": {
+    "en": "The holder restores 5% of its max Health every 2 seconds.",
+    "vi": "Cây mang trang bị hồi 5% Máu tối đa mỗi 2 giây."
+  },
+  "携带者每攻击3次，发射闪电造成60点伤害，可连锁至多3个僵尸": {
+    "en": "Every third attack, the holder fires lightning that deals 60 damage and can chain to up to 3 zombies.",
+    "vi": "Cứ mỗi 3 đòn đánh, cây mang trang bị phóng tia sét gây 60 sát thương và có thể lan qua tối đa 3 zombie."
+  },
+  "携带者每攻击3次，闪电芦苇会发射闪电造成120点伤害，可连锁至多3个僵尸": {
+    "en": "Every third attack by the holder, Lightning Reed fires lightning that deals 120 damage and can chain to up to 3 zombies.",
+    "vi": "Cứ mỗi 3 đòn đánh của cây mang trang bị, Sậy Sét phóng tia sét gây 120 sát thương và có thể lan qua tối đa 3 zombie."
+  },
+  "携带者每次攻击增加1攻击力，每波重置\n<color=red>二爷的红温之力越打越生气</color>": {
+    "en": "The holder gains 1 Attack per attack. Resets each wave.\n<color=red>Second Master’s rage grows with every hit.</color>",
+    "vi": "Cây mang trang bị nhận 1 Sát Thương mỗi đòn đánh. Đặt lại sau mỗi đợt.\n<color=red>Nhị Gia càng đánh càng nổi nóng.</color>"
+  },
+  "携带者每次攻击增加2攻击力，每波重置\n<color=red>二爷的红温之力越打越生气</color>": {
+    "en": "The holder gains 2 Attack per attack. Resets each wave.\n<color=red>Second Master’s rage grows with every hit.</color>",
+    "vi": "Cây mang trang bị nhận 2 Sát Thương mỗi đòn đánh. Đặt lại sau mỗi đợt.\n<color=red>Nhị Gia càng đánh càng nổi nóng.</color>"
+  },
+  "携带者每波会获得随机的两件临时光明装备，需要至少三个装备栏": {
+    "en": "Each wave, the holder gains two random temporary Radiant items. Requires at least three item slots.",
+    "vi": "Mỗi đợt, cây mang trang bị nhận hai trang bị Ánh Sáng tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "携带者每波会获得随机的两件临时神器装备，需要至少三个装备栏": {
+    "en": "Each wave, the holder gains two random temporary Artifact items. Requires at least three item slots.",
+    "vi": "Mỗi đợt, cây mang trang bị nhận hai Tạo Tác tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "携带者每波会获得随机的两件临时装备，需要至少三个装备栏": {
+    "en": "Each wave, the holder gains two random temporary items. Requires at least three item slots.",
+    "vi": "Mỗi đợt, cây mang trang bị nhận hai trang bị tạm thời ngẫu nhiên. Cần ít nhất ba ô trang bị."
+  },
+  "携带者每秒获得10%攻击速度，每波重置": {
+    "en": "The holder gains 10% Attack Speed per second. Resets each wave.",
+    "vi": "Cây mang trang bị nhận 10% Tốc Độ Đánh mỗi giây. Đặt lại sau mỗi đợt."
+  },
+  "携带者每秒获得5%攻击速度，每回合重置": {
+    "en": "The holder gains 5% Attack Speed per second. Resets each round.",
+    "vi": "Cây mang trang bị nhận 5% Tốc Độ Đánh mỗi giây. Đặt lại sau mỗi vòng."
+  },
+  "携带者每造成2次伤害获得1攻击力，每波重置": {
+    "en": "The holder gains 1 Attack for every two instances of damage it deals. Resets each wave.",
+    "vi": "Cứ hai lần gây sát thương, cây mang trang bị nhận 1 Sát Thương. Đặt lại sau mỗi đợt."
+  },
+  "携带者每造成2次伤害获得2攻击力，每波重置": {
+    "en": "The holder gains 2 Attack for every two instances of damage it deals. Resets each wave.",
+    "vi": "Cứ hai lần gây sát thương, cây mang trang bị nhận 2 Sát Thương. Đặt lại sau mỗi đợt."
+  },
+  "携带者生命低于50%时会在3秒内持续恢复36%生命值": {
+    "en": "Below 50% Health, the holder restores 36% of its Health over 3 seconds.",
+    "vi": "Khi còn dưới 50% Máu, cây mang trang bị hồi 36% Máu trong 3 giây."
+  },
+  "携带者生命低于50%时会在3秒内持续恢复72%生命值": {
+    "en": "Below 50% Health, the holder restores 72% of its Health over 3 seconds.",
+    "vi": "Khi còn dưới 50% Máu, cây mang trang bị hồi 72% Máu trong 3 giây."
+  },
+  "携带者的普通攻击子弹伤害翻倍，变得异常巨大并附带击退，但是攻击间隔增加100%": {
+    "en": "The holder’s basic attack projectiles double in damage, become enormous, and knock enemies back. The attack interval increases by 100%.",
+    "vi": "Đạn đánh thường của cây mang trang bị gây gấp đôi sát thương, trở nên khổng lồ và đẩy lùi kẻ địch. Thời gian giữa các đòn đánh tăng 100%."
+  },
+  "携带者造成伤害会治疗生命值百分比最低的植物，治疗量为伤害的15%": {
+    "en": "When the holder deals damage, it heals the plant with the lowest percentage of Health for 15% of the damage dealt.",
+    "vi": "Khi gây sát thương, cây mang trang bị hồi Máu cho cây có phần trăm Máu thấp nhất, bằng 15% sát thương đã gây."
+  },
+  "携带者造成伤害会治疗生命值百分比最低的植物，治疗量为伤害的30%": {
+    "en": "When the holder deals damage, it heals the plant with the lowest percentage of Health for 30% of the damage dealt.",
+    "vi": "Khi gây sát thương, cây mang trang bị hồi Máu cho cây có phần trăm Máu thấp nhất, bằng 30% sát thương đã gây."
+  },
+  "携带者释放技能后5s内获得120蓝": {
+    "en": "After casting a skill, the holder gains 120 Mana over 5 seconds.",
+    "vi": "Sau khi dùng kỹ năng, cây mang trang bị nhận 120 Năng Lượng trong 5 giây."
+  },
+  "摇臂喷头": {
+    "en": "Impact Sprinkler",
+    "vi": "Vòi Tưới Tay Đập"
+  },
+  "播放 ft 动画。": {
+    "en": "Play the ft animation.",
+    "vi": "Phát hoạt ảnh ft."
+  },
+  "播放 st 动画。": {
+    "en": "Play the st animation.",
+    "vi": "Phát hoạt ảnh st."
+  },
+  "收集1000阳光": {
+    "en": "Collect 1000 Sun",
+    "vi": "Thu thập 1000 Mặt Trời"
+  },
+  "攻击任何线上的僵尸，玉米加农炮每攻击<color=red>40/30/11</color>次，发射致命的玉米炮弹\n羁绊：追踪，玉米\n玉米加农炮：玉米加农炮到底是怎样？，嗯—它曾经在哈佛深造，并就职于纽约一家著名的律师事务所。众所周知，它发射一次农跑就能大范围歼灭僵尸，不过话说回来，是什么激发了它？": {
+    "en": "Targets zombies in any lane. Every <color=red>40/30/11</color> attacks, Cob Cannon fires a lethal ear of corn.\nSynergy: Homing, Corn\nCob Cannon: What’s Cob Cannon really like? Well, he studied at Harvard and worked at a prestigious New York law firm. Everyone knows he can wipe out a whole crowd of zombies with a single shot. But what makes him tick?",
+    "vi": "Tấn công zombie ở bất kỳ hàng nào. Cứ mỗi <color=red>40/30/11</color> đòn đánh, Đại Bác Ngô bắn một trái ngô chí mạng.\nTộc Hệ: Truy Đuổi, Ngô\nĐại Bác Ngô: Đại Bác Ngô thực sự là người thế nào? Ừm, anh từng theo học ở Harvard và làm việc tại một hãng luật danh tiếng ở New York. Ai cũng biết anh có thể quét sạch cả đám zombie chỉ bằng một phát bắn. Nhưng điều gì thôi thúc anh làm vậy?"
+  },
+  "攻击力": {
+    "en": "Attack",
+    "vi": "Sát Thương"
+  },
+  "攻击概率穿透，地刺获得攻击力\nlv1:50%，10\nlv3:70%，20\nlv5:100%，40": {
+    "en": "Attacks have a chance to pierce. Spikeweed gains Attack.\nLv. 1: 50% pierce chance, +10 Attack\nLv. 3: 70% pierce chance, +20 Attack\nLv. 5: 100% pierce chance, +40 Attack",
+    "vi": "Đòn đánh có tỉ lệ xuyên mục tiêu. Cỏ Gai nhận thêm Sát Thương.\nCấp 1: 50% tỉ lệ xuyên, +10 Sát Thương\nCấp 3: 70% tỉ lệ xuyên, +20 Sát Thương\nCấp 5: 100% tỉ lệ xuyên, +40 Sát Thương"
+  },
+  "攻击概率额外附加子弹(不算做额外的攻击次数)\nlv2:30%附加1个子弹\nlv4:55%附加2个子弹\nlv6:80%附加3个子弹": {
+    "en": "Attacks have a chance to fire bonus projectiles that don’t count as extra attacks.\nLv. 2: 30% chance to fire 1 extra projectile\nLv. 4: 55% chance to fire 2 extra projectiles\nLv. 6: 80% chance to fire 3 extra projectiles",
+    "vi": "Đòn đánh có tỉ lệ bắn thêm đạn. Đạn bắn thêm không tính là đòn đánh.\nCấp 2: 30% tỉ lệ bắn thêm 1 viên\nCấp 4: 55% tỉ lệ bắn thêm 2 viên\nCấp 6: 80% tỉ lệ bắn thêm 3 viên"
+  },
+  "攻击距离增加<color=red>8</color>格\n增加<color=red>2</color>每秒回蓝": {
+    "en": "Increases Attack Range by <color=red>8</color> tiles.\n+<color=red>2</color> Mana Regen per second",
+    "vi": "Tăng Tầm Đánh thêm <color=red>8</color> ô.\n+<color=red>2</color> Hồi Năng Lượng mỗi giây"
+  },
+  "攻击距离增加至<color=red>11</color>格\n增加<color=red>10%</color>攻击速度\n装备植物加入射手阵营": {
+    "en": "Sets Attack Range to <color=red>11</color> tiles.\n+<color=red>10%</color> Attack Speed\nThe equipped plant gains the Marksman Synergy.",
+    "vi": "Đặt Tầm Đánh ở mức <color=red>11</color> ô.\n+<color=red>10%</color> Tốc Độ Đánh\nCây mang trang bị gia nhập Tộc Hệ Xạ Thủ."
+  },
+  "攻速": {
+    "en": "Attack Speed",
+    "vi": "Tốc Độ Đánh"
+  },
+  "放大镜": {
+    "en": "Magnifying Glass",
+    "vi": "Kính Lúp"
+  },
+  "散件\n": {
+    "en": "Components\n",
+    "vi": "Trang Bị Thành Phần\n"
+  },
+  "散件锻造": {
+    "en": "Component Forge",
+    "vi": "Rèn Trang Bị Thành Phần"
+  },
+  "散射寒冰": {
+    "en": "Frost Scatter",
+    "vi": "Đậu Băng Tán Xạ"
+  },
+  "数值!数值！": {
+    "en": "Stats! More Stats!",
+    "vi": "Chỉ Số! Thêm Chỉ Số!"
+  },
+  "新人入队": {
+    "en": "New Recruit",
+    "vi": "Tân Binh"
+  },
+  "无尽-{0}": {
+    "en": "Endless-{0}",
+    "vi": "Vô Tận-{0}"
+  },
+  "无法加载描述": {
+    "en": "Could not load description.",
+    "vi": "Không tải được mô tả."
+  },
+  "无法将 ": {
+    "en": "Could not move ",
+    "vi": "Không thể chuyển "
+  },
+  "无羁绊": {
+    "en": "No Synergy",
+    "vi": "Không Có Tộc Hệ"
+  },
+  "时": {
+    "en": "h",
+    "vi": "giờ"
+  },
+  "是怪哉吖": {
+    "en": "Shi Guaizai Ya",
+    "vi": "Shi Guaizai Ya"
+  },
+  "時": {
+    "en": "h",
+    "vi": "giờ"
+  },
+  "普攻召唤旋风击飞全场僵尸，冷却<color=red>8s</color>": {
+    "en": "Basic attacks summon a whirlwind that knocks all zombies on the board into the air. Cooldown <color=red>8s</color>.",
+    "vi": "Đòn đánh thường gọi lốc xoáy hất tung toàn bộ zombie trên sân. Hồi chiêu <color=red>8s</color>."
+  },
+  "暴击效果": {
+    "en": "Crit Damage",
+    "vi": "Sát Thương Chí Mạng"
+  },
+  "暴击率": {
+    "en": "Crit Chance",
+    "vi": "Tỉ Lệ Chí Mạng"
+  },
+  "最大种类+1": {
+    "en": "+1 Max Plant Types",
+    "vi": "+1 Số Loại Cây Tối Đa"
+  },
+  "最高伤害：": {
+    "en": "Highest Damage:",
+    "vi": "Sát thương cao nhất:"
+  },
+  "月光石": {
+    "en": "Moonstone",
+    "vi": "Đá Mặt Trăng"
+  },
+  "望远镜": {
+    "en": "Telescope",
+    "vi": "Kính Viễn Vọng"
+  },
+  "木锤": {
+    "en": "Wooden Hammer",
+    "vi": "Búa Gỗ"
+  },
+  "未指定目标物体！": {
+    "en": "No target object specified!",
+    "vi": "Chưa chỉ định đối tượng đích!"
+  },
+  "未知物品": {
+    "en": "Unknown Item",
+    "vi": "Vật Phẩm Không Rõ"
+  },
+  "本游戏完全免费，凡是进行售卖的都应追究法律责任。\n本游戏的下载链接在up主的置顶动态，其他方式下载的，若带有病毒概不负责。\n\n版本更新内容：\n1.删除了古见；\n2.新增了海克斯；\n3.新增了成就系统；\n4.更新了装备图鉴。\n": {
+    "en": "This game is completely free. Anyone selling it should be held legally accountable.\nThe download link is in the creator’s pinned post. The creator assumes no responsibility for malware in copies downloaded elsewhere.\n\nWhat’s new:\n1. Removed Gujian.\n2. Added Augments.\n3. Added an achievement system.\n4. Updated the item guide.\n",
+    "vi": "Trò chơi này hoàn toàn miễn phí. Bất kỳ ai bán trò chơi đều phải chịu trách nhiệm trước pháp luật.\nLink tải nằm trong bài đăng ghim của nhà sáng tạo. Nhà sáng tạo không chịu trách nhiệm nếu bản tải từ nguồn khác có mã độc.\n\nNội dung cập nhật:\n1. Đã gỡ Gujian.\n2. Thêm Lõi Công Nghệ.\n3. Thêm hệ thống thành tựu.\n4. Cập nhật cẩm nang trang bị.\n"
+  },
+  "机枪射手": {
+    "en": "Gatling Pea",
+    "vi": "Đậu Liên Thanh"
+  },
+  "来历不明": {
+    "en": "Unknown Origin",
+    "vi": "Không Rõ Nguồn Gốc"
+  },
+  "杨桃": {
+    "en": "Starfruit",
+    "vi": "Khế Sao"
+  },
+  "极强的群攻能力,开启后子弹命中将生成波攻击僵尸，伤害为该次伤害的25%。\nlv2：增加10攻击力\nlv4：增加20攻击力，波范围增加\nlv6：增加40攻击力，波范围再次增加": {
+    "en": "Powerful AoE. While active, projectile hits send out a wave that deals 25% of the hit’s damage to zombies.\nLv. 2: +10 Attack\nLv. 4: +20 Attack, larger waves\nLv. 6: +40 Attack, even larger waves",
+    "vi": "Sát thương Diện Rộng mạnh. Khi kích hoạt, đạn trúng mục tiêu sẽ tạo sóng gây sát thương lên zombie bằng 25% sát thương của phát đạn.\nCấp 2: +10 Sát Thương\nCấp 4: +20 Sát Thương, sóng lan rộng hơn\nCấp 6: +40 Sát Thương, sóng lan rộng hơn nữa"
+  },
+  "查看僵尸": {
+    "en": "Zombies",
+    "vi": "Zombie"
+  },
+  "查看图鉴\n": {
+    "en": "View Guide\n",
+    "vi": "Xem Cẩm Nang\n"
+  },
+  "查看开局": {
+    "en": "Starting Setups",
+    "vi": "Đội Hình Khởi Đầu"
+  },
+  "查看强化": {
+    "en": "Augments",
+    "vi": "Lõi Công Nghệ"
+  },
+  "查看植物": {
+    "en": "Plants",
+    "vi": "Cây"
+  },
+  "查看羁绊": {
+    "en": "Synergies",
+    "vi": "Tộc Hệ"
+  },
+  "查看装备": {
+    "en": "Items",
+    "vi": "Trang Bị"
+  },
+  "格斗": {
+    "en": "Brawler",
+    "vi": "Đấu Sĩ"
+  },
+  "格斗之冕": {
+    "en": "Brawler Crown",
+    "vi": "Vương Miện Đấu Sĩ"
+  },
+  "格斗之徽": {
+    "en": "Brawler Crest",
+    "vi": "Huy Hiệu Đấu Sĩ"
+  },
+  "格斗纹章": {
+    "en": "Brawler Emblem",
+    "vi": "Ấn Đấu Sĩ"
+  },
+  "格斗羁绊达到等级6": {
+    "en": "Reach Brawler Synergy level 6",
+    "vi": "Đạt Tộc Hệ Đấu Sĩ cấp 6"
+  },
+  "格斗者": {
+    "en": "Brawler",
+    "vi": "Đấu Sĩ"
+  },
+  "棱彩门票": {
+    "en": "Prismatic Ticket",
+    "vi": "Vé Lăng Kính"
+  },
+  "植物营养液": {
+    "en": "Plant Nutrient Solution",
+    "vi": "Dung Dịch Dưỡng Cây"
+  },
+  "榴莲之助": {
+    "en": "Durian’s Aid",
+    "vi": "Sầu Riêng Trợ Lực"
+  },
+  "模仿者": {
+    "en": "Imitater",
+    "vi": "Cây Bắt Chước"
+  },
+  "樱桃炸弹": {
+    "en": "Cherry Bomb",
+    "vi": "Bom Anh Đào"
+  },
+  "橄榄帽": {
+    "en": "Football Helmet",
+    "vi": "Mũ Bóng Bầu Dục"
+  },
+  "每1.5s发射100%攻击力加成的孢子，但距离只有3格，因为体型较矮不会被普通僵尸吃掉。自带10%的吸血，溢出的治疗会转换为同等伤害的子弹围绕小喷菇，最大旋转半径为射程的2/3。": {
+    "en": "Fires a spore every 1.5 seconds that deals 100% of Attack as damage. Its range is only 3 tiles. It’s too short for ordinary zombies to eat. It has 10% innate Lifesteal. Overhealing becomes projectiles that orbit Puff-shroom and deal damage equal to the excess healing. The maximum orbit radius is two-thirds of Puff-shroom’s Attack Range.",
+    "vi": "Cứ 1,5 giây bắn một bào tử gây sát thương bằng 100% Sát Thương. Tầm Đánh chỉ có 3 ô. Cây thấp đến mức zombie thường không ăn được. Cây có sẵn 10% Hút Máu. Lượng hồi Máu dư biến thành đạn xoay quanh Nấm Phun Nhỏ, gây sát thương bằng lượng hồi dư. Bán kính xoay tối đa bằng 2/3 Tầm Đánh."
+  },
+  "每1.5s发射100%攻击力的子弹追踪敌人.        主动:就会朝僵尸最密集的地方发射1000%攻击力的导弹。": {
+    "en": "Fires a homing shot every 1.5 seconds that deals 100% of Attack as damage. Active: Fires a missile at the largest cluster of zombies, dealing 1000% of Attack as damage per missile.",
+    "vi": "Cứ 1,5 giây bắn một viên đạn tự tìm mục tiêu, gây sát thương bằng 100% Sát Thương. Kỹ năng: Bắn tên lửa vào nơi zombie tập trung đông nhất, mỗi quả gây sát thương bằng 1000% Sát Thương."
+  },
+  "每1.5s发射100%攻击力的子弹追踪敌人，      主动:朝僵尸最密集的地方发射1500%攻击力的导弹。": {
+    "en": "Fires a homing shot every 1.5 seconds that deals 100% of Attack as damage. Active: Fires a missile at the largest cluster of zombies, dealing 1500% of Attack as damage per missile.",
+    "vi": "Cứ 1,5 giây bắn một viên đạn tự tìm mục tiêu, gây sát thương bằng 100% Sát Thương. Kỹ năng: Bắn tên lửa vào nơi zombie tập trung đông nhất, mỗi quả gây sát thương bằng 1500% Sát Thương."
+  },
+  "每1.5s发射100%攻击力的子弹追踪敌人，      主动:朝每个僵尸发射9000%攻击力的导弹。": {
+    "en": "Fires a homing shot every 1.5 seconds that deals 100% of Attack as damage. Active: Fires a missile at every zombie, dealing 9000% of Attack as damage per missile.",
+    "vi": "Cứ 1,5 giây bắn một viên đạn tự tìm mục tiêu, gây sát thương bằng 100% Sát Thương. Kỹ năng: Bắn tên lửa vào từng zombie, mỗi quả gây sát thương bằng 9000% Sát Thương."
+  },
+  "每1.5s发射100%攻击力的孢子，每次攻击增加1%的攻速(基于总攻速)每波重置，僵尸到达胆小菇周围时会哭泣，每0.2s对周围造成25%攻击力的伤害。": {
+    "en": "Fires a spore every 1.5 seconds that deals 100% of Attack as damage. Each attack increases total Attack Speed by 1%. Resets each wave. When zombies get close, Scaredy-shroom cries, dealing 25% of Attack as damage to nearby zombies every 0.2 seconds.",
+    "vi": "Cứ 1,5 giây bắn một bào tử gây sát thương bằng 100% Sát Thương. Mỗi đòn đánh tăng 1% Tốc Độ Đánh, tính trên tổng Tốc Độ Đánh. Đặt lại sau mỗi đợt. Khi zombie đến gần, Nấm Nhát Gan khóc và cứ 0,2 giây gây sát thương bằng 25% Sát Thương lên zombie xung quanh."
+  },
+  "每1.5s发射1颗100%攻击力加成的冰豌豆，并减速僵尸。": {
+    "en": "Fires one ice pea every 1.5 seconds, each dealing 100% of Attack as damage and slowing zombies on hit.",
+    "vi": "Cứ 1,5 giây bắn 1 hạt đậu băng. Mỗi hạt gây sát thương bằng 100% Sát Thương và làm chậm zombie trúng đòn."
+  },
+  "每1.5s发射1颗100%攻击力加成的豌豆": {
+    "en": "Fires one pea every 1.5 seconds, each dealing 100% of Attack as damage.",
+    "vi": "Cứ 1,5 giây bắn 1 hạt đậu. Mỗi hạt gây sát thương bằng 100% Sát Thương."
+  },
+  "每1.5s发射2个尖刺。 主动：生成8个僚机（持续到波次结束），随猫尾草一起攻击 ，发射无限穿透的233%攻击力的尖刺，获得10攻击力。后续释放只获得攻击力。": {
+    "en": "Fires 2 spikes every 1.5 seconds. Active: Cattail gains 10 Attack and summons 8 drones that attack alongside it until the wave ends. The drones fire spikes that pierce any number of enemies and deal 233% of Attack as damage. Further casts only grant Attack.",
+    "vi": "Cứ 1,5 giây bắn 2 mũi gai. Kỹ năng: Cỏ Đuôi Mèo nhận 10 Sát Thương và triệu hồi 8 máy bay hỗ trợ cùng tấn công đến hết đợt. Chúng bắn gai xuyên không giới hạn mục tiêu, gây sát thương bằng 233% Sát Thương. Các lần dùng sau chỉ tăng Sát Thương."
+  },
+  "每1.5s发射2个尖刺。 主动：生成两个僚机（持续到波次结束），随猫尾草一起攻击 ，发射无限穿透的25%攻击力的尖刺，获得10攻击力。后续释放只获得攻击力。": {
+    "en": "Fires 2 spikes every 1.5 seconds. Active: Cattail gains 10 Attack and summons 2 drones that attack alongside it until the wave ends. The drones fire spikes that pierce any number of enemies and deal 25% of Attack as damage. Further casts only grant Attack.",
+    "vi": "Cứ 1,5 giây bắn 2 mũi gai. Kỹ năng: Cỏ Đuôi Mèo nhận 10 Sát Thương và triệu hồi 2 máy bay hỗ trợ cùng tấn công đến hết đợt. Chúng bắn gai xuyên không giới hạn mục tiêu, gây sát thương bằng 25% Sát Thương. Các lần dùng sau chỉ tăng Sát Thương."
+  },
+  "每1.5s发射2个尖刺。 主动：生成两个僚机（持续到波次结束），随猫尾草一起攻击 ，发射无限穿透的50%攻击力的尖刺，获得10攻击力。后续释放只获得攻击力。": {
+    "en": "Fires 2 spikes every 1.5 seconds. Active: Cattail gains 10 Attack and summons 2 drones that attack alongside it until the wave ends. The drones fire spikes that pierce any number of enemies and deal 50% of Attack as damage. Further casts only grant Attack.",
+    "vi": "Cứ 1,5 giây bắn 2 mũi gai. Kỹ năng: Cỏ Đuôi Mèo nhận 10 Sát Thương và triệu hồi 2 máy bay hỗ trợ cùng tấn công đến hết đợt. Chúng bắn gai xuyên không giới hạn mục tiêu, gây sát thương bằng 50% Sát Thương. Các lần dùng sau chỉ tăng Sát Thương."
+  },
+  "每1.5s发射2颗100%攻击力加成的豌豆": {
+    "en": "Fires 2 peas every 1.5 seconds, each dealing 100% of Attack as damage.",
+    "vi": "Cứ 1,5 giây bắn 2 hạt đậu. Mỗi hạt gây sát thương bằng 100% Sát Thương."
+  },
+  "每1.5s发射4颗100%攻击力加成的豌豆": {
+    "en": "Fires 4 peas every 1.5 seconds, each dealing 100% of Attack as damage.",
+    "vi": "Cứ 1,5 giây bắn 4 hạt đậu. Mỗi hạt gây sát thương bằng 100% Sát Thương."
+  },
+  "每1.5s向五个方向发射100%攻击力的子弹。 主动：引导10颗流星攻击最近的五个敌人每颗造成800%攻击力的伤害，多余的流星则由其他敌人分摊。": {
+    "en": "Fires shots in five directions every 1.5 seconds, each dealing 100% of Attack as damage. Active: Calls down 10 meteors on the five nearest enemies, each dealing 800% of Attack as damage. Any remaining meteors are distributed among other enemies.",
+    "vi": "Cứ 1,5 giây bắn đạn theo năm hướng, mỗi viên gây sát thương bằng 100% Sát Thương. Kỹ năng: Gọi 10 thiên thạch tấn công năm kẻ địch gần nhất, mỗi viên gây sát thương bằng 800% Sát Thương. Thiên thạch còn lại rơi xuống các kẻ địch khác."
+  },
+  "每1.5s向五个方向发射100%攻击力的子弹。 主动：引导5颗流星攻击最近的五个敌人每颗造成250%攻击力的伤害，多余的流星多余的流星则由其他敌人分摊。": {
+    "en": "Fires shots in five directions every 1.5 seconds, each dealing 100% of Attack as damage. Active: Calls down 5 meteors on the five nearest enemies, each dealing 250% of Attack as damage. Any remaining meteors are distributed among other enemies.",
+    "vi": "Cứ 1,5 giây bắn đạn theo năm hướng, mỗi viên gây sát thương bằng 100% Sát Thương. Kỹ năng: Gọi 5 thiên thạch tấn công năm kẻ địch gần nhất, mỗi viên gây sát thương bằng 250% Sát Thương. Thiên thạch còn lại rơi xuống các kẻ địch khác."
+  },
+  "每1.5s向五个方向发射100%攻击力的子弹。 主动：引导5颗流星攻击最近的五个敌人每颗造成400%攻击力的伤害，多余的流星多余的流星则由其他敌人分摊。": {
+    "en": "Fires shots in five directions every 1.5 seconds, each dealing 100% of Attack as damage. Active: Calls down 5 meteors on the five nearest enemies, each dealing 400% of Attack as damage. Any remaining meteors are distributed among other enemies.",
+    "vi": "Cứ 1,5 giây bắn đạn theo năm hướng, mỗi viên gây sát thương bằng 100% Sát Thương. Kỹ năng: Gọi 5 thiên thạch tấn công năm kẻ địch gần nhất, mỗi viên gây sát thương bằng 400% Sát Thương. Thiên thạch còn lại rơi xuống các kẻ địch khác."
+  },
+  "每1.5s对前方5格的所有僵尸造成100%攻击力的伤害。  主动：对前方一整行的僵尸造成20次125%的伤害并附带击退。": {
+    "en": "Every 1.5 seconds, deals 100% of Attack as damage to all zombies up to 5 tiles ahead. Active: Hits zombies across the entire lane ahead 20 times for 125% damage per hit, knocking them back.",
+    "vi": "Cứ 1,5 giây gây sát thương bằng 100% Sát Thương lên mọi zombie trong 5 ô phía trước. Kỹ năng: Đánh trúng zombie trên cả hàng phía trước 20 lần, mỗi lần gây 125% sát thương và đẩy lùi chúng."
+  },
+  "每1.5s对前方5格的所有僵尸造成100%攻击力的伤害。  主动：对前方一整行的僵尸造成20次300%的伤害并附带击退。": {
+    "en": "Every 1.5 seconds, deals 100% of Attack as damage to all zombies up to 5 tiles ahead. Active: Hits zombies across the entire lane ahead 20 times for 300% damage per hit, knocking them back.",
+    "vi": "Cứ 1,5 giây gây sát thương bằng 100% Sát Thương lên mọi zombie trong 5 ô phía trước. Kỹ năng: Đánh trúng zombie trên cả hàng phía trước 20 lần, mỗi lần gây 300% sát thương và đẩy lùi chúng."
+  },
+  "每1.5s对前方5格的所有僵尸造成100%攻击力的伤害。  主动：对前方一整行的僵尸造成20次75%的伤害并附带击退。": {
+    "en": "Every 1.5 seconds, deals 100% of Attack as damage to all zombies up to 5 tiles ahead. Active: Hits zombies across the entire lane ahead 20 times for 75% damage per hit, knocking them back.",
+    "vi": "Cứ 1,5 giây gây sát thương bằng 100% Sát Thương lên mọi zombie trong 5 ô phía trước. Kỹ năng: Đánh trúng zombie trên cả hàng phía trước 20 lần, mỗi lần gây 75% sát thương và đẩy lùi chúng."
+  },
+  "每1.5s散射3颗100%攻击力加成的冰豌豆，并减速僵尸。": {
+    "en": "Scatters 3 ice peas every 1.5 seconds, each dealing 100% of Attack as damage and slowing zombies on hit.",
+    "vi": "Cứ 1,5 giây bắn tỏa ra 3 hạt đậu băng. Mỗi hạt gây sát thương bằng 100% Sát Thương và làm chậm zombie trúng đòn."
+  },
+  "每1.5s散射5颗100%攻击力加成的冰豌豆，并减速僵尸。": {
+    "en": "Scatters 5 ice peas every 1.5 seconds, each dealing 100% of Attack as damage and slowing zombies on hit.",
+    "vi": "Cứ 1,5 giây bắn tỏa ra 5 hạt đậu băng. Mỗi hạt gây sát thương bằng 100% Sát Thương và làm chậm zombie trúng đòn."
+  },
+  "每1s对以忧郁菇为中心以攻击距离为边长的区域内所有僵尸造成100%攻击力*4的伤害。初始攻击距离为3。  主动：获得100%攻击力的攻击力，以及6攻击距离持续到本波次结束。": {
+    "en": "Every second, deals 4 × 100% of Attack as damage to all zombies in a square centered on Gloom-shroom. The square’s side length equals its Attack Range, which starts at 3 tiles. Active: Increases Attack by 100% and Attack Range by 6 tiles until the wave ends.",
+    "vi": "Mỗi giây gây sát thương bằng 4 × 100% Sát Thương lên mọi zombie trong vùng vuông có tâm là Nấm U Sầu. Cạnh của vùng bằng Tầm Đánh, ban đầu là 3 ô. Kỹ năng: Tăng 100% Sát Thương và thêm 6 ô Tầm Đánh đến hết đợt."
+  },
+  "每1s对以忧郁菇为中心以攻击距离为边长的区域内所有僵尸造成100%攻击力*4的伤害。初始攻击距离为3。  主动：获得50%攻击力的攻击力，以及1攻击距离，持续到本波次结束。。": {
+    "en": "Every second, deals 4 × 100% of Attack as damage to all zombies in a square centered on Gloom-shroom. The square’s side length equals its Attack Range, which starts at 3 tiles. Active: Increases Attack by 50% and Attack Range by 1 tile until the wave ends.",
+    "vi": "Mỗi giây gây sát thương bằng 4 × 100% Sát Thương lên mọi zombie trong vùng vuông có tâm là Nấm U Sầu. Cạnh của vùng bằng Tầm Đánh, ban đầu là 3 ô. Kỹ năng: Tăng 50% Sát Thương và thêm 1 ô Tầm Đánh đến hết đợt."
+  },
+  "每1s对以忧郁菇为中心以攻击距离为边长的区域内所有僵尸造成100%攻击力*4的伤害。初始攻击距离为3。  主动：获得75%攻击力的攻击力，以及2攻击距离，持续到本波次结束。": {
+    "en": "Every second, deals 4 × 100% of Attack as damage to all zombies in a square centered on Gloom-shroom. The square’s side length equals its Attack Range, which starts at 3 tiles. Active: Increases Attack by 75% and Attack Range by 2 tiles until the wave ends.",
+    "vi": "Mỗi giây gây sát thương bằng 4 × 100% Sát Thương lên mọi zombie trong vùng vuông có tâm là Nấm U Sầu. Cạnh của vùng bằng Tầm Đánh, ban đầu là 3 ô. Kỹ năng: Tăng 75% Sát Thương và thêm 2 ô Tầm Đánh đến hết đợt."
+  },
+  "每1s对其上方的所有僵尸造成100%攻击力的伤害，因为较矮不会被普通僵尸攻击，秒杀车辆。并拥有90%的减伤。": {
+    "en": "Every second, hits all zombies on its tile for 100% of Attack as damage. It’s too low for ordinary zombies to attack, destroys vehicles in one hit, and takes 90% less damage.",
+    "vi": "Mỗi giây đánh trúng mọi zombie đứng trên ô của cây, gây sát thương bằng 100% Sát Thương. Cây mọc sát đất nên zombie thường không tấn công được, phá hủy xe chỉ bằng một đòn và được giảm 90% sát thương nhận vào."
+  },
+  "每1s对其上方的所有僵尸造成2次100%攻击力的伤害，因为较矮不会被普通僵尸攻击，秒杀车辆。并拥有90%的减伤。": {
+    "en": "Every second, hits all zombies on its tile twice, dealing 100% of Attack as damage per hit. It’s too low for ordinary zombies to attack, destroys vehicles in one hit, and takes 90% less damage.",
+    "vi": "Mỗi giây đánh 2 lần lên mọi zombie đứng trên ô của cây, mỗi lần gây sát thương bằng 100% Sát Thương. Cây mọc sát đất nên zombie thường không tấn công được, phá hủy xe chỉ bằng một đòn và được giảm 90% sát thương nhận vào."
+  },
+  "每3s(受攻速影响)为3*3的植物恢复300%攻击力的恢复效果。": {
+    "en": "Every 3 seconds (affected by Attack Speed), heals plants in a 3×3 area for 300% of Attack.",
+    "vi": "Cứ 3 giây (phụ thuộc vào Tốc Độ Đánh), hồi Máu cho cây trong vùng 3×3 bằng 300% Sát Thương."
+  },
+  "每3s(受攻速影响)为3*3的植物恢复500%攻击力的恢复效果。": {
+    "en": "Every 3 seconds (affected by Attack Speed), heals plants in a 3×3 area for 500% of Attack.",
+    "vi": "Cứ 3 giây (phụ thuộc vào Tốc Độ Đánh), hồi Máu cho cây trong vùng 3×3 bằng 500% Sát Thương."
+  },
+  "每3s(受攻速影响)为3*3的植物恢复800%攻击力的恢复效果。": {
+    "en": "Every 3 seconds (affected by Attack Speed), heals plants in a 3×3 area for 800% of Attack.",
+    "vi": "Cứ 3 giây (phụ thuộc vào Tốc Độ Đánh), hồi Máu cho cây trong vùng 3×3 bằng 800% Sát Thương."
+  },
+  "每3s投掷1颗100%攻击力的玉米粒。  主动：立即投掷200%攻击力的黄油，黄油可以定住僵尸4s": {
+    "en": "Lobs a kernel for 100% Attack every 3s. Active: Immediately lobs butter for 200% Attack, immobilizing the zombie for 4s.",
+    "vi": "Cứ 3 giây ném một hạt ngô gây sát thương bằng 100% Sát Thương. Kích hoạt: Ném bơ ngay, gây sát thương bằng 200% Sát Thương và giữ chân zombie trong 4 giây."
+  },
+  "每3s投掷1颗100%攻击力的玉米粒。  主动：立即进行下次普攻，并将子弹替换为200%攻击力的黄油，黄油可以定住僵尸4s": {
+    "en": "Lobs a kernel for 100% Attack every 3s. Active: Immediately performs its next basic attack with butter instead of a kernel. The butter deals 200% Attack and immobilizes the zombie for 4s.",
+    "vi": "Cứ 3 giây ném một hạt ngô gây sát thương bằng 100% Sát Thương. Kích hoạt: Đánh thường ngay và thay đạn bằng bơ, gây sát thương bằng 200% Sát Thương và giữ chân zombie trong 4 giây."
+  },
+  "每3s投掷1颗200%攻击力的卷心菜。 主动：对至多3名僵尸抛射250%攻击力的卷心菜，每次释放目标加一（每波重置）。": {
+    "en": "Lobs a cabbage for 200% Attack every 3s. Active: Lobs cabbages for 250% Attack at up to 3 zombies. Each cast adds one target. Resets each wave.",
+    "vi": "Cứ 3 giây ném một bắp cải gây sát thương bằng 200% Sát Thương. Kích hoạt: Ném bắp cải vào tối đa 3 zombie, gây sát thương bằng 250% Sát Thương. Mỗi lần dùng tăng thêm 1 mục tiêu, đặt lại mỗi đợt."
+  },
+  "每3s投掷1颗200%攻击力的卷心菜。 主动：对至多3名僵尸抛射300%攻击力的卷心菜，每次释放目标加一（每波重置）。": {
+    "en": "Lobs a cabbage for 200% Attack every 3s. Active: Lobs cabbages for 300% Attack at up to 3 zombies. Each cast adds one target. Resets each wave.",
+    "vi": "Cứ 3 giây ném một bắp cải gây sát thương bằng 200% Sát Thương. Kích hoạt: Ném bắp cải vào tối đa 3 zombie, gây sát thương bằng 300% Sát Thương. Mỗi lần dùng tăng thêm 1 mục tiêu, đặt lại mỗi đợt."
+  },
+  "每3s投掷1颗200%攻击力的卷心菜。 主动：对至多3名僵尸抛射400%攻击力的卷心菜，每次释放目标加一（每波重置）。": {
+    "en": "Lobs a cabbage for 200% Attack every 3s. Active: Lobs cabbages for 400% Attack at up to 3 zombies. Each cast adds one target. Resets each wave.",
+    "vi": "Cứ 3 giây ném một bắp cải gây sát thương bằng 200% Sát Thương. Kích hoạt: Ném bắp cải vào tối đa 3 zombie, gây sát thương bằng 400% Sát Thương. Mỗi lần dùng tăng thêm 1 mục tiêu, đặt lại mỗi đợt."
+  },
+  "每4s，击退前方一整行的僵尸": {
+    "en": "Every 4s, knocks back all zombies ahead in its lane.",
+    "vi": "Cứ 4 giây đẩy lùi toàn bộ zombie phía trước trên cùng hàng."
+  },
+  "每6s，击退前方一整行的僵尸": {
+    "en": "Every 6s, knocks back all zombies ahead in its lane.",
+    "vi": "Cứ 6 giây đẩy lùi toàn bộ zombie phía trước trên cùng hàng."
+  },
+  "每8s，击退前方一整行的僵尸": {
+    "en": "Every 8s, knocks back all zombies ahead in its lane.",
+    "vi": "Cứ 8 giây đẩy lùi toàn bộ zombie phía trước trên cùng hàng."
+  },
+  "每回合产出金币，银币或是钻石": {
+    "en": "Produces a gold coin, a silver coin, or a diamond each round.",
+    "vi": "Mỗi vòng tạo ra một đồng vàng, một đồng bạc hoặc một viên kim cương."
+  },
+  "每有1阳光增加<color=red>1%</color>攻速上限<color=red>30%</color>。每次攻击有<color=red>5%</color>几率产出<color=red>1</color>阳光": {
+    "en": "Gain <color=red>1%</color> Attack Speed per Sun held, up to <color=red>30%</color>. Each attack has a <color=red>5%</color> chance to produce <color=red>1</color> Sun.",
+    "vi": "Tăng <color=red>1%</color> Tốc Độ Đánh với mỗi Mặt Trời đang giữ, tối đa <color=red>30%</color>. Mỗi đòn đánh có <color=red>5%</color> cơ hội tạo <color=red>1</color> Mặt Trời."
+  },
+  "每次攻击增加<color=red>3%</color>攻速，每回合重置": {
+    "en": "Each attack grants <color=red>3%</color> Attack Speed. Resets each round.",
+    "vi": "Mỗi đòn đánh tăng <color=red>3%</color> Tốc Độ Đánh. Đặt lại mỗi vòng."
+  },
+  "每次攻击增加<color=red>6%</color>攻速，每回合重置": {
+    "en": "Each attack grants <color=red>6%</color> Attack Speed. Resets each round.",
+    "vi": "Mỗi đòn đánh tăng <color=red>6%</color> Tốc Độ Đánh. Đặt lại mỗi vòng."
+  },
+  "每次攻击额外提供10点蓝量": {
+    "en": "Each attack grants 10 extra Mana.",
+    "vi": "Mỗi đòn đánh cho thêm 10 Năng Lượng."
+  },
+  "每次攻击额外提供5点蓝量": {
+    "en": "Each attack grants 5 extra Mana.",
+    "vi": "Mỗi đòn đánh cho thêm 5 Năng Lượng."
+  },
+  "每秒回蓝": {
+    "en": "Mana Regen per Second",
+    "vi": "Hồi Năng Lượng mỗi giây"
+  },
+  "毒瓶": {
+    "en": "Poison Vial",
+    "vi": "Lọ Độc"
+  },
+  "水": {
+    "en": "Water",
+    "vi": "Nước"
+  },
+  "水壶": {
+    "en": "Watering Can",
+    "vi": "Bình Tưới"
+  },
+  "水果篮子": {
+    "en": "Fruit Basket",
+    "vi": "Giỏ Trái Cây"
+  },
+  "求关注\n": {
+    "en": "Please follow!\n",
+    "vi": "Hãy theo dõi nhé!\n"
+  },
+  "没有为物品ID {0} 找到对应的提示文本。": {
+    "en": "No tooltip found for item ID {0}.",
+    "vi": "Không tìm thấy chú thích cho vật phẩm có ID {0}."
+  },
+  "没有可用的位置来放置新的植物。": {
+    "en": "No space available for a new plant.",
+    "vi": "Không còn chỗ để đặt cây mới."
+  },
+  "没有植物可治疗。": {
+    "en": "No plants to heal.",
+    "vi": "Không có cây nào cần hồi máu."
+  },
+  "治疗:": {
+    "en": "Healing:",
+    "vi": "Hồi máu:"
+  },
+  "泉源": {
+    "en": "Wellspring",
+    "vi": "Suối Nguồn"
+  },
+  "泳池Beta": {
+    "en": "Pool Beta",
+    "vi": "Hồ Bơi (Beta)"
+  },
+  "测试:1.3.7  古见xzz\n": {
+    "en": "Test 1.3.7  Gujianxzz\n",
+    "vi": "Bản thử 1.3.7  Gujianxzz\n"
+  },
+  "测试:1.3.7 古见xzz\n": {
+    "en": "Test 1.3.7 Gujianxzz\n",
+    "vi": "Bản thử 1.3.7 Gujianxzz\n"
+  },
+  "浪": {
+    "en": "Wave",
+    "vi": "Sóng"
+  },
+  "海浪": {
+    "en": "Ocean Wave",
+    "vi": "Sóng Biển"
+  },
+  "深渊巨口": {
+    "en": "Abyssal Maw",
+    "vi": "Hàm Vực Thẳm"
+  },
+  "混沌召唤": {
+    "en": "Chaos Summon",
+    "vi": "Triệu Hồi Hỗn Mang"
+  },
+  "清除所有靶子": {
+    "en": "Clear All Targets",
+    "vi": "Xóa Tất Cả Bia"
+  },
+  "潘多拉的装备I": {
+    "en": "Pandora's Items I",
+    "vi": "Trang Bị Pandora I"
+  },
+  "潘多拉的装备II": {
+    "en": "Pandora's Items II",
+    "vi": "Trang Bị Pandora II"
+  },
+  "潘多拉的装备III": {
+    "en": "Pandora's Items III",
+    "vi": "Trang Bị Pandora III"
+  },
+  "火灯花": {
+    "en": "Fire Plantern",
+    "vi": "Hoa Đèn Lồng Lửa"
+  },
+  "火炬树桩": {
+    "en": "Torchwood",
+    "vi": "Gốc Cây Lửa"
+  },
+  "火爆辣椒": {
+    "en": "Jalapeno",
+    "vi": "Ớt Cay"
+  },
+  "灵风": {
+    "en": "Zephyr",
+    "vi": "Gió Lốc"
+  },
+  "点击关注": {
+    "en": "Tap to Follow",
+    "vi": "Nhấn Để Theo Dõi"
+  },
+  "热可可": {
+    "en": "Hot Cocoa",
+    "vi": "Ca Cao Nóng"
+  },
+  "燃烧大部分的子弹（冰豌豆则变为熟豌豆）每1点攻击力提升1.5%的伤害。子弹销毁时对一格内的敌人造成一半的伤害。": {
+    "en": "Ignites most projectiles and turns ice peas into cooked peas. Each point of Attack increases damage by 1.5%. When a projectile is destroyed, it deals half its damage to enemies within 1 tile.",
+    "vi": "Đốt cháy hầu hết đạn và làm chín đậu băng. Mỗi điểm Sát Thương tăng 1,5% sát thương của đạn. Khi đạn biến mất, nó gây một nửa sát thương lên kẻ địch trong phạm vi 1 ô."
+  },
+  "燃烧大部分的子弹（冰豌豆则变为熟豌豆）每1点攻击力提升2.5%的伤害。子弹销毁时对一格内的敌人造成一半的伤害。": {
+    "en": "Ignites most projectiles and turns ice peas into cooked peas. Each point of Attack increases damage by 2.5%. When a projectile is destroyed, it deals half its damage to enemies within 1 tile.",
+    "vi": "Đốt cháy hầu hết đạn và làm chín đậu băng. Mỗi điểm Sát Thương tăng 2,5% sát thương của đạn. Khi đạn biến mất, nó gây một nửa sát thương lên kẻ địch trong phạm vi 1 ô."
+  },
+  "燃烧大部分的子弹（冰豌豆则变为熟豌豆）每1点攻击力提升20%的伤害。子弹销毁时对一格内的敌人造成一半的伤害。": {
+    "en": "Ignites most projectiles and turns ice peas into cooked peas. Each point of Attack increases damage by 20%. When a projectile is destroyed, it deals half its damage to enemies within 1 tile.",
+    "vi": "Đốt cháy hầu hết đạn và làm chín đậu băng. Mỗi điểm Sát Thương tăng 20% sát thương của đạn. Khi đạn biến mất, nó gây một nửa sát thương lên kẻ địch trong phạm vi 1 ô."
+  },
+  "特殊": {
+    "en": "Special",
+    "vi": "Đặc Biệt"
+  },
+  "特殊动画序列结束，继续生成僵尸。": {
+    "en": "Special animation sequence complete. Resuming zombie spawns.",
+    "vi": "Chuỗi hiệu ứng động đặc biệt đã kết thúc. Tiếp tục sinh zombie."
+  },
+  "猫尾草": {
+    "en": "Cattail",
+    "vi": "Cỏ Đuôi Mèo"
+  },
+  "玉米": {
+    "en": "Corn",
+    "vi": "Ngô"
+  },
+  "玉米加农炮": {
+    "en": "Cob Cannon",
+    "vi": "Đại Bác Ngô"
+  },
+  "玉米投手": {
+    "en": "Kernel-pult",
+    "vi": "Ngô Phóng"
+  },
+  "玉米植物获得各自的强化\nlv2：玉米投手的普攻也有25%概率投出黄油，玉米加农炮的所需蓝量减少20": {
+    "en": "Corn plants gain unique upgrades.\nLv. 2: Kernel-pult's basic attacks gain a 25% chance to lob butter. Cob Cannon requires 20 less Mana.",
+    "vi": "Mỗi cây thuộc hệ Ngô nhận một nâng cấp riêng.\nCấp 2: Đòn đánh thường của Ngô Phóng có thêm 25% cơ hội ném bơ. Đại Bác Ngô cần ít hơn 20 Năng Lượng."
+  },
+  "瓷石": {
+    "en": "Porcelain Stone",
+    "vi": "Đá Sứ"
+  },
+  "瓷蛋": {
+    "en": "Porcelain Egg",
+    "vi": "Trứng Sứ"
+  },
+  "瓷质小刀": {
+    "en": "Porcelain Knife",
+    "vi": "Dao Sứ"
+  },
+  "生命": {
+    "en": "Health",
+    "vi": "Máu"
+  },
+  "生命之源": {
+    "en": "Source of Life",
+    "vi": "Nguồn Sống"
+  },
+  "生命大于50%时提供的攻击力翻倍，生命小于50%时提供的吸血效果翻倍": {
+    "en": "Doubles the Attack this item grants above 50% Health and doubles its Lifesteal below 50% Health.",
+    "vi": "Khi máu trên 50%, nhân đôi Sát Thương do trang bị này cung cấp. Khi máu dưới 50%, nhân đôi Hút Máu do trang bị này cung cấp."
+  },
+  "生成一行火焰，每块造成1800伤害。": {
+    "en": "Creates a row of flames that deals 1800 damage per tile.",
+    "vi": "Tạo một hàng lửa, gây 1800 sát thương mỗi ô."
+  },
+  "生生不息": {
+    "en": "Cycle of Life",
+    "vi": "Sức Sống Bất Tận"
+  },
+  "用       时：": {
+    "en": "Time Taken:",
+    "vi": "Thời Gian:"
+  },
+  "电击疗法": {
+    "en": "Shock Therapy",
+    "vi": "Liệu Pháp Sốc Điện"
+  },
+  "电吹风": {
+    "en": "Hair Dryer",
+    "vi": "Máy Sấy Tóc"
+  },
+  "白色平滑石头": {
+    "en": "Smooth White Stone",
+    "vi": "Đá Trắng Nhẵn"
+  },
+  "白银门票": {
+    "en": "Silver Ticket",
+    "vi": "Vé Bạc"
+  },
+  "百步穿杨": {
+    "en": "Sharpshooter",
+    "vi": "Thiện Xạ"
+  },
+  "目标完成": {
+    "en": "Objective Complete",
+    "vi": "Hoàn Thành Mục Tiêu"
+  },
+  "短兵相接": {
+    "en": "Close Quarters",
+    "vi": "Cận Chiến"
+  },
+  "石英十字架": {
+    "en": "Quartz Cross",
+    "vi": "Thánh Giá Thạch Anh"
+  },
+  "破片塑料蛋": {
+    "en": "Shattered Plastic Egg",
+    "vi": "Trứng Nhựa Vỡ"
+  },
+  "确定": {
+    "en": "Confirm",
+    "vi": "Xác Nhận"
+  },
+  "确定\n": {
+    "en": "Confirm\n",
+    "vi": "Xác Nhận\n"
+  },
+  "磁力菇": {
+    "en": "Magnet-shroom",
+    "vi": "Nấm Nam Châm"
+  },
+  "神兵天降": {
+    "en": "Reinforcements from Above",
+    "vi": "Viện Binh Từ Trời"
+  },
+  "神器": {
+    "en": "Artifact",
+    "vi": "Tạo Tác"
+  },
+  "神器手套": {
+    "en": "Artifact Gloves",
+    "vi": "Găng Tạo Tác"
+  },
+  "神器锻造": {
+    "en": "Forge Artifact",
+    "vi": "Rèn Tạo Tác"
+  },
+  "神圣的奖杯，或许会在以后的战斗中帮助你。": {
+    "en": "A sacred trophy that may help you in future battles.",
+    "vi": "Chiếc cúp thiêng có thể giúp bạn trong những trận chiến sau."
+  },
+  "种植种类：{0}/{1}": {
+    "en": "Plant Types: {0}/{1}",
+    "vi": "Loại Cây: {0}/{1}"
+  },
+  "秒": {
+    "en": "sec",
+    "vi": "giây"
+  },
+  "程序/策划/美术": {
+    "en": "Programming / Design / Art",
+    "vi": "Lập Trình / Thiết Kế / Đồ Họa"
+  },
+  "策划": {
+    "en": "Game Design",
+    "vi": "Thiết Kế Game"
+  },
+  "粒子系统已启用并开始播放。": {
+    "en": "Particle system enabled and playing.",
+    "vi": "Hệ thống hạt đã bật và đang chạy."
+  },
+  "精准轰炸": {
+    "en": "Precision Bombing",
+    "vi": "Oanh Tạc Chính Xác"
+  },
+  "紫气东来": {
+    "en": "Auspicious Glow",
+    "vi": "Ánh Tím Cát Tường"
+  },
+  "纤维": {
+    "en": "Fiber",
+    "vi": "Sợi"
+  },
+  "纤维蛋": {
+    "en": "Fiber Egg",
+    "vi": "Trứng Bằng Sợi"
+  },
+  "纯黑巧": {
+    "en": "Pure Dark Chocolate",
+    "vi": "Sô Cô La Đen Nguyên Chất"
+  },
+  "纹章": {
+    "en": "Emblem",
+    "vi": "Ấn"
+  },
+  "经验": {
+    "en": "XP",
+    "vi": "Kinh Nghiệm"
+  },
+  "绿叶": {
+    "en": "Leaf",
+    "vi": "Lá Xanh"
+  },
+  "绿叶之冕": {
+    "en": "Leaf Crown",
+    "vi": "Vương Miện Lá Xanh"
+  },
+  "绿叶之徽": {
+    "en": "Leaf Badge",
+    "vi": "Huy Hiệu Lá Xanh"
+  },
+  "绿叶纹章": {
+    "en": "Leaf Emblem",
+    "vi": "Ấn Lá Xanh"
+  },
+  "绿叶羁绊达到等级8": {
+    "en": "Reach Synergy level 8 with Leaf.",
+    "vi": "Đạt cấp 8 với Tộc Hệ Lá Xanh."
+  },
+  "缺少必要装备，自动生产协程已停止！": {
+    "en": "Auto-production coroutine stopped because required equipment is missing!",
+    "vi": "Coroutine tự sản xuất đã dừng vì thiếu trang bị cần thiết!"
+  },
+  "羁绊": {
+    "en": "Synergy",
+    "vi": "Tộc Hệ"
+  },
+  "美术": {
+    "en": "Art",
+    "vi": "Đồ Họa"
+  },
+  "群攻": {
+    "en": "AoE",
+    "vi": "Diện Rộng"
+  },
+  "群攻之冕": {
+    "en": "AoE Crown",
+    "vi": "Vương Miện Diện Rộng"
+  },
+  "群攻之徽": {
+    "en": "AoE Badge",
+    "vi": "Huy Hiệu Diện Rộng"
+  },
+  "群攻纹章": {
+    "en": "AoE Emblem",
+    "vi": "Ấn Diện Rộng"
+  },
+  "群攻羁绊达到等级6": {
+    "en": "Reach Synergy level 6 with AoE.",
+    "vi": "Đạt cấp 6 với Tộc Hệ Diện Rộng."
+  },
+  "耀光": {
+    "en": "Radiance",
+    "vi": "Tỏa Sáng"
+  },
+  "肉盾": {
+    "en": "Tank",
+    "vi": "Đỡ Đòn"
+  },
+  "肉盾之徽": {
+    "en": "Tank Badge",
+    "vi": "Huy Hiệu Đỡ Đòn"
+  },
+  "肉盾纹章": {
+    "en": "Tank Emblem",
+    "vi": "Ấn Đỡ Đòn"
+  },
+  "肉盾羁绊达到等级6": {
+    "en": "Reach Synergy level 6 with Tank.",
+    "vi": "Đạt cấp 6 với Tộc Hệ Đỡ Đòn."
+  },
+  "肥料": {
+    "en": "Fertilizer",
+    "vi": "Phân Bón"
+  },
+  "胆小菇": {
+    "en": "Scaredy-shroom",
+    "vi": "Nấm Nhát Gan"
+  },
+  "能顶四袋撒了。。。": {
+    "en": "That's like spreading four whole bags...",
+    "vi": "Thế này bằng rải cả bốn bao rồi..."
+  },
+  "自动刷新 ": {
+    "en": "Auto Refresh ",
+    "vi": "Tự Làm Mới "
+  },
+  "自动转换路径为 Resources 路径: ": {
+    "en": "Path automatically converted to a Resources path: ",
+    "vi": "Đã tự chuyển đường dẫn sang dạng Resources: "
+  },
+  "节外生枝": {
+    "en": "Out on a Limb",
+    "vi": "Cành Vươn Bất Ngờ"
+  },
+  "莴苣伞": {
+    "en": "Umbrella Leaf",
+    "vi": "Lá Dù"
+  },
+  "获一个强大的随机奖励:66阳光，70经验，40次免费刷新，3个望远镜，四个随机纹章。": {
+    "en": "Gain a powerful random reward: 66 Sun, 70 XP, 40 free refreshes, 3 Telescopes, or 4 random Emblems.",
+    "vi": "Nhận ngẫu nhiên một phần thưởng lớn: 66 Mặt Trời, 70 Kinh Nghiệm, 40 lượt làm mới miễn phí, 3 Kính Viễn Vọng hoặc 4 Ấn ngẫu nhiên."
+  },
+  "获得10经验": {
+    "en": "Gain 10 XP",
+    "vi": "Nhận 10 Kinh Nghiệm"
+  },
+  "获得10阳光": {
+    "en": "Gain 10 Sun",
+    "vi": "Nhận 10 Mặt Trời"
+  },
+  "获得10阳光,\n每回合额外获得1阳光。": {
+    "en": "Gain 10 Sun.\nGain 1 extra Sun each round.",
+    "vi": "Nhận 10 Mặt Trời.\nMỗi vòng nhận thêm 1 Mặt Trời."
+  },
+  "获得10阳光，一株向日葵": {
+    "en": "Gain 10 Sun and 1 Sunflower",
+    "vi": "Nhận 10 Mặt Trời và 1 Hoa Hướng Dương"
+  },
+  "获得11次免费刷新": {
+    "en": "Gain 11 free refreshes",
+    "vi": "Nhận 11 lượt làm mới miễn phí"
+  },
+  "获得12经验，且在购买经验时额外获得2经验。": {
+    "en": "Gain 12 XP. Gain 2 extra XP each time you buy XP.",
+    "vi": "Nhận 12 Kinh Nghiệm. Mỗi lần mua Kinh Nghiệm, nhận thêm 2 điểm."
+  },
+  "获得1个追踪纹章": {
+    "en": "Gain 1 Homing Emblem",
+    "vi": "Nhận 1 Ấn Truy Đuổi"
+  },
+  "获得1个金铲铲冠冕，以及20阳光。": {
+    "en": "Gain 1 Golden Spatula Crown and 20 Sun.",
+    "vi": "Nhận 1 Vương Miện Xẻng Vàng và 20 Mặt Trời."
+  },
+  "获得1个阳光之刃，并且使你的向日葵可以提升为2个双子向日葵。": {
+    "en": "Gain 1 Sunblade and unlock up to 2 Twin Sunflowers by upgrading your Sunflowers.",
+    "vi": "Nhận 1 Kiếm Mặt Trời và có thể nâng cấp Hoa Hướng Dương thành tối đa 2 Hoa Hướng Dương Đôi."
+  },
+  "获得2%生命的攻击力，对前方1.5格的僵尸造成200%攻击力的伤害.吞噬小型僵尸，每次咀嚼对其造成100%攻击力的伤害，咀嚼视为普通攻击。且无视防具。   主动：增加1.0攻速持续5s(不可叠加": {
+    "en": "Gains Attack equal to 2% of its Health and deals 200% Attack damage to zombies up to 1.5 tiles ahead. Devours small zombies. Each chew counts as a basic attack, deals 100% Attack damage, and ignores armor. Active: Gains 1.0 Attack Speed for 5s (doesn't stack).",
+    "vi": "Nhận thêm Sát Thương bằng 2% máu và gây sát thương bằng 200% Sát Thương lên zombie trong phạm vi 1,5 ô phía trước. Nuốt chửng zombie cỡ nhỏ. Mỗi lần nhai tính là một đòn đánh thường, gây sát thương bằng 100% Sát Thương và bỏ qua giáp. Kích hoạt: Tăng 1,0 Tốc Độ Đánh trong 5 giây (không cộng dồn)."
+  },
+  "获得2%生命的攻击力，对前方1.5格的僵尸造成200%攻击力的伤害.吞噬小型僵尸，每次咀嚼对其造成100%攻击力的伤害，咀嚼视为普通攻击。且无视防具。 主动:吸引并吞下至多10个非免控僵尸": {
+    "en": "Gains Attack equal to 2% of its Health and deals 200% Attack damage to zombies up to 1.5 tiles ahead. Devours small zombies. Each chew counts as a basic attack, deals 100% Attack damage, and ignores armor. Active: Pulls in and swallows up to 10 zombies that aren't immune to crowd control.",
+    "vi": "Nhận thêm Sát Thương bằng 2% máu và gây sát thương bằng 200% Sát Thương lên zombie trong phạm vi 1,5 ô phía trước. Nuốt chửng zombie cỡ nhỏ. Mỗi lần nhai tính là một đòn đánh thường, gây sát thương bằng 100% Sát Thương và bỏ qua giáp. Kích hoạt: Hút về và nuốt tối đa 10 zombie không miễn nhiễm khống chế."
+  },
+  "获得20阳光，并且使你的向日葵可以提升为五个双子向日葵。": {
+    "en": "Gain 20 Sun and unlock up to 5 Twin Sunflowers by upgrading your Sunflowers.",
+    "vi": "Nhận 20 Mặt Trời và có thể nâng cấp Hoa Hướng Dương thành tối đa 5 Hoa Hướng Dương Đôi."
+  },
+  "获得2个芦苇草之助，并且提升其连锁上限为7。": {
+    "en": "Gain 2 Reed Aids and raise their chain limit to 7.",
+    "vi": "Nhận 2 Cỏ Sậy Trợ Chiến và tăng giới hạn lan truyền lên 7 mục tiêu."
+  },
+  "获得2个追踪纹章": {
+    "en": "Gain 2 Homing Emblems",
+    "vi": "Nhận 2 Ấn Truy Đuổi"
+  },
+  "获得一个主角选择器，它可以使你的植物多携带一件装备。": {
+    "en": "Gain a Hero Selector, which lets a plant carry one extra item.",
+    "vi": "Nhận một Bộ Chọn Nhân Vật, cho phép một cây mang thêm một trang bị."
+  },
+  "获得一个大嘴花，一个巧克力，和一个除虫剂。": {
+    "en": "Gain a Chomper, a Chocolate, and a Pesticide.",
+    "vi": "Nhận 1 Hoa Ăn Thịt, 1 Sô Cô La và 1 Thuốc Trừ Sâu."
+  },
+  "获得一个射手纹章，一个仙人掌和一个巧克力": {
+    "en": "Gain a Marksman Emblem, a Cactus, and a Chocolate.",
+    "vi": "Nhận 1 Ấn Xạ Thủ, 1 Xương Rồng và 1 Sô Cô La."
+  },
+  "获得一个射手纹章，和一个胆小菇": {
+    "en": "Gain a Marksman Emblem and a Scaredy-shroom.",
+    "vi": "Nhận 1 Ấn Xạ Thủ và 1 Nấm Nhát Gan."
+  },
+  "获得一个尖刺纹章，一个仙人掌，一个除虫剂": {
+    "en": "Gain a Spike Emblem, a Cactus, and a Pesticide.",
+    "vi": "Nhận 1 Ấn Gai Nhọn, 1 Xương Rồng và 1 Thuốc Trừ Sâu."
+  },
+  "获得一个尖刺纹章，一个地刺": {
+    "en": "Gain a Spike Emblem and a Spikeweed.",
+    "vi": "Nhận 1 Ấn Gai Nhọn và 1 Cỏ Gai."
+  },
+  "获得一个投手纹章，一个玉米投手": {
+    "en": "Gain a Lobber Emblem and a Kernel-pult.",
+    "vi": "Nhận 1 Ấn Pháo Thủ và 1 Ngô Phóng."
+  },
+  "获得一个投手纹章，一个西瓜投手和一个巧克力": {
+    "en": "Gain a Lobber Emblem, a Melon-pult, and a Chocolate.",
+    "vi": "Nhận 1 Ấn Pháo Thủ, 1 Dưa Hấu Phóng và 1 Sô Cô La."
+  },
+  "获得一个格斗纹章和一个地刺": {
+    "en": "Gain a Brawler Emblem and a Spikeweed.",
+    "vi": "Nhận 1 Ấn Đấu Sĩ và 1 Cỏ Gai."
+  },
+  "获得一个格斗纹章，一个地刺和一个吸血鬼的牙": {
+    "en": "Gain a Brawler Emblem, a Spikeweed, and a Vampire Fang.",
+    "vi": "Nhận 1 Ấn Đấu Sĩ, 1 Cỏ Gai và 1 Nanh Ma Cà Rồng."
+  },
+  "获得一个模仿者,8回合后再获得一个。": {
+    "en": "Gain an Imitater. Gain another after 8 rounds.",
+    "vi": "Nhận 1 Cây Mô Phỏng. Sau 8 vòng, nhận thêm 1 cây."
+  },
+  "获得一个模仿者，和一个金铲铲冠冕": {
+    "en": "Gain an Imitater and a Golden Spatula Crown.",
+    "vi": "Nhận 1 Cây Mô Phỏng và 1 Vương Miện Xẻng Vàng."
+  },
+  "获得一个绿叶纹章": {
+    "en": "Gain a Leaf Emblem.",
+    "vi": "Nhận 1 Ấn Lá Xanh."
+  },
+  "获得一个绿叶纹章，一个三叶草，一个巧克力": {
+    "en": "Gain a Leaf Emblem, a Blover, and a Chocolate.",
+    "vi": "Nhận 1 Ấn Lá Xanh, 1 Cỏ Ba Lá và 1 Sô Cô La."
+  },
+  "获得一个群攻纹章和一个西瓜投手\n": {
+    "en": "Gain an AoE Emblem and a Melon-pult.\n",
+    "vi": "Nhận 1 Ấn Diện Rộng và 1 Dưa Hấu Phóng.\n"
+  },
+  "获得一个群攻纹章，一个西瓜投手，和一个唱片机": {
+    "en": "Gain an AoE Emblem, a Melon-pult, and a Record Player.",
+    "vi": "Nhận 1 Ấn Diện Rộng, 1 Dưa Hấu Phóng và 1 Máy Hát Đĩa."
+  },
+  "获得一个肉盾纹章，一个大蒜": {
+    "en": "Gain a Tank Emblem and a Garlic.",
+    "vi": "Nhận 1 Ấn Đỡ Đòn và 1 Tỏi."
+  },
+  "获得一个肉盾纹章，一个大蒜和一个肥料": {
+    "en": "Gain a Tank Emblem, a Garlic, and a Fertilizer.",
+    "vi": "Nhận 1 Ấn Đỡ Đòn, 1 Tỏi và 1 Phân Bón."
+  },
+  "获得一个菌王纹章和一个胆小菇\n": {
+    "en": "Gain a Shroom Emblem and a Scaredy-shroom.\n",
+    "vi": "Nhận 1 Ấn Vua Nấm và 1 Nấm Nhát Gan.\n"
+  },
+  "获得一个菌王纹章，一个磁力菇和一个巧克力": {
+    "en": "Gain a Shroom Emblem, a Magnet-shroom, and a Chocolate.",
+    "vi": "Nhận 1 Ấn Vua Nấm, 1 Nấm Nam Châm và 1 Sô Cô La."
+  },
+  "获得一个金光纹章和一个玉米投手": {
+    "en": "Gain a Golden Emblem and a Kernel-pult.",
+    "vi": "Nhận 1 Ấn Ánh Kim và 1 Ngô Phóng."
+  },
+  "获得一个金光纹章，一个火灯花，和一个水壶": {
+    "en": "Gain a Golden Emblem, a Fire Plantern, and a Watering Can.",
+    "vi": "Nhận 1 Ấn Ánh Kim, 1 Hoa Đèn Lồng Lửa và 1 Bình Tưới."
+  },
+  "获得一个随机的纹章": {
+    "en": "Gain a random Emblem.",
+    "vi": "Nhận 1 Ấn ngẫu nhiên."
+  },
+  "获得一件随机的神器": {
+    "en": "Gain a random Artifact.",
+    "vi": "Nhận 1 Tạo Tác ngẫu nhiên."
+  },
+  "获得一张随机的四费卡": {
+    "en": "Gain a random 4-Cost card.",
+    "vi": "Nhận 1 thẻ Giá 4 ngẫu nhiên."
+  },
+  "获得一株随机1费植物，之后每波获得一张该植物。": {
+    "en": "Gain a random 1-Cost plant, then gain a copy of it each wave.",
+    "vi": "Nhận 1 cây Giá 1 ngẫu nhiên, sau đó nhận thêm 1 thẻ của cây đó mỗi đợt."
+  },
+  "获得一株随机2费植物，之后每波获得一张该植物。": {
+    "en": "Gain a random 2-Cost plant, then gain a copy of it each wave.",
+    "vi": "Nhận 1 cây Giá 2 ngẫu nhiên, sau đó nhận thêm 1 thẻ của cây đó mỗi đợt."
+  },
+  "获得两个光明升级，获得两个随机的散件。": {
+    "en": "Gain 2 Radiant Upgrades and 2 random components.",
+    "vi": "Nhận 2 Nâng Cấp Ánh Sáng và 2 trang bị thành phần ngẫu nhiên."
+  },
+  "获得两个模仿者": {
+    "en": "Gain 2 Imitaters.",
+    "vi": "Nhận 2 Cây Mô Phỏng."
+  },
+  "获得两个随机的光明装备": {
+    "en": "Gain 2 random Radiant items.",
+    "vi": "Nhận 2 trang bị Ánh Sáng ngẫu nhiên."
+  },
+  "获得两个随机的装备": {
+    "en": "Gain 2 random items.",
+    "vi": "Nhận 2 trang bị ngẫu nhiên."
+  },
+  "获得五张1费卡，三张2费卡，或两张3费卡": {
+    "en": "Gain five 1-Cost cards, three 2-Cost cards, or two 3-Cost cards.",
+    "vi": "Nhận 5 thẻ Giá 1, 3 thẻ Giá 2 hoặc 2 thẻ Giá 3."
+  },
+  "获得所有的1费卡各2张": {
+    "en": "Gain 2 copies of every 1-Cost card.",
+    "vi": "Nhận 2 bản sao của mỗi thẻ Giá 1."
+  },
+  "获得每秒生命恢复效果\nlv2:1%\nlv3:2.5%\nlv4:4%": {
+    "en": "Regenerates Health every second.\nLv. 2: 1%\nLv. 3: 2.5%\nLv. 4: 4%",
+    "vi": "Hồi máu mỗi giây.\nCấp 2: 1%\nCấp 3: 2,5%\nCấp 4: 4%"
+  },
+  "菌王": {
+    "en": "Shroom",
+    "vi": "Vua Nấm"
+  },
+  "菌王之冕": {
+    "en": "Shroom Crown",
+    "vi": "Vương Miện Vua Nấm"
+  },
+  "菌王之徽": {
+    "en": "Shroom Badge",
+    "vi": "Huy Hiệu Vua Nấm"
+  },
+  "菌王信物": {
+    "en": "Shroom Token",
+    "vi": "Tín Vật Vua Nấm"
+  },
+  "菌王植物会获得攻击速度，召唤菌王，并获得一件只能装备到菌王植物上的装备(菌王信物)，携带该装备的植物攻击一定次数会使菌王辅助攻击\nlv3:20%，魅惑菇：魅惑各行第一个僵尸，40次攻击\nlv4:30%，寒冰菇：全屏40伤害，且冻结所有僵尸，80攻击\nlv6:毁灭菇：50%，全屏1800点伤害，120次攻击\nlv8:70%，额外获得一件菌王信物": {
+    "en": "Shroom plants gain Attack Speed and summon the Shroom King. You also get a Shroom Token that only Shroom plants can equip. After the wearer attacks a set number of times, the Shroom King assists.\nLv. 3: 20% Attack Speed. Hypno-shroom charms the first zombie in each lane after 40 attacks.\nLv. 4: 30% Attack Speed. Ice-shroom deals 40 damage across the screen and freezes all zombies after 80 attacks.\nLv. 6: 50% Attack Speed. Doom-shroom deals 1800 damage across the screen after 120 attacks.\nLv. 8: 70% Attack Speed. Gain an extra Shroom Token.",
+    "vi": "Các cây thuộc hệ Vua Nấm được tăng Tốc Độ Đánh và triệu hồi Vua Nấm. Bạn cũng nhận 1 Tín Vật Vua Nấm, chỉ cây thuộc hệ này mới trang bị được. Khi cây mang Tín Vật đánh đủ số lần, Vua Nấm sẽ hỗ trợ tấn công.\nCấp 3: Tăng 20% Tốc Độ Đánh. Sau 40 đòn đánh, Nấm Thôi Miên mê hoặc zombie đầu tiên ở mỗi hàng.\nCấp 4: Tăng 30% Tốc Độ Đánh. Sau 80 đòn đánh, Nấm Băng gây 40 sát thương toàn màn hình và đóng băng mọi zombie.\nCấp 6: Tăng 50% Tốc Độ Đánh. Sau 120 đòn đánh, Nấm Hủy Diệt gây 1800 sát thương toàn màn hình.\nCấp 8: Tăng 70% Tốc Độ Đánh và nhận thêm 1 Tín Vật Vua Nấm."
+  },
+  "菌王纹章": {
+    "en": "Shroom Emblem",
+    "vi": "Ấn Vua Nấm"
+  },
+  "菌王羁绊达到等级8": {
+    "en": "Reach Synergy level 8 with Shroom.",
+    "vi": "Đạt cấp 8 với Tộc Hệ Vua Nấm."
+  },
+  "菜单": {
+    "en": "Menu",
+    "vi": "Menu"
+  },
+  "蓝石项链": {
+    "en": "Blue Stone Necklace",
+    "vi": "Dây Chuyền Đá Xanh"
+  },
+  "蛋壳": {
+    "en": "Eggshell",
+    "vi": "Vỏ Trứng"
+  },
+  "被动：仙人掌攻速上限固定为1，每2%额外攻速转换为1攻击力。每1.5s发射100%攻击力的尖刺。 主动：向最远的三个目标发射150%攻击力的高速飞行无限穿透尖刺。目标不足则攻击当前僵尸。": {
+    "en": "Passive: Cactus has a fixed Attack Speed cap of 1. Every 2% bonus Attack Speed converts to 1 Attack. Fires a spike for 100% Attack every 1.5s. Active: Fires fast, infinitely piercing spikes for 150% Attack at the 3 farthest targets. If there aren't enough targets, it fires at the current zombie.",
+    "vi": "Nội tại: Xương Rồng có giới hạn Tốc Độ Đánh cố định là 1. Cứ 2% Tốc Độ Đánh cộng thêm được chuyển thành 1 Sát Thương. Cứ 1,5 giây bắn một mũi gai gây sát thương bằng 100% Sát Thương. Kích hoạt: Bắn gai tốc độ cao, xuyên mục tiêu không giới hạn, vào 3 mục tiêu xa nhất, gây sát thương bằng 150% Sát Thương. Nếu thiếu mục tiêu thì bắn vào zombie đang nhắm."
+  },
+  "被动：仙人掌攻速上限固定为1，每2%额外攻速转换为1攻击力。每1.5s发射100%攻击力的尖刺。 主动：向最远的三个目标发射200%攻击力的高速飞行无限穿透尖刺。目标不足则攻击当前僵尸。": {
+    "en": "Passive: Cactus has a fixed Attack Speed cap of 1. Every 2% bonus Attack Speed converts to 1 Attack. Fires a spike for 100% Attack every 1.5s. Active: Fires fast, infinitely piercing spikes for 200% Attack at the 3 farthest targets. If there aren't enough targets, it fires at the current zombie.",
+    "vi": "Nội tại: Xương Rồng có giới hạn Tốc Độ Đánh cố định là 1. Cứ 2% Tốc Độ Đánh cộng thêm được chuyển thành 1 Sát Thương. Cứ 1,5 giây bắn một mũi gai gây sát thương bằng 100% Sát Thương. Kích hoạt: Bắn gai tốc độ cao, xuyên mục tiêu không giới hạn, vào 3 mục tiêu xa nhất, gây sát thương bằng 200% Sát Thương. Nếu thiếu mục tiêu thì bắn vào zombie đang nhắm."
+  },
+  "被动：仙人掌攻速上限固定为1，每2%额外攻速转换为1攻击力。每1.5s发射100%攻击力的尖刺。 主动：向最远的三个目标发射400%攻击力的高速飞行无限穿透尖刺。目标不足则攻击当前僵尸。": {
+    "en": "Passive: Cactus has a fixed Attack Speed cap of 1. Every 2% bonus Attack Speed converts to 1 Attack. Fires a spike for 100% Attack every 1.5s. Active: Fires fast, infinitely piercing spikes for 400% Attack at the 3 farthest targets. If there aren't enough targets, it fires at the current zombie.",
+    "vi": "Nội tại: Xương Rồng có giới hạn Tốc Độ Đánh cố định là 1. Cứ 2% Tốc Độ Đánh cộng thêm được chuyển thành 1 Sát Thương. Cứ 1,5 giây bắn một mũi gai gây sát thương bằng 100% Sát Thương. Kích hoạt: Bắn gai tốc độ cao, xuyên mục tiêu không giới hạn, vào 3 mục tiêu xa nhất, gây sát thương bằng 400% Sát Thương. Nếu thiếu mục tiêu thì bắn vào zombie đang nhắm."
+  },
+  "装备合成表\n": {
+    "en": "Item Recipes\n",
+    "vi": "Công Thức Ghép Đồ\n"
+  },
+  "装备库": {
+    "en": "Item Library",
+    "vi": "Kho Trang Bị"
+  },
+  "装备植物加入共生阵营": {
+    "en": "The equipped plant gains Symbiosis.",
+    "vi": "Cây mang trang bị này thuộc hệ Cộng Sinh."
+  },
+  "装备植物加入射手阵营": {
+    "en": "The equipped plant gains Marksman.",
+    "vi": "Cây mang trang bị này thuộc hệ Xạ Thủ."
+  },
+  "装备植物加入尖刺阵营": {
+    "en": "The equipped plant gains Spike.",
+    "vi": "Cây mang trang bị này thuộc hệ Gai Nhọn."
+  },
+  "装备植物加入投手阵营": {
+    "en": "The equipped plant gains Lobber.",
+    "vi": "Cây mang trang bị này thuộc hệ Pháo Thủ."
+  },
+  "装备植物加入格斗阵营": {
+    "en": "The equipped plant gains Brawler.",
+    "vi": "Cây mang trang bị này thuộc hệ Đấu Sĩ."
+  },
+  "装备植物加入绿叶阵营": {
+    "en": "The equipped plant gains Leaf.",
+    "vi": "Cây mang trang bị này thuộc hệ Lá Xanh."
+  },
+  "装备植物加入群攻阵营": {
+    "en": "The equipped plant gains AoE.",
+    "vi": "Cây mang trang bị này thuộc hệ Diện Rộng."
+  },
+  "装备植物加入肉盾阵营": {
+    "en": "The equipped plant gains Tank.",
+    "vi": "Cây mang trang bị này thuộc hệ Đỡ Đòn."
+  },
+  "装备植物加入菌王阵营": {
+    "en": "The equipped plant gains Shroom.",
+    "vi": "Cây mang trang bị này thuộc hệ Vua Nấm."
+  },
+  "装备植物加入追踪阵营": {
+    "en": "The equipped plant gains Homing.",
+    "vi": "Cây mang trang bị này thuộc hệ Truy Đuổi."
+  },
+  "装备植物加入金光阵营": {
+    "en": "The equipped plant gains Golden.",
+    "vi": "Cây mang trang bị này thuộc hệ Ánh Kim."
+  },
+  "装备植物加入韧皮阵营": {
+    "en": "The equipped plant gains Bark.",
+    "vi": "Cây mang trang bị này thuộc hệ Vỏ Cứng."
+  },
+  "装备纹章自己合成，合成表见图鉴装备旁": {
+    "en": "Craft Emblems using the recipes next to the Items section of the Almanac.",
+    "vi": "Tự ghép Ấn theo bảng công thức cạnh mục Trang Bị trong Cẩm Nang."
+  },
+  "装备锻造": {
+    "en": "Forge Items",
+    "vi": "Rèn Trang Bị"
+  },
+  "西瓜投手": {
+    "en": "Melon-pult",
+    "vi": "Dưa Hấu Phóng"
+  },
+  "要重新开始游戏吗？": {
+    "en": "Restart the game?",
+    "vi": "Chơi lại từ đầu?"
+  },
+  "覆盖打击": {
+    "en": "Saturation Fire",
+    "vi": "Hỏa Lực Phủ Đầu"
+  },
+  "触发回合事件": {
+    "en": "Triggering round event.",
+    "vi": "Đang kích hoạt sự kiện vòng đấu."
+  },
+  "订阅 OnWaveStart 事件.": {
+    "en": "Subscribing to the OnWaveStart event.",
+    "vi": "Đang đăng ký sự kiện OnWaveStart."
+  },
+  "训练营": {
+    "en": "Training Camp",
+    "vi": "Trại Huấn Luyện"
+  },
+  "该物体没有父物体，无法设置父物体标签。": {
+    "en": "This object has no parent. Can't set the parent object's tag.",
+    "vi": "Đối tượng này không có đối tượng cha nên không thể đặt tag cho đối tượng cha."
+  },
+  "详情": {
+    "en": "Details",
+    "vi": "Chi Tiết"
+  },
+  "请分配预设！": {
+    "en": "Please assign a preset!",
+    "vi": "Hãy gán một cấu hình có sẵn!"
+  },
+  "谋长截短": {
+    "en": "Play to Your Strengths",
+    "vi": "Phát Huy Sở Trường"
+  },
+  "豌豆射手": {
+    "en": "Peashooter",
+    "vi": "Đậu Bắn Tỉa"
+  },
+  "距离越远，伤害越高\nlv2:每格5%\nlv4:每格10%\nlv6:每格15%\nlv8:每格30%": {
+    "en": "Damage increases with distance.\nLv. 2: 5% per tile\nLv. 4: 10% per tile\nLv. 6: 15% per tile\nLv. 8: 30% per tile",
+    "vi": "Mục tiêu càng xa, sát thương càng cao.\nCấp 2: 5% mỗi ô\nCấp 4: 10% mỗi ô\nCấp 6: 15% mỗi ô\nCấp 8: 30% mỗi ô"
+  },
+  "路灯花": {
+    "en": "Plantern",
+    "vi": "Hoa Đèn Lồng"
+  },
+  "较强的近战能力\n增加攻击力和吸血\nlv2:20和15%\nlv4:40和25%\nlv6:80和50%": {
+    "en": "Excels in close combat. Gains Attack and Lifesteal.\nLv. 2: 20 Attack and 15% Lifesteal\nLv. 4: 40 Attack and 25% Lifesteal\nLv. 6: 80 Attack and 50% Lifesteal",
+    "vi": "Mạnh khi cận chiến. Được tăng Sát Thương và Hút Máu.\nCấp 2: 20 Sát Thương và 15% Hút Máu\nCấp 4: 40 Sát Thương và 25% Hút Máu\nCấp 6: 80 Sát Thương và 50% Hút Máu"
+  },
+  "运行时替换完成！": {
+    "en": "Runtime replacement complete!",
+    "vi": "Đã thay thế thành công khi đang chạy!"
+  },
+  "返回主菜单": {
+    "en": "Back to Main Menu",
+    "vi": "Về Menu Chính"
+  },
+  "返回游戏": {
+    "en": "Resume Game",
+    "vi": "Chơi Tiếp"
+  },
+  "返回索引": {
+    "en": "Back to Index",
+    "vi": "Về Mục Lục"
+  },
+  "追踪": {
+    "en": "Homing",
+    "vi": "Truy Đuổi"
+  },
+  "追踪之冕": {
+    "en": "Homing Crown",
+    "vi": "Vương Miện Truy Đuổi"
+  },
+  "追踪之徽": {
+    "en": "Homing Badge",
+    "vi": "Huy Hiệu Truy Đuổi"
+  },
+  "追踪纹章": {
+    "en": "Homing Emblem",
+    "vi": "Ấn Truy Đuổi"
+  },
+  "追踪羁绊达到等级4": {
+    "en": "Reach Synergy level 4 with Homing.",
+    "vi": "Đạt cấp 4 với Tộc Hệ Truy Đuổi."
+  },
+  "退出": {
+    "en": "Exit",
+    "vi": "Thoát"
+  },
+  "退出游戏": {
+    "en": "Quit Game",
+    "vi": "Thoát Game"
+  },
+  "退出游戏？": {
+    "en": "Quit the game?",
+    "vi": "Thoát game?"
+  },
+  "选择一个强化": {
+    "en": "Choose an Augment",
+    "vi": "Chọn Lõi Công Nghệ"
+  },
+  "选择一种效果开始游戏": {
+    "en": "Choose an effect to start the game.",
+    "vi": "Chọn một hiệu ứng để bắt đầu chơi."
+  },
+  "选择了位置 {0}，播放动画 {1}": {
+    "en": "Selected position {0}. Playing animation {1}.",
+    "vi": "Đã chọn vị trí {0}. Đang phát hoạt ảnh {1}."
+  },
+  "通关次数已重置为0": {
+    "en": "Game clears reset to 0.",
+    "vi": "Đã đặt lại số lần phá đảo về 0."
+  },
+  "通关次数：": {
+    "en": "Game Clears:",
+    "vi": "Số Lần Phá Đảo:"
+  },
+  "释放技能后获得40%攻速持续5s": {
+    "en": "Gain 40% Attack Speed for 5s after casting an ability.",
+    "vi": "Tăng 40% Tốc Độ Đánh trong 5 giây sau khi dùng kỹ năng."
+  },
+  "释放技能后获得80%攻速持续5s": {
+    "en": "Gain 80% Attack Speed for 5s after casting an ability.",
+    "vi": "Tăng 80% Tốc Độ Đánh trong 5 giây sau khi dùng kỹ năng."
+  },
+  "重新开始": {
+    "en": "Restart",
+    "vi": "Chơi Lại"
+  },
+  "金光": {
+    "en": "Golden",
+    "vi": "Ánh Kim"
+  },
+  "金光之冕": {
+    "en": "Golden Crown",
+    "vi": "Vương Miện Ánh Kim"
+  },
+  "金光之徽": {
+    "en": "Golden Badge",
+    "vi": "Huy Hiệu Ánh Kim"
+  },
+  "金光植物获得攻击力，且每击杀1僵尸获得1金光，到达指定层数可以获得奖励，且每次获得奖励还会为金光植物增加攻击力。\nlv2：1*金光底数，5攻击力+1*\nlv4：2*金光底数，10攻击力+2*\nlv6：4*金光底数，15攻击力+4*\nlv8：10*金光底数，30攻击力+10*。并且有神秘大奖哦": {
+    "en": "Golden plants gain Attack and earn 1 Golden stack per zombie they kill. Reaching certain stack counts grants rewards. Each reward also gives Golden plants more Attack.\nLv. 2: 1× the Golden base value, 5 Attack + 1 per reward\nLv. 4: 2× the Golden base value, 10 Attack + 2 per reward\nLv. 6: 4× the Golden base value, 15 Attack + 4 per reward\nLv. 8: 10× the Golden base value, 30 Attack + 10 per reward, plus a mystery grand prize!",
+    "vi": "Cây thuộc hệ Ánh Kim được tăng Sát Thương và nhận 1 cộng dồn Ánh Kim mỗi khi hạ một zombie. Đạt các mốc cộng dồn để nhận thưởng. Mỗi lần nhận thưởng, cây Ánh Kim được tăng thêm Sát Thương.\nCấp 2: 1× giá trị cơ bản của Ánh Kim, 5 Sát Thương + 1 mỗi lần nhận thưởng\nCấp 4: 2× giá trị cơ bản của Ánh Kim, 10 Sát Thương + 2 mỗi lần nhận thưởng\nCấp 6: 4× giá trị cơ bản của Ánh Kim, 15 Sát Thương + 4 mỗi lần nhận thưởng\nCấp 8: 10× giá trị cơ bản của Ánh Kim, 30 Sát Thương + 10 mỗi lần nhận thưởng, kèm một phần thưởng lớn bí ẩn!"
+  },
+  "金光纹章": {
+    "en": "Golden Emblem",
+    "vi": "Ấn Ánh Kim"
+  },
+  "金光羁绊达到等级8": {
+    "en": "Reach Synergy level 8 with Golden.",
+    "vi": "Đạt cấp 8 với Tộc Hệ Ánh Kim."
+  },
+  "金光闪闪": {
+    "en": "All That Glitters",
+    "vi": "Vàng Lấp Lánh"
+  },
+  "金制奖杯": {
+    "en": "Gold Trophy",
+    "vi": "Cúp Vàng"
+  },
+  "金厨锅": {
+    "en": "Golden Frying Pan",
+    "vi": "Chảo Vàng"
+  },
+  "金盏花": {
+    "en": "Marigold",
+    "vi": "Hoa Cúc Vàng"
+  },
+  "金钱": {
+    "en": "Gold",
+    "vi": "Tiền Tài"
+  },
+  "金铲子": {
+    "en": "Golden Spatula",
+    "vi": "Xẻng Vàng"
+  },
+  "金铲铲冠冕": {
+    "en": "Golden Spatula Crown",
+    "vi": "Vương Miện Xẻng Vàng"
+  },
+  "金锅铲冠冕": {
+    "en": "Pan-Spatula Crown",
+    "vi": "Vương Miện Chảo-Xẻng Vàng"
+  },
+  "金锅锅冠冕": {
+    "en": "Golden Frying Pan Crown",
+    "vi": "Vương Miện Chảo Vàng"
+  },
+  "铁桶": {
+    "en": "Iron Bucket",
+    "vi": "Xô Sắt"
+  },
+  "银汤匙": {
+    "en": "Silver Spoon",
+    "vi": "Thìa Bạc"
+  },
+  "锁": {
+    "en": "Lock",
+    "vi": "Khóa"
+  },
+  "锤子": {
+    "en": "Hammer",
+    "vi": "Búa"
+  },
+  "闪电芦苇": {
+    "en": "Lightning Reed",
+    "vi": "Sậy Sét"
+  },
+  "闪若光麟": {
+    "en": "Glittering Scales",
+    "vi": "Vảy Sáng Lấp Lánh"
+  },
+  "阳光+1000": {
+    "en": "Sun +1000",
+    "vi": "Mặt Trời +1000"
+  },
+  "阳光之刃": {
+    "en": "Sunblade",
+    "vi": "Kiếm Mặt Trời"
+  },
+  "阳光数量：": {
+    "en": "Sun:",
+    "vi": "Mặt Trời:"
+  },
+  "阳光菇": {
+    "en": "Sun-shroom",
+    "vi": "Nấm Mặt Trời"
+  },
+  "阵       容：": {
+    "en": "Lineup:",
+    "vi": "Đội Hình:"
+  },
+  "阶段: ": {
+    "en": "Stage: ",
+    "vi": "Giai Đoạn: "
+  },
+  "阶段：0-0": {
+    "en": "Stage: 0-0",
+    "vi": "Giai Đoạn: 0-0"
+  },
+  "阻挡僵尸": {
+    "en": "Block Zombies",
+    "vi": "Chặn Zombie"
+  },
+  "除虫剂": {
+    "en": "Pesticide",
+    "vi": "Thuốc Trừ Sâu"
+  },
+  "霰弹寒冰": {
+    "en": "Frost Shotgun",
+    "vi": "Đậu Băng Chùm"
+  },
+  "韧皮": {
+    "en": "Bark",
+    "vi": "Vỏ Cứng"
+  },
+  "韧皮纹章": {
+    "en": "Bark Emblem",
+    "vi": "Ấn Vỏ Cứng"
+  },
+  "韧皮羁绊达到等级4": {
+    "en": "Reach Synergy level 4 with Bark.",
+    "vi": "Đạt cấp 4 với Tộc Hệ Vỏ Cứng."
+  },
+  "音乐": {
+    "en": "Music",
+    "vi": "Nhạc"
+  },
+  "音效": {
+    "en": "Sound Effects",
+    "vi": "Hiệu Ứng Âm Thanh"
+  },
+  "香蒲": {
+    "en": "Cattail",
+    "vi": "Cỏ Đuôi Mèo"
+  },
+  "高坚果": {
+    "en": "Tall-nut",
+    "vi": "Óc Chó Cao"
+  },
+  "高频射击": {
+    "en": "Rapid Fire",
+    "vi": "Bắn Liên Thanh"
+  },
+  "黄金门票": {
+    "en": "Golden Ticket",
+    "vi": "Vé Vàng"
+  },
+  "黑巧": {
+    "en": "Dark Chocolate",
+    "vi": "Sô Cô La Đen"
+  },
+  "🎉 抽卡获得一次免费刷新！": {
+    "en": "🎉 Drawing cards earned you a free refresh!",
+    "vi": "🎉 Bạn nhận được 1 lượt làm mới miễn phí khi rút thẻ!"
+  }
+}
