@@ -2,6 +2,16 @@
 
 All releases follow immutable `v<GameVersion>-B.<major>.<minor>` tagging (never overwriting prior APK assets).
 
+## `v1.3.7-B.1.1` — Unified Multi-Language APK (`CN + EN + VI` in 1 APK)
+
+- **Single Unified APK (`PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.1.apk`, `82,763,854` B / `78.93 MB`):**
+  - SHA-256: `ea89218b629bf8703e2b14a46bda1d1c4f71c8b4cd30dd985d13e13eef5466d2`
+  - Combines **Tiếng Việt**, **English**, and **简体中文 (CN-Raw)** into a single download (+4.99 MB over CN-Raw instead of 218 MB across 3 separate APKs) using pure-Java UnityFS v8 binary delta patching (`UDLT`) + Unity OBB mounting + 0-byte POSIX symlink for CN.
+  - Built-in dark-themed Language Picker on first launch + draggable translucent in-game corner pill (`VI` / `EN` / `中文`) to switch languages anytime with automatic process restart.
+  - Same package ID (`com.xzz.PlantsVsZombiesGoldenchess`), `versionCode=1`, and unified Release Keystore — save-safe `adb install -r` over `B.1.0`.
+  - Real-device verified on TECNO LG8n (Android 12): `VI ↔ EN ↔ CN` full round-trip, Almanac `global-metadata.dat` refresh, 0 crashes.
+- **Full Credits & Official Sources:** [`CREDITS.md`](CREDITS.md) — Original game by **古见xzz** (<https://space.bilibili.com/1440934753>), **对不起贱笑了**, **是怪哉吖**; *Plants vs. Zombies* © **EA / PopCap** (<https://www.ea.com/games/plants-vs-zombies>). Non-commercial fan localization.
+
 ## `v1.3.7-B.1.0` — Initial EN / VI / CN-Raw Release
 
 - **Upstream Base:** 植物大战僵尸金铲铲版 (*Plants vs. Zombies: Golden Spatula / Auto Chess*) `v1.3.7` by **古见xzz** (<https://space.bilibili.com/1440934753>), with **对不起贱笑了** & **是怪哉吖**.
