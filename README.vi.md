@@ -17,8 +17,8 @@ Tải về bản **Plants vs. Zombies: Xẻng Vàng / Cờ Tự Động** (`植�
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Phiên%20Bản-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Bản%20Build-B.1.5-8957e5?style=flat-square" alt="Release B.1.5"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.7"><img src="https://img.shields.io/badge/Phiên%20Bản-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.7"><img src="https://img.shields.io/badge/Bản%20Build-B.1.7-8957e5?style=flat-square" alt="Release B.1.7"/></a>
   <img src="https://img.shields.io/badge/Việt%20Hóa-806%20Chuỗi-d29922?style=flat-square" alt="806 Chuỗi"/>
   <img src="https://img.shields.io/badge/Ảnh%20Giao%20Diện-26%20Ảnh-1f6feb?style=flat-square" alt="26 Ảnh"/>
   <img src="https://img.shields.io/badge/Kiến%20Trúc-ARM64%20%2B%20ARMv7-6e7681?style=flat-square" alt="ARM64 + ARMv7"/>
@@ -29,19 +29,19 @@ Tải về bản **Plants vs. Zombies: Xẻng Vàng / Cờ Tự Động** (`植�
 ---
 
 <a id="downloads"></a>
-## Tải APK (`v1.3.7-B.1.5` · All-in-One `CN · EN · VI`)
+## Tải APK (`v1.3.7-B.1.7` · All-in-One `CN · EN · VI`)
 
-Chỉ **1 tệp APK `80.07 MiB` (`84.0 MB`)** tích hợp trọn bộ **Tiếng Việt**, **English** và **简体中文**. Vào **Cài Đặt (Options)** ngay trong game và bấm nút ngôn ngữ để đổi ngôn ngữ qua **popup 2 bước (Chọn -> Xác nhận / Hủy)**, bỏ hoàn toàn nút nổi trên màn hình và tự khởi động lại giữ nguyên dữ liệu save.
+Chỉ **1 tệp APK `80.07 MiB` (`84.0 MB`)** tích hợp trọn bộ **Tiếng Việt**, **English** và **简体中文**. Bản `B.1.7` sửa triệt để lỗi đặt cây & **Nấm Mặt Trời** (`ArgumentNullException: Icon cannot be null` ở hệ tộc `Ánh Kim`, `Đấu Sĩ`, `Truy Đuổi`, `Đỡ Đòn`, `Xạ Thủ`) và gọn chữ nút HUD (`KN`, `Xạ Thủ`). Vào **Cài Đặt (Options)** ngay trong game để đổi ngôn ngữ qua **popup 2 bước (Chọn -> Xác nhận / Hủy)** giữ nguyên dữ liệu save.
 
 | Phiên bản | Tên tệp APK | Dung lượng | Tải về |
 | :--- | :--- | :---: | :---: |
-| **All-in-One (`CN · EN · VI`)** · `B.1.5` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.5/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk) |
+| **All-in-One (`CN · EN · VI`)** · `B.1.7` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Tải APK All-in-One"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.7/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk) |
 
 ### Mã kiểm tra toàn vẹn (`SHA-256`)
 
 | Tệp APK | Kích thước (bytes) | Mã SHA-256 |
 | :--- | :---: | :--- |
-| `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `83,956,054` | `c0f1960df7e0ed0910b679c62edde98aeae5498726c7cf7a6a42946f1bf6256e` |
+| `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk` | `83,956,068` | `6b1e8cf39d513e63ad959c4460a6f071ef8b2dd7fbfa3cc0d9a90e20e8e5f6fa` |
 
 - **Chữ ký số phát hành (Cert SHA-256):** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---

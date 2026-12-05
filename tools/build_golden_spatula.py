@@ -84,7 +84,6 @@ ALLOW_MB_CLASSES = {
     "Text",
     "TextMeshProUGUI",
     "Item",
-    "Plantsx",
     "BondSs", "BondLy", "BondGSzi", "BondJgzi", "BondJw",
     "BondQg", "BondRd", "BondGdz", "BondTs", "BondJc",
     "BondBs", "BondRp", "BondZz", "BondYm",
@@ -93,8 +92,38 @@ ALLOW_MB_CLASSES = {
     "Dhtext",
 }
 
+# ZombieHealth.FadeOutRoutine compares these literals to serialized GameObject
+# names. Their localized labels remain available in the translation catalog.
+OBJECT_NAME_LITERALS = {"\u6a44\u6984\u5e3d", "\u94c1\u6876"}
+
 BODY_FONTS = {"AaErZhiYuan-2", "FZJZJW", "LiberationSans", "Roboto-Bold"}
 DISPLAY_FONTS = {"Super Funnel", "Anton", "Bangers", "Oswald-Bold"}
+
+# Legacy Text components in the bond HUD prefab and three battle scenes.
+HUD_BEST_FIT = {
+    ("sharedassets1.assets", 12011): 38,  # BondItemUI name
+    ("level1", 2638): 25, ("level3", 2832): 25, ("level4", 2969): 25,  # XP
+    ("level1", 2814): 28, ("level3", 3008): 28, ("level4", 3155): 28,  # Sell
+}
+ASCII_LOWER = str.maketrans("ABCDEFGHIJKLMNOPQRSTUVWXYZ", "abcdefghijklmnopqrstuvwxyz")
+
+
+def copy_release_apk(staged: Path, output: Path) -> None:
+    """Create the final file under output so Windows inherits its directory ACL."""
+    with staged.open("rb") as source:
+        destination = output.open("xb")
+        try:
+            with destination:
+                shutil.copyfileobj(source, destination, length=1024 * 1024)
+        except BaseException:
+            output.unlink(missing_ok=True)
+            raise
+
+
+def patch_hud_best_fit(raw: bytes, maximum: int) -> bytes:
+    # uGUI Text m_FontData: font size, style, best-fit flag, min size, max size.
+    assert struct.unpack_from("<iii", raw, 100) == (maximum, 0, 0)
+    return raw[:108] + struct.pack("<iii", 1, 14, maximum) + raw[120:]
 
 
 def sha256_file(path: Path) -> str:
@@ -118,7 +147,7 @@ def bump_build_guid(boot_bytes: bytes, guid: str) -> bytes:
     return text.encode("utf-8")
 
 
-def load_and_validate_translations(lang: str) -> dict[str, str]:
+def load_and_validate_translations(lang: str, *, save_snapshot: bool = True) -> dict[str, str]:
     """Load merged chunk_1..3_out.json + optional overrides_{lang}.json with strict validation."""
     catalog = json.loads((TRANS / "catalog.json").read_text(encoding="utf-8"))
     expected_ids = {row["id"]: row["zh"] for row in catalog}
@@ -182,8 +211,9 @@ def load_and_validate_translations(lang: str) -> dict[str, str]:
         raise ValueError(f"Translation validation failed with {len(errors)} errors")
 
     # Save master snapshot
-    master_out = {row["zh"]: {"en": row["en"], "vi": row["vi"]} for _, row in sorted(merged_rows.items())}
-    (TRANS / "translations_master.json").write_text(json.dumps(master_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    if save_snapshot:
+        master_out = {row["zh"]: {"en": row["en"], "vi": row["vi"]} for _, row in sorted(merged_rows.items())}
+        (TRANS / "translations_master.json").write_text(json.dumps(master_out, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"  [OK] Loaded & validated {len(tmap)} {lang.upper()} translations (0 errors, 0 leftover CJK).")
     return tmap
 
@@ -212,13 +242,10 @@ def patch_global_metadata(meta_bytes: bytes, tmap: dict[str, str]) -> tuple[byte
             continue
         raw = meta_bytes[data_off + idx : data_off + idx + length]
         new_raw = raw
-        try:
-            s = raw.decode("utf-8")
-            if s in tmap:
-                new_raw = tmap[s].encode("utf-8")
-                replaced_count += 1
-        except Exception:
-            pass
+        s = raw.decode("utf-8")
+        if s in tmap and s not in OBJECT_NAME_LITERALS:
+            new_raw = tmap[s].encode("utf-8")
+            replaced_count += 1
         new_idx = len(new_blob)
         new_blob.extend(new_raw)
         remap[key] = (len(new_raw), new_idx)
@@ -354,6 +381,48 @@ def splice_framed_strings(raw: bytes, tmap: dict[str, str]) -> tuple[bytes, int]
     return bytes(buf), len(edits)
 
 
+def read_unity_string(raw: bytes, offset: int) -> tuple[str, int]:
+    length, = struct.unpack_from("<i", raw, offset)
+    start = offset + 4
+    end = start + length
+    aligned_end = (end + 3) & ~3
+    if length < 0 or aligned_end > len(raw) or any(raw[end:aligned_end]):
+        raise ValueError(f"Invalid serialized string at offset {offset}")
+    return raw[start:end].decode("utf-8"), aligned_end
+
+
+def plant_fields(raw: bytes):
+    # Unity 1.3.7 Plantsx layout: 32-byte MonoBehaviour header, targetSprite
+    # PPtr, plantname (prefab key), xsname, gn, plantCode, plantIndex, bonds.
+    key, label_offset = read_unity_string(raw, 44)
+    label, desc_offset = read_unity_string(raw, label_offset)
+    desc, ids_offset = read_unity_string(raw, desc_offset)
+    code, index, bond_count = struct.unpack_from("<iii", raw, ids_offset)
+    offset = ids_offset + 12
+    bonds = []
+    for _ in range(bond_count):
+        bond, offset = read_unity_string(raw, offset)
+        bonds.append(bond)
+    return key, code, index, label, desc, bonds, label_offset, ids_offset, offset
+
+
+def patch_plant_text(raw: bytes, tmap: dict[str, str]) -> tuple[bytes, int]:
+    _, _, _, label, desc, bonds, start, ids, end = plant_fields(raw)
+    strings = [label, desc, *bonds]
+    translated = [tmap.get(value, value) for value in strings]
+    edits = sum(src != dst for src, dst in zip(strings, translated))
+    if not edits:
+        return raw, 0
+
+    def frame(value):
+        data = value.encode("utf-8")
+        return struct.pack("<i", len(data)) + data + bytes(-len(data) % 4)
+
+    label, desc, *bonds = translated
+    return (raw[:start] + frame(label) + frame(desc) + raw[ids:ids + 12]
+            + b"".join(map(frame, bonds)) + raw[end:]), edits
+
+
 def patch_bundle(bundle_bytes: bytes, lang: str, tmap: dict[str, str]) -> bytes:
     """Patch fonts, textures, ResourceManager aliases, and MonoBehaviour strings in data.unity3d."""
     env = UnityPy.load(bundle_bytes)
@@ -450,12 +519,18 @@ def patch_bundle(bundle_bytes: bytes, lang: str, tmap: dict[str, str]) -> bytes:
                 base_l = base.lower()
                 for zh, tr in tmap.items():
                     if zh.lower() == base_l:
-                        new_key = f"{prefix}/{tr.lower()}"
-                        pair = (new_key, pptr.get("m_FileID"), pptr.get("m_PathID"))
-                        if pair not in existing_pairs:
-                            additions.append([new_key, pptr])
-                            existing_pairs.add(pair)
-                            alias_count += 1
+                        names = [tr.lower()]
+                        if prefix == "icons":
+                            # Unity's native Resources lookup can fold ASCII without
+                            # folding accented capitals in a UTF-8 resource name.
+                            names.append(tr.translate(ASCII_LOWER))
+                        for name in names:
+                            new_key = f"{prefix}/{name}"
+                            pair = (new_key, pptr["m_FileID"], pptr["m_PathID"])
+                            if pair not in existing_pairs:
+                                additions.append([new_key, pptr])
+                                existing_pairs.add(pair)
+                                alias_count += 1
             if additions:
                 container.extend(additions)
                 tree["m_Container"] = container
@@ -487,18 +562,28 @@ def patch_bundle(bundle_bytes: bytes, lang: str, tmap: dict[str, str]) -> bytes:
     # 4. Splice allowlisted MonoBehaviour strings
     mb_objs = 0
     mb_slots = 0
+    hud_patched = set()
     for obj in env.objects:
         if obj.type.name == "MonoBehaviour":
             cls = resolve_script(obj)
-            if cls not in ALLOW_MB_CLASSES:
+            if cls != "Plantsx" and cls not in ALLOW_MB_CLASSES:
                 continue
             raw = obj.get_raw_data()
-            new_raw, n_edits = splice_framed_strings(raw, tmap)
-            if n_edits > 0:
+            if cls == "Plantsx":
+                new_raw, n_edits = patch_plant_text(raw, tmap)
+            else:
+                new_raw, n_edits = splice_framed_strings(raw, tmap)
+            key = (obj.assets_file.name, obj.path_id)
+            if key in HUD_BEST_FIT:
+                assert cls == "Text", key
+                new_raw = patch_hud_best_fit(new_raw, HUD_BEST_FIT[key])
+                hud_patched.add(key)
+            if new_raw != raw:
                 obj.set_raw_data(new_raw)
                 mb_objs += 1
                 mb_slots += n_edits
-    print(f"  [OK] Spliced {mb_slots} text slots across {mb_objs} MonoBehaviours.")
+    assert hud_patched == HUD_BEST_FIT.keys(), hud_patched
+    print(f"  [OK] Spliced {mb_slots} text slots across {mb_objs} MonoBehaviours and resized {len(hud_patched)} HUD labels.")
 
     # 5. Save bundle as LZ4 and verify reload!
     out_bytes = env.file.save(packer="lz4")
@@ -530,7 +615,7 @@ def sign_apk(unsigned_apk: Path, final_apk: Path) -> None:
     signed_files = list(tmp_dir.glob("*-aligned-signed.apk")) + list(tmp_dir.glob("*-signed.apk"))
     if not signed_files:
         raise RuntimeError(f"No signed APK produced in {tmp_dir}")
-    shutil.copy2(signed_files[0], final_apk)
+    copy_release_apk(signed_files[0], final_apk)
     shutil.rmtree(tmp_dir)
 
 
@@ -539,6 +624,8 @@ def build_variant(lang: str) -> Path:
     variant_tag = {"en": "EN", "vi": "VI", "cn": "CN-Raw"}[lang]
     final_name = f"PvZ-GoldenSpatula-{GAME_VERSION}-{variant_tag}-{BUILD_ID}.apk"
     final_apk = OUTPUT / final_name
+    if final_apk.exists():
+        raise FileExistsError(final_apk)
     unsigned_apk = WORK / f"{final_apk.stem}-unsigned.apk"
 
     print(f"\n==================== Building {variant_tag} ({final_name}) ====================")

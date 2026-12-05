@@ -2,6 +2,15 @@
 
 All releases follow immutable `v<GameVersion>-B.<major>.<minor>` tagging (never overwriting prior APK assets).
 
+## [`v1.3.7-B.1.7`](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.7) — Fix Sun-shroom & Board Placement + Bond Icon Aliases (`All-in-One CN · EN · VI`)
+
+- **Single Unified APK (`PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk`, `83,956,068` B / `80.07 MiB`):**
+  - SHA-256: `6b1e8cf39d513e63ad959c4460a6f071ef8b2dd7fbfa3cc0d9a90e20e8e5f6fa`
+  - **Root-Cause Fix for Sun-shroom (`Nấm Mặt Trời`) & Plant Placement:** Resolved all 17 localized synergy/bond icon sprite aliases per language across `BondDisplaySystem`, `Jbuimanager`, and `Plantsx` (fixing `ArgumentNullException: Icon cannot be null` on `Truy Đuổi`, `Đỡ Đòn`, `Đấu Sĩ`, `Ánh Kim`, `Vua Nấm`, `Lá Xanh`, `Xạ Thủ` inside `PlantingSystem.NotifyPlantPlaced`) and restored native `橄榄帽` / `铁桶` literals in `ZombieHealth.FadeOutRoutine`.
+  - **HUD Fit & Asset Audit (`tools/verify_placement_assets.py`):** Shortened truncated Vietnamese HUD labels (`KN` / `Xạ Thủ`) and added strict pre-release checks covering every bond sprite and all 3 `Ygg_1`–`Ygg_3` Sun-shroom prefabs.
+  - **Hardware QA Verified (`TECNO LG8n`):** Purchased and placed **Nấm Mặt Trời (`Ygg_1`)** and **Nấm Phun (`Xpg_1`)** cleanly on the lawn with `0` Unity `Failed to load sprite` or `ArgumentNullException` errors in `adb logcat`. ([Release Notes](RELEASE_NOTES-1.3.7-B.1.7.md))
+- **Full Credits & Official Sources:** [`CREDITS.md`](CREDITS.md) — Original game by **古见xzz** (<https://space.bilibili.com/1440934753>), **对不起贱笑了**, **是怪哉吖**; *Plants vs. Zombies* © **EA / PopCap** (<https://www.ea.com/games/plants-vs-zombies>). Non-commercial fan localization.
+
 ## [`v1.3.7-B.1.5`](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5) — Options 2-Step Language Picker + Confirm/Cancel (`All-in-One CN · EN · VI`)
 
 - **Single Unified APK (`PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk`, `83,956,054` B / `80.07 MiB`):**

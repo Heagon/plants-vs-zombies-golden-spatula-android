@@ -17,8 +17,8 @@ Unofficial **Plants vs. Zombies: Golden Spatula / Auto Chess** (`植物大战僵
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Game%20Version-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Release-B.1.5-8957e5?style=flat-square" alt="Release B.1.5"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.7"><img src="https://img.shields.io/badge/Game%20Version-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.7"><img src="https://img.shields.io/badge/Release-B.1.7-8957e5?style=flat-square" alt="Release B.1.7"/></a>
   <img src="https://img.shields.io/badge/Strings-806%20Localized-d29922?style=flat-square" alt="806 Strings"/>
   <img src="https://img.shields.io/badge/Textures-26%20Rebuilt-1f6feb?style=flat-square" alt="26 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64%20%2B%20ARMv7%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64 + ARMv7"/>
@@ -29,19 +29,19 @@ Unofficial **Plants vs. Zombies: Golden Spatula / Auto Chess** (`植物大战僵
 ---
 
 <a id="downloads"></a>
-## APK Downloads (`v1.3.7-B.1.5` · All-in-One `CN · EN · VI`)
+## APK Downloads (`v1.3.7-B.1.7` · All-in-One `CN · EN · VI`)
 
-One unified **`80.07 MiB` (`84.0 MB`)** APK combining **English**, **Vietnamese (`Tiếng Việt`)**, and **Original Simplified Chinese (`简体中文`)**. Open **Options** inside the game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (zero floating pills, clean `:relaunch`, save-safe over `B.1.0`/`B.1.1`).
+One unified **`80.07 MiB` (`84.0 MB`)** APK combining **English**, **Vietnamese (`Tiếng Việt`)**, and **Original Simplified Chinese (`简体中文`)**. `B.1.7` fixes Sun-shroom (`Nấm Mặt Trời`) & board plant placement (`ArgumentNullException: Icon cannot be null` on `BondDisplaySystem` sprites) and fits HUD labels (`KN`, `Xạ Thủ`) cleanly. Open **Options** inside the game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (zero floating pills, clean `:relaunch`, save-safe over `B.1.5` / `B.1.1` / `B.1.0`).
 
 | Edition | Package File | Size | Download |
 | :--- | :--- | :---: | :---: |
-| **All-in-One (`CN · EN · VI`)** · `B.1.5` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One APK"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.5/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk) |
+| **All-in-One (`CN · EN · VI`)** · `B.1.7` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One APK"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.7/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
 | File | Exact Byte Size | SHA-256 Checksum |
 | :--- | :---: | :--- |
-| `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `83,956,054` | `c0f1960df7e0ed0910b679c62edde98aeae5498726c7cf7a6a42946f1bf6256e` |
+| `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.7.apk` | `83,956,068` | `6b1e8cf39d513e63ad959c4460a6f071ef8b2dd7fbfa3cc0d9a90e20e8e5f6fa` |
 
 - **Signing Certificate SHA-256:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
