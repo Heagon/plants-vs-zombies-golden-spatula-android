@@ -21,16 +21,15 @@
 ---
 
 <a id="downloads"></a>
-## APK 下载 (`v1.3.7-B.1.0`)
+## APK 下载 (`v1.3.7-B.1.5` · 三语合一 `CN · EN · VI`)
 
-三个版本共享相同包名（`com.xzz.PlantsVsZombiesGoldenchess`）、统一签名证书与相同 `versionCode`，支持覆盖安装自由切换语言且保留存档。
+仅需 **1 个 APK（`80.07 MiB` / `84.0 MB`）** 即可畅玩 **简体中文原版**、**English** 与 **Tiếng Việt**。在游戏 **选项 (Options)** 内点击当前语言按钮，通过 **选择语言 -> 确认 / 取消** 两步弹窗无损切换语言并保留存档（已移除角落悬浮按钮）。
 
 | 版本 | 文件名 | 大小 | 下载 |
 | :--- | :--- | :---: | :---: |
-| **中文原版 (`CN-Raw`)** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-CN-Raw-B.1.0.apk` | `73.94 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载中文原版"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-CN-Raw-B.1.0.apk) |
-| **English** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-EN-B.1.0.apk` | `72.15 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-EN-B.1.0.apk) |
-| **Tiếng Việt** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-VI-B.1.0.apk` | `72.16 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-VI-B.1.0.apk) |
+| **All-in-One 三语合一** · `B.1.5` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="下载三语合一 APK"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.5/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk) |
 
+- **SHA-256:** `c0f1960df7e0ed0910b679c62edde98aeae5498726c7cf7a6a42946f1bf6256e` (`83,956,054` B)
 ---
 
 ## 原作者与版权声明

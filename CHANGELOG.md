@@ -2,6 +2,15 @@
 
 All releases follow immutable `v<GameVersion>-B.<major>.<minor>` tagging (never overwriting prior APK assets).
 
+## [`v1.3.7-B.1.5`](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5) — Options 2-Step Language Picker + Confirm/Cancel (`All-in-One CN · EN · VI`)
+
+- **Single Unified APK (`PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk`, `83,956,054` B / `80.07 MiB`):**
+  - SHA-256: `c0f1960df7e0ed0910b679c62edde98aeae5498726c7cf7a6a42946f1bf6256e`
+  - Replaced the draggable floating corner language pill with an **in-game Options 2-step Language Picker + Confirm/Cancel `AlertDialog`**, showing the active language (`Language: English` / `Ngôn ngữ: Tiếng Việt` / `语言：简体中文`) on the Options button and `✓` on the active option.
+  - Cancelling keeps the current session untouched; confirming cleanly invokes `:relaunch` with zero Android BAL aborts.
+  - Real-device verified on TECNO LG8n (`install -r` save-safe): `EN -> Popup 1 -> Popup 2 -> CANCEL -> CONFIRM -> VI` (`XẺNG VÀNG` / `Ngôn ngữ: Tiếng Việt`). ([Release Notes](RELEASE_NOTES-1.3.7-B.1.5.md))
+- **Full Credits & Official Sources:** [`CREDITS.md`](CREDITS.md) — Original game by **古见xzz** (<https://space.bilibili.com/1440934753>), **对不起贱笑了**, **是怪哉吖**; *Plants vs. Zombies* © **EA / PopCap** (<https://www.ea.com/games/plants-vs-zombies>). Non-commercial fan localization.
+
 ## `v1.3.7-B.1.1` — Unified Multi-Language APK (`CN + EN + VI` in 1 APK)
 
 - **Single Unified APK (`PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.1.apk`, `82,763,854` B / `78.93 MB`):**

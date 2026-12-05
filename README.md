@@ -17,8 +17,8 @@ Unofficial **Plants vs. Zombies: Golden Spatula / Auto Chess** (`植物大战僵
 </p>
 
 <p>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.0"><img src="https://img.shields.io/badge/Game%20Version-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
-  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.0"><img src="https://img.shields.io/badge/Release-B.1.0-8957e5?style=flat-square" alt="Release B.1.0"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Game%20Version-v1.3.7-2ea44f?style=flat-square" alt="v1.3.7"/></a>
+  <a href="https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/tag/v1.3.7-B.1.5"><img src="https://img.shields.io/badge/Release-B.1.5-8957e5?style=flat-square" alt="Release B.1.5"/></a>
   <img src="https://img.shields.io/badge/Strings-806%20Localized-d29922?style=flat-square" alt="806 Strings"/>
   <img src="https://img.shields.io/badge/Textures-26%20Rebuilt-1f6feb?style=flat-square" alt="26 Textures"/>
   <img src="https://img.shields.io/badge/Arch-ARM64%20%2B%20ARMv7%20(Unity%202022.3)-6e7681?style=flat-square" alt="ARM64 + ARMv7"/>
@@ -29,24 +29,21 @@ Unofficial **Plants vs. Zombies: Golden Spatula / Auto Chess** (`植物大战僵
 ---
 
 <a id="downloads"></a>
-## APK Downloads
+## APK Downloads (`v1.3.7-B.1.5` · All-in-One `CN · EN · VI`)
 
-The `v1.3.7-B.1.0` release includes all three APKs (`EN`, `VI`, and `CN-Raw`). The `CN-Raw` build keeps all original Chinese text, textures, and `global-metadata.dat` 100% untouched while sharing the same unified signing certificate so you can switch languages in-place without losing saves.
+One unified **`80.07 MiB` (`84.0 MB`)** APK combining **English**, **Vietnamese (`Tiếng Việt`)**, and **Original Simplified Chinese (`简体中文`)**. Open **Options** inside the game and tap the active-language button to pick a language with a **2-step Confirm / Cancel popup** (zero floating pills, clean `:relaunch`, save-safe over `B.1.0`/`B.1.1`).
 
 | Edition | Package File | Size | Download |
 | :--- | :--- | :---: | :---: |
-| **English** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-EN-B.1.0.apk` | `72.15 MiB` | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download EN"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-EN-B.1.0.apk) |
-| **Vietnamese** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-VI-B.1.0.apk` | `72.16 MiB` | [<img src="assets/btn-dl-vi-stable.svg" height="30" alt="Download VI"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-VI-B.1.0.apk) |
-| **Chinese Raw** · `B.1.0` | `PvZ-GoldenSpatula-1.3.7-CN-Raw-B.1.0.apk` | `73.94 MiB` | [<img src="assets/btn-dl-cn-stable.svg" height="30" alt="Download CN-Raw"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.0/PvZ-GoldenSpatula-1.3.7-CN-Raw-B.1.0.apk) |
+| **All-in-One (`CN · EN · VI`)** · `B.1.5` | `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `80.07 MiB` (`84.0 MB`) | [<img src="assets/btn-dl-en-stable.svg" height="30" alt="Download All-in-One APK"/>](https://github.com/Heagon/plants-vs-zombies-golden-spatula-android/releases/download/v1.3.7-B.1.5/PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk) |
 
 ### Verify Checksums (`SHA-256`)
 
 | File | Exact Byte Size | SHA-256 Checksum |
 | :--- | :---: | :--- |
-| `PvZ-GoldenSpatula-1.3.7-EN-B.1.0.apk` | `75,652,182` | `f43986fd5b1c9e25baf2a0f96e650d38dbc92ae820820709d4cb078cc583ce84` |
-| `PvZ-GoldenSpatula-1.3.7-VI-B.1.0.apk` | `75,660,375` | `90c7caa30c601903a50bf78bef2e7f12b6a2e202232f2e789e670844c860f998` |
-| `PvZ-GoldenSpatula-1.3.7-CN-Raw-B.1.0.apk` | `77,532,166` | `d1dc5dd90251f4372387964fee2ca289bd7da71f7b53fb8cda630e3689cc090d` |
+| `PvZ-GoldenSpatula-1.3.7-CN-EN-VI-B.1.5.apk` | `83,956,054` | `c0f1960df7e0ed0910b679c62edde98aeae5498726c7cf7a6a42946f1bf6256e` |
 
+- **Signing Certificate SHA-256:** `0240760843400889e49e0030ea741eace8e6e97d64b47c560d609438943339f2`
 ---
 
 ## Highlights & Engineering Coverage
