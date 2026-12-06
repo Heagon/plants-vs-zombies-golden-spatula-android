@@ -20,12 +20,21 @@ def main():
     output = game.OUTPUT / f"PvZ-GoldenSpatula-{game.GAME_VERSION}-CN-EN-VI-{version}.apk"
     if output.exists():
         raise FileExistsError(output)
-    if game.sha256_file(game.ORIG_APK) != game.EXPECTED_ORIG_SHA256:
-        raise ValueError("Unexpected base APK")
     shared = game.ROOT.parent / "unity_multilang"
     sys.path.insert(0, str(shared))
     sys.dont_write_bytecode = True
     import build_multilang_unity as packer
+
+    password = (
+        os.environ.get(packer.KEY_PASS_ENV)
+        or os.environ.get("PVZ_KS_PASS")
+        or game._resolve_ks_pass()
+        or game.KS_PASS
+    )
+    if not password:
+        raise RuntimeError(game.KS_PASS_ERROR)
+    if game.sha256_file(game.ORIG_APK) != game.EXPECTED_ORIG_SHA256:
+        raise ValueError("Unexpected base APK")
 
     options = {
         "mode": "create",
@@ -67,7 +76,7 @@ def main():
         # The shared packer resolves both Java sources and native binaries from ROOT.
         shutil.copytree(shared / "java", stage / "java")
         packer.ROOT = stage
-        os.environ.setdefault(packer.KEY_PASS_ENV, game.KS_PASS)
+        os.environ[packer.KEY_PASS_ENV] = password
         staged = stage / output.name
         packer.build(SimpleNamespace(
             cn_apk=game.ORIG_APK, en_apk=targets["en"], vi_apk=targets["vi"],

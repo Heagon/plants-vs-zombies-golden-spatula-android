@@ -41,6 +41,36 @@ from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 
+
+def _resolve_ks_pass() -> str:
+    password = os.environ.get("PVZ_KS_PASS", "")
+    if password:
+        return password
+
+    script_dir = Path(__file__).resolve().parent
+    candidates = (script_dir, script_dir.parent, script_dir.parent.parent)
+    for directory in dict.fromkeys(candidates):
+        try:
+            lines = (directory / ".env").read_text(encoding="utf-8-sig").splitlines()
+        except (OSError, UnicodeError):
+            continue
+
+        for line in lines:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            key, separator, value = line.removeprefix("export ").partition("=")
+            if separator and key.strip() == "PVZ_KS_PASS":
+                value = value.strip()
+                if len(value) >= 2 and value[0] in "'\"" and value[-1] == value[0]:
+                    value = value[1:-1]
+                if value:
+                    return value
+    return ""
+
+
+KS_PASS_ERROR = "Set PVZ_KS_PASS in the environment or in a .env file to sign APKs."
+
 ROOT = Path(r"d:\Torotic\PC\PVZ\pvz-golden-spatula-workspace")
 SOURCE = ROOT / "source"
 WORK = ROOT / "work"
@@ -60,7 +90,7 @@ JAVA_EXE = Path(r"D:\LDHeagon\tools\jdk-21.0.12.1+1\bin\java.exe")
 UBER_SIGNER = Path(r"D:\Torotic\PC\PVZ\pvz-fusion-en-workspace\tools\uber-apk-signer.jar")
 KEYSTORE = Path(r"D:\Torotic\PC\PVZ\pvz-fusion-en-workspace\keystore\pvz-release.keystore")
 KS_ALIAS = "pvz-en"
-KS_PASS = "pvz-fusion-english-heagon-2026"
+KS_PASS = _resolve_ks_pass()
 
 GAME_VERSION = "1.3.7"
 BUILD_ID = os.environ.get("PVZ_BUILD_ID", "B.1.0")
@@ -594,6 +624,10 @@ def patch_bundle(bundle_bytes: bytes, lang: str, tmap: dict[str, str]) -> bytes:
 
 
 def sign_apk(unsigned_apk: Path, final_apk: Path) -> None:
+    password = _resolve_ks_pass()
+    if not password:
+        raise RuntimeError(KS_PASS_ERROR)
+
     tmp_dir = WORK / f"sign_{final_apk.stem}"
     if tmp_dir.exists():
         shutil.rmtree(tmp_dir)
@@ -604,8 +638,8 @@ def sign_apk(unsigned_apk: Path, final_apk: Path) -> None:
         "-o", str(tmp_dir),
         "--ks", str(KEYSTORE),
         "--ksAlias", KS_ALIAS,
-        "--ksPass", KS_PASS,
-        "--ksKeyPass", KS_PASS,
+        "--ksPass", password,
+        "--ksKeyPass", password,
     ]
     res = subprocess.run(cmd, capture_output=True, text=True)
     if res.returncode != 0:
